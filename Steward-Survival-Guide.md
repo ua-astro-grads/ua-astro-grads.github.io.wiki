@@ -39,7 +39,7 @@ Bike racks are everywhere on campus, with a couple at Steward itself. Be sure to
 
 Transit passes are 50% off for students when [bought through UA Transportation](https://parking.arizona.edu/transportation/sungo/).
 
-The streetcar stops at [2nd St. and Cherry Ave.](https://goo.gl/maps/YU3hTA6gKr82), across the street from Steward Observatory.
+The streetcar stops at [2nd St. and Cherry Ave.](https://goo.gl/maps/YU3hTA6gKr82), across the street from Steward Observatory. Note that while the streetcar is a convenient way to travel, it is not a terribly _fast_ way to travel. (You can usually make better time on a bike, especially near campus!)
 
 Bus routes stopping near Steward include 4, 5, 102X, 103X, 105X, and 15. See the [2018 system map](https://www.suntran.com/PDF/Ride%20Guides/Aug%2018/Shelter%20Map%20-%20AUG%2018.pdf) for more information, or the SunTran page for the [individual route maps](https://www.suntran.com/routes.php).
 
