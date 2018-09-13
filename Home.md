@@ -1,1 +1,1 @@
-Welcome to the ua-astro-grads.github.io wiki!
+- [Steward Survival Guide](Steward-Survival-Guide)
