@@ -62,6 +62,10 @@ Health plans change a little bit from year to year, and student fees depend on t
   - Academic year pay: $809.16 every two weeks
   - Summer pay: $1542.46 every two weeks
 
+Summer pay requires a form to be submitted to `so-gradsupport@as.`.... You should get an email before the end of classes (April-ish) with a form to fill out in collaboration with your advisor. You should be reporting the maximum number of hours, bearing in mind that the rules are a little tricky for weekday holidays the University observes during the summer. (Hint: It's not strictly 8 hours fewer for that pay period!)
+
+Messages about approving your timesheet can be safely ignored, as SOBO pre-fills them for you. You should still make sure your paycheck arrives on schedule, though, as mistakes can happen!
+
 ## NSF Fellowships (and tax liability)
 
 *TODO*
