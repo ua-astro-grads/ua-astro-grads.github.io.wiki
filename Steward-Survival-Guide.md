@@ -11,6 +11,9 @@
     - [Graduate RA/TA stipends](#graduate-rata-stipends)
     - [NSF Fellowships (and tax liability)](#nsf-fellowships-and-tax-liability)
   - [Making the most of being a student](#making-the-most-of-being-a-student)
+    - [Research funds](#research-funds)
+    - [Travel](#travel)
+    - [Free stuff](#free-stuff)
     - [Discounts](#discounts)
 
 # Important contact info
