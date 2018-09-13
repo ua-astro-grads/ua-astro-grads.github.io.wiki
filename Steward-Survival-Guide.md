@@ -2,6 +2,10 @@
 
   - [Important contact info](#important-contact-info)
   - [Moving to Tucson](#moving-to-tucson)
+  - [Commuting](#commuting)
+    - [By bicycle](#by-bicycle)
+    - [By bus or streetcar](#by-bus-or-streetcar)
+    - [By car](#by-car)
   - [Paychecks and budgeting](#paychecks-and-budgeting)
     - [Graduate RA/TA stipends](#graduate-rata-stipends)
     - [NSF Fellowships (and tax liability)](#nsf-fellowships-and-tax-liability)
@@ -20,6 +24,8 @@
 The Steward Observatory Business Office wants ample time to process your new hire paperwork, and will usually recommend that you arrive by July 31. This is still weeks before classes start, and for new graduates on a budget may cause financial distress.
 
 The Business Office can process your hiring paperwork as long as you can get them your [acceptable documents](https://www.uscis.gov/i-9-central/acceptable-documents) by that date, *even if you haven't moved to Arizona yet*. Michelle Cournoyer (michelle@email.`...`) can assist with instructions for FedExing original documents for verification.
+
+Choosing a place to live depends in part on how you're planning to get to campus. See the [Commuting](#commuting) section for your options.
 
 # Commuting
 
