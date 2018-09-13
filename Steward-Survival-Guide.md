@@ -7,8 +7,11 @@
     - [By bus or streetcar](#by-bus-or-streetcar)
     - [By car](#by-car)
   - [Paychecks and budgeting](#paychecks-and-budgeting)
+    - [Deferring student fees](#deferring-student-fees)
     - [Graduate RA/TA stipends](#graduate-rata-stipends)
     - [NSF Fellowships (and tax liability)](#nsf-fellowships-and-tax-liability)
+  - [Making the most of being a student](#making-the-most-of-being-a-student)
+    - [Discounts](#discounts)
 
 # Important contact info
 
@@ -51,6 +54,14 @@ Bus routes stopping near Steward include 4, 5, 102X, 103X, 105X, and 15. See the
 
 Every year, people try to get an estimate of their take-home pay from the Business Office. Every year, they are similarly frustrated by the apparent impossibility of saying exactly how many dollars you'll have to spend on burritos.
 
+Before you've even started classes, you'll probably receive a tuition bill from the Bursar's office. **You are not responsible for paying your own tuition as a graduate student in Steward Observatory.**
+
+That said, there are also mandatory student fees (approx. $700 of them). **You do have to pay these.** See the next section for information on deferring the payment until you actually have the money.
+
+## Deferring student fees
+
+Especially important for first-years, who may be on a tight budget due to moving expenses, is the [Graduate Assistant/Associate Deferment Plan](https://grad.arizona.edu/forms/financial-resources/graduate-assistantassociate-deferment-plan-enrollment).
+
 ## Graduate RA/TA stipends
 
 Stipends go through university payroll, processed on alternating weeks. As of 2018-19, the stipend is $30,300. You'd think this would mean a paycheck of about $1100 ($30300 / 26 weeks), but you'd be wrong!
@@ -70,3 +81,24 @@ Messages about approving your timesheet can be safely ignored, as SOBO pre-fills
 
 *TODO*
 
+# Making the most of being a student
+
+There are some notable non-monetary benefits to keep in mind while eyeing your friends' private sector paychecks jealously.
+
+## Research funds
+
+New students are awarded $2500 to spend on their research. This can be a new laptop (though your advisor may also have funds for this, and it's worth asking them), or conference travel, books, or other *research related* expenses.
+
+## Travel
+
+Work travel *is* work, but if you enjoy traveling it can be considered a fringe benefit. The University policy is flexible with respect to extending a work trip with a few days of personal travel, though you should of course discuss this with whoever is approving your travel. 
+
+## Free stuff
+
+  - [Adobe Creative Cloud](http://odl.arizona.edu/adobe) - entire suite free for student use
+  - [GitHub Student](https://education.github.com/students) - most importantly, unlimited private repositories ($7/mo value)
+
+## Discounts
+
+  - [Spotify + Hulu + Showtime](https://www.spotify.com/us/student/) - all three for $5/mo ($60/yr)
+  - [New York Times](https://www.nytimes.com/subscriptions/edu/lp8LQFK.html) - $1/wk (or $30/yr)
