@@ -1,9 +1,19 @@
 # Table of Contents
 
+  - [Important contact info](#important-contact-info)
   - [Moving to Tucson](#moving-to-tucson)
   - [Paychecks and budgeting](#paychecks-and-budgeting)
     - [Graduate RA/TA stipends](#graduate-rata-stipends)
     - [NSF Fellowships (and tax liability)](#nsf-fellowships-and-tax-liability)
+
+# Important contact info
+
+**Note:** Email addresses at UA are sometimes `@as.arizona.edu` (faculty and some staff at Steward), sometimes `@email.arizona.edu` (students and some staff at Steward), and sometimes `@optics.arizona.edu` or `@lpl.arizona.edu` (graduate students, faculty, and staff in Optics or LPL). They don't all go to the same place!
+
+  - Michelle Cournoyer (`michelle@email.`...) is the main coordinator for the department. If you don't know who to ask, she can usually direct you.
+  - HR helpdesk (`hrsolutions@email.`...) will direct your email to someone within University HR who can answer questions about their frankly mystifying website.
+  - [Graduate student directory](https://www.as.arizona.edu/people/grad_students) (with pictures!)
+  - [Master directory for Steward](https://www.as.arizona.edu/people/masterlist) (with office numbers!)
 
 # Moving to Tucson
 
