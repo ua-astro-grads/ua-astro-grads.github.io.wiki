@@ -21,6 +21,26 @@ The Steward Observatory Business Office wants ample time to process your new hir
 
 The Business Office can process your hiring paperwork as long as you can get them your [acceptable documents](https://www.uscis.gov/i-9-central/acceptable-documents) by that date, *even if you haven't moved to Arizona yet*. Michelle Cournoyer (michelle@email.`...`) can assist with instructions for FedExing original documents for verification.
 
+# Commuting
+
+## By bicycle
+
+Tucson is very bike-friendly. From east of campus, the 3rd St bicycle boulevard is the easiest route into campus. (Bicycle boulevards prioritize bike traffic and minimize car traffic.)
+
+Bike racks are everywhere on campus, with a couple at Steward itself. Be sure to use a **U-lock** if you want your bike to be there when you return. (It's also a good idea to remove any lights or bags.)
+
+## By bus or streetcar
+
+Transit passes are 50% off for students when [bought through UA Transportation](https://parking.arizona.edu/transportation/sungo/).
+
+The streetcar stops at [2nd St. and Cherry Ave.](https://goo.gl/maps/YU3hTA6gKr82), across the street from Steward Observatory.
+
+Bus routes stopping near Steward include 4, 5, 102X, 103X, 105X, and 15. See the [2018 system map](https://www.suntran.com/PDF/Ride%20Guides/Aug%2018/Shelter%20Map%20-%20AUG%2018.pdf) for more information, or the SunTran page for the [individual route maps](https://www.suntran.com/routes.php).
+
+## By car
+
+*TODO*
+
 # Paychecks and budgeting
 
 Every year, people try to get an estimate of their take-home pay from the Business Office. Every year, they are similarly frustrated by the apparent impossibility of saying exactly how many dollars you'll have to spend on burritos.
