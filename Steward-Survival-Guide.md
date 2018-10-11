@@ -41,6 +41,11 @@ Tucson is very bike-friendly. From east of campus, the 3rd St bicycle boulevard 
 
 Bike racks are everywhere on campus, with a couple at Steward itself. Be sure to use a **U-lock** if you want your bike to be there when you return. (It's also a good idea to remove any lights or bags.)
 
+Bike shops to buy bikes near to Campus:
+
+- New bikes: [Fair Wheel bikes](https://goo.gl/maps/oKRhTyEfsHR2)
+- Used bikes: [BICAS](https://goo.gl/maps/2G5wyrwLtUL2)
+
 ## By bus or streetcar
 
 Transit passes are 50% off for students when [bought through UA Transportation](https://parking.arizona.edu/transportation/sungo/).
