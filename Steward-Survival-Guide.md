@@ -64,11 +64,11 @@ Every year, people try to get an estimate of their take-home pay from the Busine
 
 Before you've even started classes, you'll probably receive a tuition bill from the Bursar's office. **You are not responsible for paying your own tuition as a graduate student in Steward Observatory. You also do not have to pay the *student health insurance* fee listed on the tuition bill.**
 
-That said, there are also mandatory student fees (approx. $700 of them). **You do have to pay these.** See the next section for information on deferring the payment until you actually have the money.
+That said, there are also mandatory student fees (approx. $700 of them). **You do have to pay these, and they are due before the first day of classes.** See the next section for information on deferring the payment until you actually have the money.
 
 ## Deferring student fees
 
-Especially important for first-years, who may be on a tight budget due to moving expenses, is the [Graduate Assistant/Associate Deferment Plan](https://grad.arizona.edu/forms/financial-resources/graduate-assistantassociate-deferment-plan-enrollment).
+Especially important for first-years, who may be on a tight budget due to moving expenses, is the [Graduate Assistant/Associate Deferment Plan](https://grad.arizona.edu/forms/financial-resources/graduate-assistantassociate-deferment-plan-enrollment). *Note: you should fill out this form a couple weeks before the fees are due just to make sure the paperwork will be processed. This will give you an extra ~3 months to pay off the fees.*
 
 ## Graduate RA/TA stipends
 
