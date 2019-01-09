@@ -62,7 +62,7 @@ Bus routes stopping near Steward include 4, 5, 102X, 103X, 105X, and 15. See the
 
 Every year, people try to get an estimate of their take-home pay from the Business Office. Every year, they are similarly frustrated by the apparent impossibility of saying exactly how many dollars you'll have to spend on burritos.
 
-Before you've even started classes, you'll probably receive a tuition bill from the Bursar's office. **You are not responsible for paying your own tuition as a graduate student in Steward Observatory.**
+Before you've even started classes, you'll probably receive a tuition bill from the Bursar's office. **You are not responsible for paying your own tuition as a graduate student in Steward Observatory. You also do not have to pay the *student health insurance* fee listed on the tuition bill.**
 
 That said, there are also mandatory student fees (approx. $700 of them). **You do have to pay these.** See the next section for information on deferring the payment until you actually have the money.
 
