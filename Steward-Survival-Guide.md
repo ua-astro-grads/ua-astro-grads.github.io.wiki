@@ -11,7 +11,7 @@
     - [Graduate RA/TA stipends](#graduate-rata-stipends)
     - [NSF Fellowships (and tax liability)](#nsf-fellowships-and-tax-liability)
   - [While you're here](#while-youre-here)
-    - [Weekly events](#weekly-events)
+    - [Department events](#department-events)
     - [Computer stuff](#computer-stuff)
   - [Making the most of being a student](#making-the-most-of-being-a-student)
     - [Research funds](#research-funds)
