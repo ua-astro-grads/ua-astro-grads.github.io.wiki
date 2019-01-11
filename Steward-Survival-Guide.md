@@ -10,6 +10,9 @@
     - [Deferring student fees](#deferring-student-fees)
     - [Graduate RA/TA stipends](#graduate-rata-stipends)
     - [NSF Fellowships (and tax liability)](#nsf-fellowships-and-tax-liability)
+  - [While you're here](#while-youre-here)
+    - [Weekly events](#weekly-events)
+    - [Computer stuff](#computer-stuff)
   - [Making the most of being a student](#making-the-most-of-being-a-student)
     - [Research funds](#research-funds)
     - [Travel](#travel)
@@ -91,6 +94,41 @@ Messages about approving your timesheet can be safely ignored, as SOBO pre-fills
 
 *TODO*
 
+# While you're here
+
+To stay in the loop, get an invitation to the grad students Slack from a current student. Mostly Steward Observatory students, with some Physics and Optics students who work with Steward faculty.
+
+## Department events
+
+Locations and exact times vary, so keep an eye out for emails from the department. But as a brief summary, these are some of the regularly held events during the academic year (August-May).
+
+  - **[Steward Observatory / NOAO Colloquium](http://www.as.arizona.edu/scientific-talks)** - (Most) Thursdays. Talks with both visiting and local astronomers co-organized by Steward and NOAO.
+  - **Tamale Lunch** - Thursdays whenever there is a Steward/NOAO colloquium, graduate students (and only graduate students) have a lunch chat with the visitor about whatever they want. Free tamales 🌯 and sides 🍚  provided. (Pro tip: remove corn husk wrapping from tamale before attempting to eat.)
+  - **[Science Coffee](http://arizona.voxcharta.org/)** - Monday, Wednesday, and Friday. Group discussion about recent papers on arXiv. Coffee ☕️ is available, but please contribute to the coffee fund if you drink it.
+  - **Department Tea** - Weekdays October through April. Free tea 🍵 and cookies 🍪 . Everyone comes.
+  - **Journal Club** - Wednesdays. Presentations from grads/postdocs/faculty about whatever the semester's organizer thinks the overarching topic should be. (Bring a lunch if you want.)
+  - **[FLASH Talks](http://www.noao.edu/meet_coll/ongoing/Sci/)** - Fridays over at NOAO. Locals and visitors give short talks about their research. (Bring a lunch if you want.)
+  - **[Origins Seminar](http://eos-nexus.org/origins-seminar/)** - Mondays. Astrobiology/astrochemistry/star+planet formation talks. (Bring a lunch if you want.)
+  - **[Galaxy Group Talk](http://mingus.as.arizona.edu/~bjw/galaxy_group/index.html)** - Mondays when Origins isn't held in Steward. Talks on everything galaxy related. (Bring a lunch if you want.)
+  - **[TAP Colloquium](http://tap.arizona.edu/colloquia)**  - Mondays alternating weeks. Theoretical astrophysics colloquium. Free cookies. 🍪 
+  - **[LPL Colloquium](http://www.lpl.arizona.edu/calendar/colloquia)** - Tuesdays. Lunar and planetary colloquia--mostly Solar System science, but occasionally there are speakers relevant to astronomers. Free cookies. 🍪 
+  - **[TRIPODS Seminar](https://tripods.math.arizona.edu)** - Mondays down in the [ENR2](https://maps.arizona.edu/bldgloc/?bldg_no=0137.00) building. TRIPODS stands for Transdisciplinary Research in the Principles of Data Science. Topics are occasionally relevant to astronomers. Free pizza. 🍕 
+  - **[Code Coffee](https://ua-astro-grads.github.io)** - Monthly, with dates announced via [mailing list](https://list.arizona.edu/sympa/info/astro-code-coffee). Workshops and tutorials about computing tools and techniques for astronomers. (A bring-your-own-coffee event.)
+
+## Social events
+
+The `#social` channel on Slack is your resource for ad-hoc organizing. None of these are department events, so feel free to invite your non-astronomer friends.
+
+  - **[FLASC](https://flasc.space)** - Friday Libations & Snacks Crew, Fun-Loving Afternoon Social Club, or something like that. Happy hour on Fridays at bars and restaurants around town. (Generally places with food, so you don't have to drink to attend!) Locations are announced via mailing list. (Sign up on the website.)
+  - **El Tour de Biere** - Annual bicycle-powered brewery tour, held in the fall semester. Announced via [mailing list](https://space.us19.list-manage.com/subscribe?u=8fbdd04bcde2f4099c30ae2b5&id=379b57fd99).
+  - **Weekend cycling** - Social riding on The Loop. Planning occurs in Slack on the `#cycling` channel.
+
+## Computer stuff
+
+For computer issues, Trey Gacon (`fsg3@email.`...) is one of the knowledgable parties. If he doesn't know the answer, he'll be able to direct you to someone who does. The faculty member most involved with computing is Phil Pinto (`ppinto@as.`...), the "Computing Czar".
+
+For University HPC issues, `hpc-consult@list.`... directs your question to the HPC consultant team at UA.
+
 # Making the most of being a student
 
 There are some notable non-monetary benefits to keep in mind while eyeing your friends' private sector paychecks jealously.
@@ -106,9 +144,10 @@ Work travel *is* work, but if you enjoy traveling it can be considered a fringe 
 ## Free stuff
 
   - [Adobe Creative Cloud](http://odl.arizona.edu/adobe) - entire suite free for student use
-  - [GitHub Student](https://education.github.com/students) - most importantly, unlimited private repositories ($7/mo value)
+  - [GitHub Student](https://education.github.com/students) - Credits for Heroku, Travis-CI private builds, and other services. (GitHub now has free private repos for everyone, so you don't need to confirm student status to get that.)
 
 ## Discounts
 
   - [Spotify + Hulu + Showtime](https://www.spotify.com/us/student/) - all three for $5/mo ($60/yr)
   - [New York Times](https://www.nytimes.com/subscriptions/edu/lp8LQFK.html) - $1/wk (or $30/yr)
+  - [Nike](https://www.nike.com/us/en_us/c/help/student-discount) - 10% off for students
