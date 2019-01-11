@@ -30,6 +30,8 @@
 
 # Moving to Tucson
 
+Tucson's main exports are sunsets 🌆, college degrees 👩‍🎓, and the cactus emoji 🌵. You'll love it here. The environment can be harsh, so stay out of the sun and drink more water than you think you need! You should watch out for the wildlife (🐗, 🐱, 🦂) in rural areas and park lands, but they mostly keep to themselves. (Relatedly, as with any city, lock your bike and don't leave valuables in your car.)
+
 The Steward Observatory Business Office wants ample time to process your new hire paperwork, and will usually recommend that you arrive by July 31. This is still weeks before classes start, and for new graduates on a budget may cause financial distress.
 
 The Business Office can process your hiring paperwork as long as you can get them your [acceptable documents](https://www.uscis.gov/i-9-central/acceptable-documents) by that date, *even if you haven't moved to Arizona yet*. Michelle Cournoyer (michelle@email.`...`) can assist with instructions for FedExing original documents for verification.
