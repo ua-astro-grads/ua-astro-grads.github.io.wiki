@@ -130,7 +130,7 @@ _State:_ Form 140.
 
 The AOC and LLC are tax credits (amounts which you can deduct from your income tax) based on your education-related expenses during the tax year (not the school year). You cannot claim both credits in a given year. To claim either credit, you must fill out Form 8863 and enter the credit amount on your Form 1040 (not 1040EZ).
 
-The AOC allows you to deduct 100% of your first $2,500 of educational expenses and 20% of the next $2,000. This credit is only eligible to students who have not completed four years of post-secondary education at the start of the tax year. In other words most first-year students should be eligible, assuming you finished a four-year undergraduate program in the spring.
+The AOC allows you to deduct 100% of your first $2,500 of educational expenses and 20% of the next $2,000. This credit is only eligible to students who have not completed four years of post-secondary education at the start of the tax year. In other words **most first-year students should be eligible**, assuming you finished a four-year undergraduate program in the spring.
 
 The LLC allows you to deduct 20% of your first $10,000 of educational expenses. All students should be eligible for this.
 
