@@ -40,7 +40,7 @@ The most convenient ones for us in Steward are usually:
 
 * **Cherry Avenue** - right down the street, by the stadium and across from the Main Library.
 * **6th Street** - by Campus Health/Counselling and Psych Services, about a 10 minute walk from Steward but convenient if you have early appointments, or for going to the Rec Center.
-* **Highland **- 1 block north of Speedway and to the left if going up Cherry, about a 10 minute walk to Steward, recommended if you decide to come in on big game days anyway as it tends to fill up much slower and have lower event parking rates. (But why would you do that to yourself).
+* **Highland** - 1 block north of Speedway and to the left if going up Cherry, about a 10 minute walk to Steward, recommended if you decide to come in on big game days anyway as it tends to fill up much slower and have lower event parking rates. (But why would you do that to yourself).
 * **South Stadium** - South of 6th street along Warren. This garage is a bit special in that you won’t get kicked out on game days so long as you have your permit.
  
 **Not Recommended:**
@@ -61,7 +61,7 @@ Other points of note on garages:
 
 There are a bunch of small parking lots in the vicinity of Steward which are in general permit only (either Lot Specific or Zone Specific). The surface parking lots tend to be cheaper than the garage parking permits. Note that not all surface lots will have the same parking permit cost (South of 6th zone tends to be the cheapest). 
 
-Under normal circumstances the surface parking permits only apply M-F 7 am - 5 pm. **Therefore, if you plan to come to the department after 5 PM to work late or for an observation run, you can park on a surface lot for free (under normal circumstances). **
+Under normal circumstances the surface parking permits only apply M-F 7 am - 5 pm. **Therefore, if you plan to come to the department after 5 PM to work late or for an observation run, you can park on a surface lot for free (under normal circumstances).**
 
 The most convenient one is **Lot 4164** on 2nd street across from the previously mentioned metered parking (N.B. from Erin: I use this one all the time for LBTI observing runs.) Another good surface lot is **Lot 6097**, which is right next to the Mirror lab and stadium. There’s also a few big lots immediately north of Speedway in front of Highland Garage. If you get a South of 6th permit, then you can park at any of the surface lots with the label "South of 6th", which is a fairly wide stretch (behind the stadium, behind the Rec center, all the way to pretty much Park).
 
@@ -71,7 +71,7 @@ Like the street parking they’re subject to reservation for game days/can also 
 
 A lot of the street parking close to Steward is permit only, but there is some limited metered street parking nearby. In order of ease of getting a spot under normal circumstances:
 
-* **2nd Street **- immediately to the right when walking up Cherry. Tends to be spots available pretty often, but is also right in the middle of a bunch of Greek houses.
+* **2nd Street**- immediately to the right when walking up Cherry. Tends to be spots available pretty often, but is also right in the middle of a bunch of Greek houses.
 * **Cherry Avenue** - across from the garage, outside the Main Library.
 * **Enke Drive** - left on Cherry at the stadium, in the tiny lot across the street from the Mirror Lab
 * **McKale Center** - on Enke Drive immediately past the stadium, across from previous bullet.
