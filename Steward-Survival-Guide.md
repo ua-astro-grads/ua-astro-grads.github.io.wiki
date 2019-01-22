@@ -9,7 +9,7 @@
   - [Paychecks and budgeting](#paychecks-and-budgeting)
     - [Deferring student fees](#deferring-student-fees)
     - [Graduate RA/TA stipends](#graduate-rata-stipends)
-    - [NSF Fellowships (and tax liability)](#nsf-fellowships-and-tax-liability)
+    - [Taxes](#taxes)
   - [While you're here](#while-youre-here)
     - [Department events](#department-events)
     - [Computer stuff](#computer-stuff)
@@ -101,21 +101,24 @@ Tax laws for graduate students can be ambiguous. The following information is th
 The total stipend received in each semester is currently:
 
 Spring: $9,200
+
 Summer: $12,296
+
 Fall: $9,200
+
 Total: $30,696
 
 Fellowship recipients (specifically NSF fellows) may receive more.
 
 ### How much do I owe in taxes?
 
-Your total tax burden (state + federal + FICA) should be approximately **,634**. This is split between $2,051 in federal income taxes, $643 in state income taxes, and $940 in payroll taxes (FICA). The FICA tax is only withheld for the money you earn in the summer – during the school year, you are exempt from FICA taxes as you are a full-time student (https://www.irs.gov/charities-non-profits/student-exception-to-fica-tax). Fellowship recipients do not owe FICA taxes.
+Your total tax burden (state + federal + FICA) should be approximately **,634**. This is split between $2,051 in federal income taxes, $643 in state income taxes, and $940 in payroll taxes (FICA). The FICA tax is only withheld for the money you earn in the summer – during the school year, you are [exempt from FICA taxes](https://www.irs.gov/charities-non-profits/student-exception-to-fica-tax) as you are a full-time student. Fellowship recipients do not owe FICA taxes.
 
 Note that the amount will vary if you have additional sources of income, deductions, or if you don’t file as single. You can also **reduce this amount** using the education tax credits mentioned below.
 
 ### Do I have to pay taxes on my tuition waiver? On my health insurance?
 
-No (https://www.irs.gov/publications/p525, see “Tuition Reduction”) and no (https://www.irs.gov/businesses/small-businesses-self-employed/employee-benefits).
+[No](https://www.irs.gov/publications/p525) (see “Tuition Reduction”) and [no](https://www.irs.gov/businesses/small-businesses-self-employed/employee-benefits).
 
 ### What forms should I file?
 
@@ -131,7 +134,9 @@ The AOC allows you to deduct 100% of your first $2,500 of educational expenses a
 
 The LLC allows you to deduct 20% of your first $10,000 of educational expenses. All students should be eligible for this.
 
-#### What expenses are eligible?
+[See here](https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-llc) for more information on both credits.
+
+_What expenses are eligible?_
 
 Qualified expenses include tuition, fees, books, and equipment but not room and board (even if paid to the university). Steward grads do not have to pay for tuition and you shouldn’t pay for books out of your own money, but you can claim the semester fees under these credits!
 
@@ -149,7 +154,7 @@ Fellowship recipients do not have to pay FICA/payroll taxes because they are not
 
 _Federal_
 
-Your federal income tax must be paid quarterly by the deadlines listed here (https://www.irs.gov/faqs/estimated-tax/individuals/individuals-2). You can use Form 1040-ES to calculate what you owe in each quarter. Note that fellowship amounts are not distributed evenly over the year, so you may not owe taxes in every quarter. If you fail to meet these deadlines then you will be charged a fee when you file your taxes.
+Your federal income tax must be paid quarterly by the deadlines listed [here](https://www.irs.gov/faqs/estimated-tax/individuals/individuals-2). You can use Form 1040-ES to calculate what you owe in each quarter. Note that fellowship amounts are not distributed evenly over the year, so you may not owe taxes in every quarter. If you fail to meet these deadlines then you will be charged a fee when you file your taxes.
 
 Alternatively, you can pay the entire year’s amount by the first deadline and skip the remaining quarters. This is what I recommend if you can afford it.
 
