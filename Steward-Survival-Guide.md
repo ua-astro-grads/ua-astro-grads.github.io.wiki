@@ -112,7 +112,7 @@ Fellowship recipients (specifically NSF fellows) may receive more.
 
 ### How much do I owe in taxes?
 
-Your total tax burden (state + federal + FICA) should be approximately **,634**. This is split between $2,051 in federal income taxes, $643 in state income taxes, and $940 in payroll taxes (FICA). The FICA tax is only withheld for the money you earn in the summer – during the school year, you are [exempt from FICA taxes](https://www.irs.gov/charities-non-profits/student-exception-to-fica-tax) as you are a full-time student. Fellowship recipients do not owe FICA taxes.
+Your total tax burden (state + federal + FICA) should be approximately **$3,634**. This is split between $2,051 in federal income taxes, $643 in state income taxes, and $940 in payroll taxes (FICA). The FICA tax is only withheld for the money you earn in the summer – during the school year, you are [exempt from FICA taxes](https://www.irs.gov/charities-non-profits/student-exception-to-fica-tax) as you are a full-time student. Fellowship recipients do not owe FICA taxes.
 
 Note that the amount will vary if you have additional sources of income, deductions, or if you don’t file as single. You can also **reduce this amount** using the education tax credits mentioned below.
 
