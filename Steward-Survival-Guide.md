@@ -61,7 +61,7 @@ Bus routes stopping near Steward include 4, 5, 102X, 103X, 105X, and 15. See the
 
 ## By car
 
-*TODO*
+This section gets its own separate page because it's as long as the rest of this page on its own. [Parking is _fun_!](https://github.com/ua-astro-grads/ua-astro-grads.github.io/wiki/Commuting-By-Car) 
 
 # Paychecks and budgeting
 
