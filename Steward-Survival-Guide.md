@@ -92,9 +92,72 @@ Summer pay requires a form to be submitted to `so-gradsupport@as.`.... You shoul
 
 Messages about approving your timesheet can be safely ignored, as SOBO pre-fills them for you. You should still make sure your paycheck arrives on schedule, though, as mistakes can happen!
 
-## NSF Fellowships (and tax liability)
+## Taxes
 
-*TODO*
+Tax laws for graduate students can be ambiguous. The following information is the result of hours of Googling on my part. Disclaimer: if you get in trouble for following this advice, _it ain’t my fault._ - A. Bixel
+
+### How much money will I make?
+
+The total stipend received in each semester is currently:
+
+Spring: $9,200
+Summer: $12,296
+Fall: $9,200
+Total: $30,696
+
+Fellowship recipients (specifically NSF fellows) may receive more.
+
+### How much do I owe in taxes?
+
+Your total tax burden (state + federal + FICA) should be approximately **,634**. This is split between $2,051 in federal income taxes, $643 in state income taxes, and $940 in payroll taxes (FICA). The FICA tax is only withheld for the money you earn in the summer – during the school year, you are exempt from FICA taxes as you are a full-time student (https://www.irs.gov/charities-non-profits/student-exception-to-fica-tax). Fellowship recipients do not owe FICA taxes.
+
+Note that the amount will vary if you have additional sources of income, deductions, or if you don’t file as single. You can also **reduce this amount** using the education tax credits mentioned below.
+
+### Do I have to pay taxes on my tuition waiver? On my health insurance?
+
+No (https://www.irs.gov/publications/p525, see “Tuition Reduction”) and no (https://www.irs.gov/businesses/small-businesses-self-employed/employee-benefits).
+
+### What forms should I file?
+
+_Federal:_ If you want to claim the education credits mentioned below, you have to file form 1040. Otherwise, you can file 1040EZ using your W-2.
+
+_State:_ Form 140.
+
+### American Opportunity Credit / Lifetime Learning Credit
+
+The AOC and LLC are tax credits (amounts which you can deduct from your income tax) based on your education-related expenses during the tax year (not the school year). You cannot claim both credits in a given year. To claim either credit, you must fill out Form 8863 and enter the credit amount on your Form 1040 (not 1040EZ).
+
+The AOC allows you to deduct 100% of your first $2,500 of educational expenses and 20% of the next $2,000. This credit is only eligible to students who have not completed four years of post-secondary education at the start of the tax year. In other words most first-year students should be eligible, assuming you finished a four-year undergraduate program in the spring.
+
+The LLC allows you to deduct 20% of your first $10,000 of educational expenses. All students should be eligible for this.
+
+#### What expenses are eligible?
+
+Qualified expenses include tuition, fees, books, and equipment but not room and board (even if paid to the university). Steward grads do not have to pay for tuition and you shouldn’t pay for books out of your own money, but you can claim the semester fees under these credits!
+
+Note that these credits only apply to amounts you pay yourself. Tuition/fees/etc. paid for by someone else are not eligible. Your tuition reimbursement is not eligible.
+
+### Fellowships
+
+So you’ve won a fellowship. Congrats! Now you get to do more paperwork.
+
+Fellowships are still subject to state and federal income taxes, but this amount will not be withheld when you receive the money. Instead, you have to pay your taxes directly to the IRS or AZ Department of Revenue.
+
+_FICA tax_
+
+Fellowship recipients do not have to pay FICA/payroll taxes because they are not on payroll (the fellowship amount is not reported on Form W2). You are also not self-employed, so you do not pay the self-employment tax.
+
+_Federal_
+
+Your federal income tax must be paid quarterly by the deadlines listed here (https://www.irs.gov/faqs/estimated-tax/individuals/individuals-2). You can use Form 1040-ES to calculate what you owe in each quarter. Note that fellowship amounts are not distributed evenly over the year, so you may not owe taxes in every quarter. If you fail to meet these deadlines then you will be charged a fee when you file your taxes.
+
+Alternatively, you can pay the entire year’s amount by the first deadline and skip the remaining quarters. This is what I recommend if you can afford it.
+
+When you file your taxes in the spring, you will have to file Form 1040 and attach Schedule 5. On line 66 of Schedule 5, enter the total amount paid throughout the year.
+
+_State_
+
+You don’t have to pay your state taxes in advance, but you will have to pay the state when you file your Form 140.
 
 # While you're here
 
