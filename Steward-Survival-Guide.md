@@ -77,7 +77,7 @@ Especially important for first-years, who may be on a tight budget due to moving
 
 ## Graduate RA/TA stipends
 
-Stipends go through university payroll, processed on alternating weeks. As of 2018-19, the stipend is $30,300. You'd think this would mean a paycheck of about $1100 ($30300 / 26 weeks), but you'd be wrong!
+Stipends go through university payroll, processed on alternating weeks. As of 2018-19, the stipend is $30,696. You'd think this would mean a paycheck of about $1100 (90% of $30,696 / 26 weeks), but you'd be wrong!
 
 The powers that be have decided that we are only half-time employees during the school year (Fall and Spring semesters, when we're ostensibly taking classes), and full-time employees during the summer.
 
@@ -94,19 +94,16 @@ Messages about approving your timesheet can be safely ignored, as SOBO pre-fills
 
 ## Taxes
 
-Tax laws for graduate students can be ambiguous. The following information is the result of hours of Googling on my part. Disclaimer: if you get in trouble for following this advice, _it ain’t my fault._ - A. Bixel
+**Disclaimer:** Tax laws for graduate students can be ambiguous. The following information is the result of hours of Googling on my part. Confirm everything here with your tax preparer and your own research. In other words, if you get in trouble for following this advice _**it ain’t my fault.**_ — A. Bixel
 
 ### How much money will I make?
 
 The total stipend received in each semester is currently:
 
-Spring: $9,200
-
-Summer: $12,296
-
-Fall: $9,200
-
-Total: $30,696
+  - Spring: $9,200
+  - Summer: $12,296
+  - Fall: $9,200
+  - **Total:** $30,696
 
 Fellowship recipients (specifically NSF fellows) may receive more.
 
@@ -122,9 +119,13 @@ Note that the amount will vary if you have additional sources of income, deducti
 
 ### What forms should I file?
 
-_Federal:_ If you want to claim the education credits mentioned below, you have to file form 1040. Otherwise, you can file 1040EZ using your W-2.
+#### Federal
 
-_State:_ Form 140.
+If you want to claim the education credits mentioned below, you have to file form 1040. Otherwise, you can file 1040EZ using your W-2.
+
+#### State
+
+Form 140.
 
 ### American Opportunity Credit / Lifetime Learning Credit
 
@@ -136,7 +137,7 @@ The LLC allows you to deduct 20% of your first $10,000 of educational expenses. 
 
 [See here](https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-llc) for more information on both credits.
 
-_What expenses are eligible?_
+#### What expenses are eligible?
 
 Qualified expenses include tuition, fees, books, and equipment but not room and board (even if paid to the university). Steward grads do not have to pay for tuition and you shouldn’t pay for books out of your own money, but you can claim the semester fees under these credits!
 
@@ -148,11 +149,11 @@ So you’ve won a fellowship. Congrats! Now you get to do more paperwork.
 
 Fellowships are still subject to state and federal income taxes, but this amount will not be withheld when you receive the money. Instead, you have to pay your taxes directly to the IRS or AZ Department of Revenue.
 
-_FICA tax_
+#### FICA tax
 
 Fellowship recipients do not have to pay FICA/payroll taxes because they are not on payroll (the fellowship amount is not reported on Form W2). You are also not self-employed, so you do not pay the self-employment tax.
 
-_Federal_
+#### Federal
 
 Your federal income tax must be paid quarterly by the deadlines listed [here](https://www.irs.gov/faqs/estimated-tax/individuals/individuals-2). You can use Form 1040-ES to calculate what you owe in each quarter. Note that fellowship amounts are not distributed evenly over the year, so you may not owe taxes in every quarter. If you fail to meet these deadlines then you will be charged a fee when you file your taxes.
 
@@ -160,7 +161,7 @@ Alternatively, you can pay the entire year’s amount by the first deadline and 
 
 When you file your taxes in the spring, you will have to file Form 1040 and attach Schedule 5. On line 66 of Schedule 5, enter the total amount paid throughout the year.
 
-_State_
+#### State
 
 You don’t have to pay your state taxes in advance, but you will have to pay the state when you file your Form 140.
 
