@@ -126,7 +126,7 @@ If you want to claim the education credits mentioned below, you have to file for
 
 #### State
 
-Form 140.
+Form 140EZ.
 
 ### American Opportunity Credit / Lifetime Learning Credit
 
@@ -164,7 +164,7 @@ When you file your taxes in the spring, you will have to file Form 1040 and atta
 
 #### State
 
-You don’t have to pay your state taxes in advance, but you will have to pay the state when you file your Form 140.
+You don’t have to pay your state taxes in advance, but you will have to pay the state when you file your Form 140EZ.
 
 # While you're here
 
