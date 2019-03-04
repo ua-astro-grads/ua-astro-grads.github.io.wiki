@@ -95,7 +95,11 @@ Messages about approving your timesheet can be safely ignored, as SOBO pre-fills
 
 ## Taxes
 
-**Disclaimer:** Tax laws for graduate students can be ambiguous. The following information is the result of hours of Googling on my part. Confirm everything here with your tax preparer and your own research. In other words, if you get in trouble for following this advice _**it ain’t my fault.**_ — A. Bixel
+**Disclaimer:** Tax laws for graduate students can be ambiguous. The following information is the result of hours of Googling on my part. Confirm everything here with your tax preparer and your own research. In other words, if you get in trouble for following this advice _**it ain’t my fault.**_
+
+Also: this advice should only be considered valid for US citizens/residents.
+
+— A. Bixel
 
 ### How much money will I make?
 
