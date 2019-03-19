@@ -8,6 +8,7 @@
     - [By car](#by-car)
   - [Paychecks and budgeting](#paychecks-and-budgeting)
     - [Deferring student fees](#deferring-student-fees)
+    - [Waiving athletics fee](#waiving-athletics-fee)
     - [Graduate RA/TA stipends](#graduate-rata-stipends)
     - [Taxes](#taxes)
   - [While you're here](#while-youre-here)
@@ -75,6 +76,12 @@ That said, there are also mandatory student fees (approx. $700 of them). **You d
 ## Deferring student fees
 
 Especially important for first-years, who may be on a tight budget due to moving expenses, is the [Graduate Assistant/Associate Deferment Plan](https://grad.arizona.edu/forms/financial-resources/graduate-assistantassociate-deferment-plan-enrollment). *Note: you should fill out this form a couple weeks before the fees are due just to make sure the paperwork will be processed. This will give you an extra ~3 months to pay off the fees.*
+
+## Waiving athletics fee
+
+The semesterly student fees include a $25 athletics fee. This fee can be waived by graduate students but this must be done manually every year/semester(?). If you choose to pay the fee, or fail to waive it in time, it grants you free access to most sports' games. It does not include football or men's basketball.
+
+_TODO: add directions on how to waive next time it comes up_
 
 ## Graduate RA/TA stipends
 
