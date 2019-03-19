@@ -19,6 +19,11 @@
     - [Travel](#travel)
     - [Free stuff](#free-stuff)
     - [Discounts](#discounts)
+  - [Where to buy stuff in Tucson](#where-to-buy-stuff-in-tucson)
+    - [Bikes](#bikes)
+    - [Furniture](#furniture)
+    - [Other](#other)
+
 
 # Important contact info
 
@@ -39,6 +44,8 @@ The Business Office can process your hiring paperwork as long as you can get the
 
 Choosing a place to live depends in part on how you're planning to get to campus. See the [Commuting](#commuting) section for your options.
 
+Check out [where to buy stuff](#where-to-buy-stuff-in-tucson) after you move here.
+
 # Commuting
 
 ## By bicycle
@@ -47,10 +54,7 @@ Tucson is very bike-friendly. From east of campus, the 3rd St bicycle boulevard 
 
 Bike racks are everywhere on campus, with a couple at Steward itself. Be sure to use a **U-lock** if you want your bike to be there when you return. (It's also a good idea to remove any lights or bags.)
 
-Bike shops to buy bikes near to Campus:
-
-- New bikes: [Fair Wheel bikes](https://goo.gl/maps/oKRhTyEfsHR2)
-- Used bikes: [BICAS](https://goo.gl/maps/2G5wyrwLtUL2)
+See [where to buy stuff](#where-to-buy-stuff-in-tucson) for suggested bike shops.
 
 ## By bus or streetcar
 
@@ -238,3 +242,26 @@ Many local businesses offer student discounts with a CatCard ID, though it may n
   - [Apple](https://www.apple.com/us-hed/shop) - various discounts on new computers and iPads
   - [New York Times](https://www.nytimes.com/subscriptions/edu/lp8LQFK.html) - $1/wk (or $30/yr)
   - [Nike](https://www.nike.com/us/en_us/c/help/student-discount) - 10% off for students
+
+# Where to buy stuff in Tucson
+
+## Bikes
+### New 
+- [Fair Wheel bikes](https://goo.gl/maps/oKRhTyEfsHR2)
+- [Sonoran Cycles](https://goo.gl/maps/EosqGFmZ6QA2) - 10% student discount and [the best](https://www.instagram.com/p/BtGtv9LjJXf/?utm_source=ig_web_copy_link) [shop pups](https://www.instagram.com/p/BoKO4-0jVfH/?utm_source=ig_web_copy_link)
+
+### Used
+- [BICAS](https://goo.gl/maps/2G5wyrwLtUL2)
+
+### Deals
+Many shops will have "Back to school" sales in August and January.
+
+Perhaps the best place to get a deal on a new bike is the biannual [GABA bike swap](https://www.bikegaba.org/content.aspx?page_id=4002&club_id=307669&item_id=911902&eml=1), normally in April and November. This is where many of the local shops liquidate unsold inventory at steep discounts. Arrive early though, sometimes entrepreneurs will buy entire inventories and truck them south of the border.
+
+## Furniture
+- [UA Surplus Store](https://goo.gl/maps/jhKcnxd7KxE2) - you never know what they'll have but it'll be cheap (notably the $1 chairs)
+- [Sam Levitz Furniture](https://www.samlevitz.com/stores/) - 10% student discount
+- [IKEA](https://goo.gl/maps/AETvxoo1Vsq) - about 90 min away in Tempe
+
+## Other
+- [SWS Computers](https://goo.gl/maps/YZZbw66m3mu) - probably the only real computer parts store in Tucson
