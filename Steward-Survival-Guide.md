@@ -208,7 +208,7 @@ The `#social` channel on Slack is your resource for ad-hoc organizing. None of t
 
 ## Computer stuff
 
-For computer issues, Trey Gacon (`fsg3@email.`...) is one of the knowledgable parties. If he doesn't know the answer, he'll be able to direct you to someone who does. The faculty member most involved with computing is Phil Pinto (`ppinto@as.`...), the "Computing Czar".
+For computer issues, Trey Gacon (`fsg3@email.`...) is one of the knowledgable parties. If he doesn't know the answer, he'll be able to direct you to someone who does. The faculty member most involved with computing is Phil Pinto (`ppinto@as.`...), the "Computing Czar". If your issue cannot be resolved within the department, the **ONLY** way to contact University IT is via the [24/7 Hotline](https://it.arizona.edu/service/247-it-support) (seriously, even Trey and Phil have to use this). 
 
 For University HPC issues, `hpc-consult@list.`... directs your question to the HPC consultant team at UA.
 
