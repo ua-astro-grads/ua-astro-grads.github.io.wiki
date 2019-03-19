@@ -53,7 +53,7 @@ Other points of note on garages:
 
 * **There is a time in the evening where all the garages will just let you out** (just approach the bar, it will lift even without inserting a ticket), but it’s not clearly stated anywhere. Reports conflict but generally agree it’s sometime between 8 pm and midnight.
 
-* **Even with a parking garage permit, you are still not guaranteed a spot**. If the garage is full and you have a permit, then you will either be denied access or you will slowly circle the inside of the garage for an hour waiting for a spot. Cherry garage fills up very fast, so try to get in before 10 AM to have some guaranteed parking spot.
+* **Garages fill up fast**. The garages are monitored and will not allow non-permit holders to enter if it is full. A LED sign near the entrance will read "FULL". **Permit holders are guaranteed a space**, even if the garage is full. Arriving after 10am will make it more difficult to find a space, plan to spend additional time driving through the garage to find one, at least in the shade. Typically there are always spaces available on the roof and on the down ramps from the roof. 
 
 * _**Again, all bets are off on game days**_. Most of the garages will have flat event parking with attendants taking cash or cards: pretty sure price increases with proximity to stadium, and whatever that secret exit time is definitely way later, past midnight. If it’s one of the big games where the administration actually sends out an email recommending that all employees be allowed to leave early to free up parking, you’re better off just working from home.
 
@@ -108,4 +108,3 @@ Some common streets are between Broadway and 7th street for south of campus. The
 * If you need to go to Parking and Transportation to buy a permit, you can park at 6th Street garage. Parking and Transportation will validate your 6th street garage parking ticket so you don’t have to pay for it.
 * If you need to go left on Campbell at rush hour don’t try to do it from Enke Drive: go to Speedway or go down to 6th first so you can get a left turn light.
 * It’s really easy to miss the 6th Street Garage entrance that is on 6th. 
-
