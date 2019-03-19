@@ -230,7 +230,11 @@ Work travel *is* work, but if you enjoy traveling it can be considered a fringe 
   - [GitHub Student](https://education.github.com/students) - Credits for Heroku, Travis-CI private builds, and other services. (GitHub now has free private repos for everyone, so you don't need to confirm student status to get that.)
 
 ## Discounts
+Many local businesses offer student discounts with a CatCard ID, though it may not be advertised or clearly posted. It never hurts to ask.
 
+  - [Amazon Prime](https://www.amazon.com/gp/help/customer/display.html?nodeId=201895520) - 6 month free trial and $59/yr after
   - [Spotify + Hulu + Showtime](https://www.spotify.com/us/student/) - all three for $5/mo ($60/yr)
+  - [Apple Music](https://support.apple.com/en-us/HT205928) - $5/mo
+  - [Apple](https://www.apple.com/us-hed/shop) - various discounts on new computers and iPads
   - [New York Times](https://www.nytimes.com/subscriptions/edu/lp8LQFK.html) - $1/wk (or $30/yr)
   - [Nike](https://www.nike.com/us/en_us/c/help/student-discount) - 10% off for students
