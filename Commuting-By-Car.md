@@ -16,6 +16,8 @@ If you’re driving to campus, you have a couple of parking options, of course a
 
 You can find a full map of campus parking [here](https://parking.arizona.edu/docs/maps/parking-map-web-18-19.pdf).
 
+If you're on campus and need a jump start or other vehicle help, call UA Motorist Assistance at 520-621-2886. They will send someone to help you within a reasonable amount of time.
+
 This page was co-written by Erin Maier and Jhen Lumbres: feel free to contact one of us if anything is unclear.
 
 # Parking’s Most Annoying Burden: Game Days
