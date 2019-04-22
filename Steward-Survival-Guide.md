@@ -50,7 +50,7 @@ Check out [where to buy stuff](#where-to-buy-stuff-in-tucson) after you move her
 
 ## By bicycle
 
-Tucson is very bike-friendly. From east of campus, the 3rd St bicycle boulevard is the easiest route into campus. (Bicycle boulevards prioritize bike traffic and minimize car traffic.)
+Tucson is very bike-friendly. From east of campus, the 3rd St bicycle boulevard is the easiest route into campus. From the west, University Blvd starts on Main Ave and goes all the way through campus. From the north, Mountain Ave is your best bet. (Bicycle boulevards prioritize bike traffic and minimize car traffic.)
 
 Bike racks are everywhere on campus, with a couple at Steward itself. Be sure to use a **U-lock** if you want your bike to be there when you return. (It's also a good idea to remove any lights or bags.)
 
@@ -254,7 +254,7 @@ Many local businesses offer student discounts with a CatCard ID, though it may n
 - [BICAS](https://goo.gl/maps/2G5wyrwLtUL2)
 
 ### Deals
-Many shops will have "Back to school" sales in August and January.
+Many shops will have "Back to school" sales in August and January - however, their stocks may be picked over by September.
 
 Perhaps the best place to get a deal on a new bike is the biannual [GABA bike swap](https://www.bikegaba.org/content.aspx?page_id=4002&club_id=307669&item_id=911902&eml=1), normally in April and November. This is where many of the local shops liquidate unsold inventory at steep discounts. Arrive early though, sometimes entrepreneurs will buy entire inventories and truck them south of the border.
 
