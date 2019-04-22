@@ -42,7 +42,7 @@ The Steward Observatory Business Office wants ample time to process your new hir
 
 The Business Office can process your hiring paperwork as long as you can get them your [acceptable documents](https://www.uscis.gov/i-9-central/acceptable-documents) by that date, *even if you haven't moved to Arizona yet*. Michelle Cournoyer (`michelle@email.`...) can assist with instructions for FedExing original documents for verification.
 
-Choosing a place to live depends in part on how you're planning to get to campus. See the [Commuting](#commuting) section for your options.
+Choosing a place to live depends in part on how you're planning to get to campus. See the [Commuting](#commuting) section for your options. This [map](https://www.google.com/maps/d/u/0/viewer?msa=0&ll=32.22995871808553%2C-110.914536&spn=0.116733%2C0.250797&z=9&mid=1ZyO-Vr-UokHKvE8xF978_KeEet4) shows where students have lived over the past years. Feel free to contact someone if you have questions about a neighborhood or particular area.
 
 Check out [where to buy stuff](#where-to-buy-stuff-in-tucson) after you move here.
 
