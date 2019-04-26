@@ -183,7 +183,8 @@ When you file your taxes in the spring, you will have to file Form 1040 and atta
 You don’t have to pay your state taxes in advance, but you will have to pay the state when you file your Form 140EZ.
 
 ## Living Expenses
-Perhaps one of the best things about being a grad student in Tucson is the low cost of living. Below are some estimates of common expenses based on a small survey of grad students. Your actual cost of living is highly dependent of your own decisions and how lavish you are, but its possible to live very cheaply in Tucson. Many students rent a house or apartment for a similar cost of a single room in a shared house in many other places. Living with roommates will minimize your expenses. Over the years a number of students have actually purchased houses or apartments. Just because your a student doesn't mean you can't be a home owner and in Tucson it is certainly easier(cheaper) than other places.
+
+Perhaps one of the best things about being a grad student in Tucson is the low cost of living. Below are some estimates of common expenses based on a small survey of grad students in April 2019. Your actual cost of living is highly dependent of your own decisions and how lavish you are, but it's possible to live very cheaply in Tucson. Many students rent a house or apartment for a similar cost of a single room in a shared house in many other places. Living with roommates will minimize your expenses. Over the years a number of students have actually purchased houses or apartments. Just because you're a student doesn't mean you can't be a home owner and in Tucson it is certainly easier (cheaper) than other places.
 
 
 | Expense | Period | Mean | Range |
