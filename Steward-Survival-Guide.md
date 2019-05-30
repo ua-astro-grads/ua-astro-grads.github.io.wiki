@@ -23,6 +23,7 @@
   - [Where to buy stuff in Tucson](#where-to-buy-stuff-in-tucson)
     - [Bikes](#bikes)
     - [Furniture](#furniture)
+    - [Food & Drink](#food--drink)
     - [Other](#other)
 
 
@@ -34,10 +35,11 @@
   - HR helpdesk (`hrsolutions@email.`...) will direct your email to someone within University HR who can answer questions about their frankly mystifying website.
   - [Graduate student directory](https://www.as.arizona.edu/people/grad_students) (with pictures!)
   - [Master directory for Steward](https://www.as.arizona.edu/people/masterlist) (with office numbers!)
+  - [Mailing lists](https://www.as.arizona.edu/mail-alias-list)
 
 # Moving to Tucson
 
-Tucson's main exports are sunsets 🌆, college degrees 👩‍🎓, and the cactus emoji 🌵. You'll love it here. The environment can be harsh, so stay out of the sun and drink more water than you think you need! You should watch out for the wildlife (🐗, 🐱, 🦂) in rural areas and park lands, but they mostly keep to themselves. (Relatedly, as with any city, lock your bike and don't leave valuables in your car.)
+Tucson's main exports are sunsets 🌆, college degrees 👩‍🎓, and the cactus emoji 🌵. You'll love it here. The environment can be harsh, so stay out of the sun and drink more water than you think you need! You should watch out for the wildlife (🐗, 🐱, 🦂) in rural areas and park lands, but they mostly keep to themselves. (Relatedly, as with any city, lock your bike with a solid U-lock and don't leave valuables in your car.)
 
 The Steward Observatory Business Office wants ample time to process your new hire paperwork, and will usually recommend that you arrive by July 31. This is still weeks before classes start, and for new graduates on a budget may cause financial distress.
 
@@ -51,11 +53,17 @@ Check out [where to buy stuff](#where-to-buy-stuff-in-tucson) after you move her
 
 ## By bicycle
 
-Tucson is very bike-friendly. From east of campus, the 3rd St bicycle boulevard is the easiest route into campus. From the west, University Blvd starts on Main Ave and goes all the way through campus. From the north, Mountain Ave is your best bet. (Bicycle boulevards prioritize bike traffic and minimize car traffic.)
+Tucson is very bike-friendly. (See [where to buy stuff](#where-to-buy-stuff-in-tucson) for suggested bike shops.) From east of campus, the 3rd St bicycle boulevard is the easiest route into campus. From the west, University Blvd starts on Main Ave and goes all the way through campus. From the north, Mountain Ave is your best bet. (Bicycle boulevards prioritize bike traffic and minimize car traffic.)
 
 Bike racks are everywhere on campus, with a couple at Steward itself. Be sure to use a **U-lock** if you want your bike to be there when you return. (It's also a good idea to remove any lights or bags.)
 
-See [where to buy stuff](#where-to-buy-stuff-in-tucson) for suggested bike shops.
+There is a *free* Steward Observatory "secure bicycle yard" located between the trailer and the business office (see map below). The steps to gain access are as follows:
+
+  - Complete [this form](https://drive.google.com/file/d/16O6INVb7Yy631S_ttd3-u_8IbGx6XeAc/view?usp=sharing) (UA NetID required to download)
+  - Present form to administrative assistant in the Director's Office along with your CatCard
+  - Get a code and use it to store your bike in the enclosure
+
+![secure bicycle yard location at Steward Observatory](https://i.imgur.com/OErKpe0.png)
 
 ## By bus or streetcar
 
@@ -75,8 +83,9 @@ Every year, people try to get an estimate of their take-home pay from the Busine
 
 Before you've even started classes, you'll probably receive a tuition bill from the Bursar's office. **You are not responsible for paying your own tuition as a graduate student in Steward Observatory. You also do not have to pay the *student health insurance* fee listed on the tuition bill.**
 
-That said, there are also mandatory student fees (approx. $700 of them). **You do have to pay these, and they are due before the first day of classes.**  See the next section for information on deferring the payment until you actually have the money. If you are an international student, either on a F-1 or a J-1 visa, you will need pay an extra $100 per semester which is used for international office's fees and maintaining your visa status and will be charged after a month of starting classes. Plus, for international students, there will be a **one-time** enrollment fee which is $395.
+That said, there are also mandatory student fees (approx. $700 of them). **You do have to pay these, and they are due before the first day of classes.**  See the next section for information on deferring the payment until you actually have the money.
 
+If you are an international student, either on a F-1 or a J-1 visa, you will need pay an extra $100 per semester which is used for international office's fees and maintaining your visa status and will be charged after a month of starting classes. Plus, for international students, there will be a **one-time** enrollment fee which is $395.
 
 ## Deferring student fees
 
@@ -279,6 +288,31 @@ Perhaps the best place to get a deal on a new bike is the biannual [GABA bike sw
 - [UA Surplus Store](https://goo.gl/maps/jhKcnxd7KxE2) - you never know what they'll have but it'll be cheap (notably the $1 chairs)
 - [Sam Levitz Furniture](https://www.samlevitz.com/stores/) - 10% student discount
 - [IKEA](https://goo.gl/maps/AETvxoo1Vsq) - about 90 min away in Tempe
+
+## Food & Drink
+
+### Groceries
+
+  - Trader Joe's (all over, though the Campbell and Ft. Lowell one is the only one with booze) -- Cheap produce and other ingredients (in quantities suitable for the individual student!)
+  - Lee Lee International Supermarket -- Surprisingly wide variety of dry and frozen foods from all over the world, as well as (mostly Asian) produce and perishables. Pretty cheap, but pretty far out of town.
+  - Safeway -- *TODO clarify where/when the student discount works.*
+
+### Restaurants
+
+A wise older graduate student told me Tucson is big enough to have "one of everything". What they meant was: there's generally (at least) one good option for most major cuisines and types of food. Rather than attempt to be comprehensive here, I suggest checking [Tucson Foodie](http://tucsonfoodie.com) every so often (or following them on social media). The grads Slack is a good place to ask if you want personal endorsements.
+
+### Coffee & Tea
+
+For midday coffee runs, ordered by distance from Steward:
+
+  - Maggie the Coffee Machine -- In the Interaction Area. Espresso on a bill-you-later basis, courtesy your Astronomy Grad Council.
+  - 5th Floor Coffee Club -- Drip coffee by monthly subscription. See Cindy Kontowicz in the office by the elevator on the 5th floor, or pay as you go.
+  - Scoop Ice Creamery (in the Student Union Memorial Center) -- cheap cold brew if you bring your own cup, and better espresso drinks than Starbucks
+  - Starbucks (next to the the UA Library main entrance) -- It's Starbucks.
+  - [Catalyst Cafe](https://goo.gl/maps/1yf5NXT9BT7BwZxc9) -- **Inside** the BIO5 building. Follow the streetcar tracks under Speedway, then hang a left into the next building.
+  - Caffe Luce -- Cafe and roasting company on Euclid by the Main Gate. Good place to hide out and read a paper (or write one).
+  - Scented Leaf Tea House -- The other popular hangout by the Main Gate, around the corner from Caffe Luce. As the name suggests, they specialize in tea.
+  - [Slot Canyon Cafe](https://goo.gl/maps/doVDee49iqeLaSWx6) -- **Inside** the ENR2 building. (And since it's a University building, you can chill there and nobody can insist you buy a drink to stay. Which is good, because the espresso drinks are meh.)
 
 ## Other
 - [SWS Computers](https://goo.gl/maps/YZZbw66m3mu) - probably the only real computer parts store in Tucson
