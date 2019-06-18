@@ -258,6 +258,7 @@ Work travel *is* work, but if you enjoy traveling it can be considered a fringe 
 
   - [Adobe Creative Cloud](http://odl.arizona.edu/adobe) - entire suite free for student use
   - [GitHub Student](https://education.github.com/students) - Credits for Heroku, Travis-CI private builds, and other services. (GitHub now has free private repos for everyone, so you don't need to confirm student status to get that.)
+  - [Kanopy for University of Arizona](https://arizona.kanopy.com/welcome/frontpage) - Free streaming of a rotating collection of films (via the UA Library)
 
 ## Discounts
 Many local businesses offer student discounts with a CatCard ID, though it may not be advertised or clearly posted. It never hurts to ask.
