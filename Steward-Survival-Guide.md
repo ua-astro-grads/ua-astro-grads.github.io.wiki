@@ -93,9 +93,9 @@ Especially important for first-years, who may be on a tight budget due to moving
 
 ## Waiving athletics fee
 
-The semesterly student fees include a $25 athletics fee. This fee can be waived by graduate students but this must be done manually every year/semester(?). If you choose to pay the fee, or fail to waive it in time, it grants you free access to most sports' games. It does not include football or men's basketball.
+The semesterly student fees include a $25 athletics fee. This fee can be waived by graduate students but this must be done manually at the beginning of every fall semester. If you choose to pay the fee, or fail to waive it in time, it grants you free access to most sports' games. It does not include football or men's basketball.
 
-_TODO: add directions on how to waive next time it comes up_
+[See this page for directions on how to waive the fee.](https://github.com/ua-astro-grads/ua-astro-grads.github.io/wiki/How-to-Waive-Athletics-Fee)
 
 ## Graduate RA/TA stipends
 
