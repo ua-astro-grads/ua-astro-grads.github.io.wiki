@@ -8,7 +8,7 @@ This is a general explanation page for paperwork that you will/may have to do at
   - [Announcement of Doctoral Comprehensive Exam](#announcement-of-doctoral-comprehensive-exam)
   - [Prospectus](#prospectus)
 - [Getting Your Master's Degree](#getting-your-masters-degree)
-- [Dissertation Defense](#dissertation-defense)
+- [Your Dissertation Defense](#your-dissertation-defense)
 
 # The Oral Prelim
 
