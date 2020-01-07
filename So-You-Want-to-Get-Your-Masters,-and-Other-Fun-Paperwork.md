@@ -5,8 +5,8 @@ This is a general explanation page for paperwork that you will/may have to do at
 - [Setting up Your Oral Prelim](#oral-prelim)
   -[Plan of Study](#plan-of-study)
   -[Comp Exam Committee Appointment Form](#comp-exam-committee-appointment-form)
-  -[Announcement of Doctoral Comprehensive Exam)(#announcement-of-doctoral-comprehensive-exam)
-- [Getting Your Master's Degree](#masters-degree)
+  -[Announcement of Doctoral Comprehensive Exam](#announcement-of-doctoral-comprehensive-exam)
+- [Getting Your Master's Degree](#getting-your-masters-degree)
 - [Setting up Your Defense](#setting-up-your-defense)
 
 # The Oral Prelim
