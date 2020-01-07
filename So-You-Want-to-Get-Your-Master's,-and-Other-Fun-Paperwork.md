@@ -8,6 +8,10 @@ This is a general explanation page for paperwork that you will/may have to do at
   - [Announcement of Doctoral Comprehensive Exam](#announcement-of-doctoral-comprehensive-exam)
   - [Prospectus](#prospectus)
 - [Getting Your Master's Degree](#getting-your-masters-degree)
+  - [Request For Change of Program Form](#request-for-change-of-program-form)
+  - [Master's Plan of Study](#masters-plan-of-study) 
+  - [Master's/Specialist Committee Appointment Form](#masters-specialist-committee-appointment-form)
+  - [other steps, TBD](#other-steps)
 - [Your Dissertation Defense](#your-dissertation-defense)
 
 # The Oral Prelim
@@ -66,7 +70,29 @@ Sometime during (or after?) this whole process you'll need to submit a Prospectu
 
 # Getting Your Master's Degree
 
-TBD
+This section is under development.
+
+This details the process for formally receiving your Master's degree post-oral prelim, which we are allowed to do on the way to the Ph.D. The initial process is very similar to the Oral Prelim process, with some subtleties.
+
+## Request for Change of Program Form
+
+First, you need to have the Astronomy M.S. added to your active programs of study. To do this you need to fill out the [Request for Change of Program Form](https://arizona.app.box.com/v/grad-gsas-changeprogram). Most of the form is fairly straightforward. The applicable box to check is "Adding Second Program." Currently unclear on whether effective date can be retroactive or not - I (Erin) filled mine out at the very end of Fall 2019 and requested for it to be effective as of that semester and was approved but unsure if that actually counted as retroactive. 
+
+Give this form to Michelle to process and within a few days you should receive an email from the Graduate College telling you they have processed the request and added you to the Astronomy and Astrophysics MS effective [whatever semester you specified]. 
+
+You will now have access to a new section of forms on Gradpath specifically for the MS!
+
+## Master's Plan of Study
+
+Our old friend the Plan of Study! Yes, you need to fill one out for the Master's also. The subtlety here is that you can't just select all of your coursework and research credits so far - you can only share 30 credits with your Ph.D. program. The generic UA requirements for an MS are 30 credits of which at least 24 must be non-thesis. I (Erin) selected all the core courses, 8 credits of electives, and 5 of my ASTR 900 credits and sent it in. (...re-sent it in because my initial one got rejected by the College when I put in All The Credits. Thus. Don't do that!)
+
+## Master's/Specialist Committee Appointment Form
+
+TBD (Erin hasn't gotten here yet, so this is waiting til then unless someone who has already done it wants to fill it in)
+
+## Other steps
+
+TBD (see above.)
 
 # Your Dissertation Defense
 
