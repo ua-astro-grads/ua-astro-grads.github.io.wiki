@@ -8,7 +8,7 @@ This is a general explanation page for paperwork that you will/may have to do at
   - [Announcement of Doctoral Comprehensive Exam](#announcement-of-doctoral-comprehensive-exam)
   - [Prospectus](#prospectus)
 - [Getting Your Master's Degree](#getting-your-masters-degree)
-- [Setting up Your Defense](#setting-up-your-defense)
+- [Dissertation Defense](#dissertation-defense)
 
 # The Oral Prelim
 
@@ -70,7 +70,7 @@ Sometime during (or after?) this whole process you'll need to submit a Prospectu
 
 TBD
 
-# Setting Up Your Defense
+# Your Dissertation Defense
 
 TBD (I defer to the expertise of older graduate students here)
 
