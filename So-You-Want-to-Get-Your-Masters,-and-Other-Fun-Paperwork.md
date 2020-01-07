@@ -32,7 +32,8 @@ This is ideally something you fill out early on with your adviser, but as long a
 
 * Do not add other courses you may want to take in the future. They won't let you formally advance to candidacy unless all actual COURSEWORK listed on your plan is complete. This isn't to say you can't take more classes in the future for fun or for a certificate or something, but don't list them here.
 
-Once you hit submit, the plan will have to be approved by, in order, Michelle, your adviser, the current Astronomy Graduate Director, and the Graduate College itself. Keep an eye on your emails during this time.
+  Once you hit submit, the plan will have to be approved by, in order, Michelle, your adviser, the current Astronomy 
+  Graduate Director, and the Graduate College itself. Keep an eye on your emails during this time.
 
 ## Comp Exam Committee Appointment Form
 
@@ -42,11 +43,13 @@ Now it's time to formally declare your committee members. This form is fairly st
 
 * **Members** are any member of your committee who are **Faculty** at Steward - i.e., people who have **Professor** in their title on the [Faculty page](https://www.as.arizona.edu/people/faculty).
 
-N.B. Have heard that the University is attempting to standardize the terminology for this so Astronomers may soon fall under a different name. Will update when confirmed.
+  N.B. Have heard that the University is attempting to standardize the terminology for this so Astronomers may soon fall 
+  under a different name. Will update when confirmed.
 
 * Anyone else (for example, people listed as Astronomers) will most likely have to be declared as a **Special Member**. You can have a maximum of 2 Special Members. The person may or may not be available to be selected through the Search button depending on whether or not they have (recently-ish? it may expire) served as a committee member. If they have not, you will have to tell Michelle that you want to add them to your committee so that she can ask them for a CV and file the appropriate paperwork with the Graduate College to have them approved to serve on committees.
 
-(e.g., from Erin: Don McCarthy and Katie Morzinski were Special Members of my committee. Don was in the system; we had to file paperwork for Katie.)
+  (e.g., from Erin: Don McCarthy and Katie Morzinski were Special Members of my committee. Don was in the system; we had 
+  to file paperwork for Katie.)
 
 * Don't worry about the Representative for Minor checkbox unless your minor is something other than Astronomy which requires a specific committee member (e.g., the Optics minor).
 
@@ -60,9 +63,7 @@ Congratulations, you're ready to take your Oral Prelim. Paperwork-wise, at least
 
 ## Prospectus 
 
-Sometime during (or after?) this whole process you'll probably get an email from Michelle asking you for a Dissertation Prospectus. There aren't really a lot of instructions for what this is supposed to look like, but Michelle insists it isn't something to be super stressed over: you just need to have some kind of plan on file with the College. It should be approximately 1 page. Samantha Scibelli and I (Erin, following Samantha's example) both wrote a summary of what we did our first two years and the results/outputs, what we were now working on, and what we planned to work on for our dissertation, including a rough outline of dissertation chapters. Michelle accepted this perfectly fine and so did the College.
-
-Now you're theoretically done until you have to do a bunch of these forms for your defense, which I will defer to an older graduate student to write about. :)
+Sometime during (or after?) this whole process you'll need to submit a Prospectus, i.e., Dissertation Proposal, to Michelle. There aren't really a lot of instructions for what this is supposed to look like, but Michelle insists it isn't something to be super stressed over: you just need to have some kind of plan for your dissertation on file with the College. It should be approximately 1 page. Samantha Scibelli and I (Erin, following Samantha's example) both wrote a summary of what we did our first two years and the results/outputs, what we were now working on, and what we planned to work on for our dissertation, including a rough outline of dissertation chapters. Michelle accepted this perfectly fine and so did the College.
 
 # Getting Your Master's Degree
 
