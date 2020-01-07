@@ -44,13 +44,11 @@ Now it's time to formally declare your committee members. This form is fairly st
 
 * **Members** are any member of your committee who are **Faculty** at Steward - i.e., people who have **Professor** in their title on the [Faculty page](https://www.as.arizona.edu/people/faculty).
 
-  N.B. Have heard that the University is attempting to standardize the terminology for this so Astronomers may soon fall 
-  under a different name. Will update when confirmed.
-
 * Anyone else (for example, people listed as Astronomers) will most likely have to be declared as a **Special Member**. You can have a maximum of 2 Special Members. The person may or may not be available to be selected through the Search button depending on whether or not they have (recently-ish? it may expire) served as a committee member. If they have not, you will have to tell Michelle that you want to add them to your committee so that she can ask them for a CV and file the appropriate paperwork with the Graduate College to have them approved to serve on committees.
 
-  (e.g., from Erin: Don McCarthy and Katie Morzinski were Special Members of my committee. Don was in the system; we had 
-  to file paperwork for Katie.)
+  (e.g., from Erin: Don McCarthy and Katie Morzinski were Special Members of my committee. Don was in the system; we had to file paperwork for Katie.)
+
+**N.B. There are most likely further subtleties as to who qualifies as a Member vs. Special member, but the University is apparently redoing the whole system currently so. Take this with a grain of salt, check this space for updates, and when in doubt ask admin folks regarding your own circumstances.**
 
 * Don't worry about the Representative for Minor checkbox unless your minor is something other than Astronomy which requires a specific committee member (e.g., the Optics minor).
 
