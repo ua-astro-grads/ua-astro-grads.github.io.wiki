@@ -7,25 +7,28 @@ This is a general explanation page for paperwork that you will/may have to do at
   -[Comp Exam Committee Appointment Form](#comp-exam-committee-appointment-form)
   -[Announcement of Doctoral Comprehensive Exam)(#announcement-of-doctoral-comprehensive-exam)
 - [Getting Your Master's Degree](#masters-degree)
+- [Setting up Your Defense](#setting-up-your-defense)
 
 # The Oral Prelim
 
-Prepping for your oral prelim is stressful enough without having to worry about all the paperwork involved. There are several forms you will need to fill out, each of which cannot be completed until the ones before it have been. They are available through [Gradpath](https://grad.arizona.edu/gsas/gradpath) (click the UAccess Student link in the first paragraph)
+Prepping for your oral prelim is stressful enough without having to worry excessively about all the paperwork involved. There are several forms you will need to fill out, each of which cannot be completed until the ones before it have been. They are available through [Gradpath](https://grad.arizona.edu/gsas/gradpath) (click the UAccess Student link in the first paragraph)
 
 ## Plan of Study
 
 This is ideally something you fill out early on with your adviser, but as long as you're making sure you're getting the correct number of credits for core courses, electives, and research, it's not a big deal if you don't actually make one until you're getting ready for your exam. Once you fill in your expected graduation term and adviser, there are two major sections: Coursework for Major and Coursework for Minor. We'll start with the minor because it complicates things a little.
 
-* Coursework for Minor :**We are required to have a minor.** This is usually just astronomy/astrophysics too, and what you can do is just select 9 credits (the minimum) of classes/research to put under the minor instead of the major. (e.g, from Erin: I threw 5 credits of ASTR 900, an outreach elective I took (1 credit) and Radio Astronomy (3 credits) into it.)
+* **Coursework for Minor**:**We are required to have a minor.** This is usually just astronomy/astrophysics too, and what you can do is just select 9 credits (the minimum) of classes/research to put under the minor instead of the major. (e.g, from Erin: I threw 5 credits of ASTR 900, an outreach elective I took (1 credit) and Radio Astronomy (3 credits) into it.)
 
-* Coursework for Major: The rest of your coursework and research you can just add under Coursework for Major. There is a button to retrieve your current and past enrollments so you don't have to go searching for everything one by one. You will then have to add some future credits, most notably 18 credits of ASTR 920, Dissertation, and possibly a few more credits of ASTR 900, Research, if you haven't met the minimum credit distribution as described in the [Graduate Manual](https://www.as.arizona.edu/sites/default/files/2019-2020_Graduate_Manual_1.pdf).
+* **Coursework for Major**: The rest of your coursework and research you can just add under Coursework for Major. There is a button to retrieve your current and past enrollments so you don't have to go searching for everything one by one. You will then have to add some future credits, most notably 18 credits of ASTR 920, Dissertation, and possibly a few more credits of ASTR 900, Research, if you haven't met the minimum credit distribution as described in the [Graduate Manual](https://www.as.arizona.edu/sites/default/files/2019-2020_Graduate_Manual_1.pdf).
 
-"By the end of the fifth semester, students should have taken 16 units of graded core courses, 8-9 units of graded
-elective/seminars, and 20-21 units of Independent Research (Astronomy 900) and/or other elective/seminars for a total of
-45 units. By the end of their graduate career, students should have taken an additional 18 units of dissertation credits
-(Astronomy 920) for a total of 63 units."
+  "By the end of the fifth semester, students should have taken 16 units of graded core courses, 8-9 units of graded
+  elective/seminars, and 20-21 units of Independent Research (Astronomy 900) and/or other elective/seminars for a total of
+  45 units. By the end of their graduate career, students should have taken an additional 18 units of dissertation credits
+  (Astronomy 920) for a total of 63 units."
 
-(e.g., from Erin: I only had 19 credits of 900 by the end of Spring 2nd year, so I signed up for another 6 in Fall 3rd year and then will start disseration credits in the Spring. It's also an option apparently to split this up - I could have done 2 credits 900 and then 4 credits 920.)
+  (e.g., from Erin: I only had 19 credits of 900 by the end of Spring 2nd year, so I signed up for another 6 in Fall 3rd 
+  year and then will start disseration credits in the Spring. It's also an option apparently to split this up - I could 
+  have done 2 credits 900 and then 4 credits 920.)
 
 * Do not add other courses you may want to take in the future. They won't let you formally advance to candidacy unless all actual COURSEWORK listed on your plan is complete. This isn't to say you can't take more classes in the future for fun or for a certificate or something, but don't list them here.
 
@@ -37,9 +40,11 @@ Now it's time to formally declare your committee members. This form is fairly st
 
 * For the purposes of this form, you should declare your adviser as the Chair. The department, however, requires that someone else on your committee chair the actual exam, and you will need to tell Michelle who this is for the record and so she can give them instructions. 
 
-* **Members** are any member of your committee who are **Faculty** at Steward - i.e., people who have Professor in their title on the [Faculty page](https://www.as.arizona.edu/people/faculty).
+* **Members** are any member of your committee who are **Faculty** at Steward - i.e., people who have **Professor** in their title on the [Faculty page](https://www.as.arizona.edu/people/faculty).
 
-* Anyone else (for example, people listed as Astronomers) will most likely have to be declared as a Special Member. You can have a maximum of 2 Special Members. The person may or may not be available to be selected through the Search button depending on whether or not they have (recently-ish? it may expire) served as a committee member. If they have not, you will have to tell Michelle that you want to add them to your committee so that she can ask them for a CV and file the appropriate paperwork with the Graduate College to have them approved to serve on committees.
+N.B. Have heard that the University is attempting to standardize the terminology for this so Astronomers may soon fall under a different name. Will update when confirmed.
+
+* Anyone else (for example, people listed as Astronomers) will most likely have to be declared as a **Special Member**. You can have a maximum of 2 Special Members. The person may or may not be available to be selected through the Search button depending on whether or not they have (recently-ish? it may expire) served as a committee member. If they have not, you will have to tell Michelle that you want to add them to your committee so that she can ask them for a CV and file the appropriate paperwork with the Graduate College to have them approved to serve on committees.
 
 (e.g., from Erin: Don McCarthy and Katie Morzinski were Special Members of my committee. Don was in the system; we had to file paperwork for Katie.)
 
@@ -57,9 +62,15 @@ Congratulations, you're ready to take your Oral Prelim. Paperwork-wise, at least
 
 Sometime during (or after?) this whole process you'll probably get an email from Michelle asking you for a Dissertation Prospectus. There aren't really a lot of instructions for what this is supposed to look like, but Michelle insists it isn't something to be super stressed over: you just need to have some kind of plan on file with the College. It should be approximately 1 page. Samantha Scibelli and I (Erin, following Samantha's example) both wrote a summary of what we did our first two years and the results/outputs, what we were now working on, and what we planned to work on for our dissertation, including a rough outline of dissertation chapters. Michelle accepted this perfectly fine and so did the College.
 
-Now you're theoretically done until you have to do a bunch of these forms for your thesis, which I will defer to an older graduate student to write about. :)
+Now you're theoretically done until you have to do a bunch of these forms for your defense, which I will defer to an older graduate student to write about. :)
 
 # Getting Your Master's Degree
+
+TBD
+
+# Setting Up Your Defense
+
+TBD (I defer to the expertise of older graduate students here)
 
 
 
