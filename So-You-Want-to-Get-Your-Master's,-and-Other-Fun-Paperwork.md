@@ -1,5 +1,7 @@
 This is a general explanation page for paperwork that you will/may have to do at some point during your time at Steward that is not really concisely explained in one place.
 
+(Michelle really appreciates it if you approach her with questions having read the Graduate Manual/what you can find on the department/University website. This is intended to at least partially mitigate excessive digging around, but still.)
+
 # Table of Contents 
 
 - [The Oral Prelim](#the-oral-prelim)
