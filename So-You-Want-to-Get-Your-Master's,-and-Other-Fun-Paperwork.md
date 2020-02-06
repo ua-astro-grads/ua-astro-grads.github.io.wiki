@@ -24,7 +24,7 @@ Prepping for your oral prelim is stressful enough without having to worry excess
 
 This is ideally something you fill out early on with your adviser, but as long as you're making sure you're getting the correct number of credits for core courses, electives, and research, it's not a big deal if you don't actually make one until you're getting ready for your exam. Once you fill in your expected graduation term and adviser, there are two major sections: Coursework for Major and Coursework for Minor. We'll start with the minor because it complicates things a little.
 
-* **Coursework for Minor**:**We are required to have a minor.** This is usually just astronomy/astrophysics too, and what you can do is just select 9 credits (the minimum) of classes/research to put under the minor instead of the major. (e.g, from Erin: I threw 5 credits of ASTR 900, an outreach elective I took (1 credit) and Radio Astronomy (3 credits) into it.)
+* **Coursework for Minor**: **We are required to have a minor.** This is usually just astronomy/astrophysics too, and what you can do is just select 9 credits (the minimum) of classes/research to put under the minor instead of the major. (e.g, from Erin: I threw 5 credits of ASTR 900, an outreach elective I took (1 credit) and Radio Astronomy (3 credits) into it.)
 
 * **Coursework for Major**: The rest of your coursework and research you can just add under Coursework for Major. There is a button to retrieve your current and past enrollments so you don't have to go searching for everything one by one. You will then have to add some future credits, most notably 18 credits of ASTR 920, Dissertation, and possibly a few more credits of ASTR 900, Research, if you haven't met the minimum credit distribution as described in the [Graduate Manual](https://www.as.arizona.edu/sites/default/files/2019-2020_Graduate_Manual_1.pdf).
 
@@ -34,7 +34,7 @@ This is ideally something you fill out early on with your adviser, but as long a
   (Astronomy 920) for a total of 63 units."
 
   (e.g., from Erin: I only had 19 credits of 900 by the end of Spring 2nd year, so I signed up for another 6 in Fall 3rd 
-  year and then will start disseration credits in the Spring. It's also an option apparently to split this up - I could 
+  year and then will start dissertation credits in the Spring. It's also an option apparently to split this up - I could 
   have done 2 credits 900 and then 4 credits 920.)
 
 * Do not add other courses you may want to take in the future. They won't let you formally advance to candidacy unless all actual COURSEWORK listed on your plan is complete. This isn't to say you can't take more classes in the future for fun or for a certificate or something, but don't list them here.
@@ -72,13 +72,13 @@ Sometime during (or after?) this whole process you'll need to submit a Prospectu
 
 # Getting Your Master's Degree
 
-This section is under development.
+This details the process for formally receiving your Master's degree post-oral prelim, which we are allowed to do on the way to the Ph.D. The initial process is very similar to the Oral Prelim process, with some subtleties. This section is nominally complete but if anyone who has experienced this process reads this and notices missing information please get in touch.
 
-This details the process for formally receiving your Master's degree post-oral prelim, which we are allowed to do on the way to the Ph.D. The initial process is very similar to the Oral Prelim process, with some subtleties.
+UP FRONT: This process will cost you $70.00, in two $35.00 "Graduate Candidacy Fees" payments split into "Graduate Candidacy Fees 1" ($10.00) and "Graduate Candidacy Fees 2" ($25.00).
 
 ## Request for Change of Program Form
 
-First, you need to have the Astronomy M.S. added to your active programs of study. To do this you need to fill out the [Request for Change of Program Form](https://arizona.app.box.com/v/grad-gsas-changeprogram). Most of the form is fairly straightforward. The applicable box to check is "Adding Second Program." Currently unclear on whether effective date can be retroactive or not - I (Erin) filled mine out at the very end of Fall 2019 and requested for it to be effective as of that semester and was approved but unsure if that actually counted as retroactive. 
+First, you need to have the Astronomy M.S. added to your active programs of study. To do this you need to fill out the [Request for Change of Program Form](https://arizona.app.box.com/v/grad-gsas-changeprogram). The applicable box to check on this form after filling out your general information is "Adding Second Program." Currently unclear on whether effective date can be retroactive or not - I (Erin) filled mine out at the very end of Fall 2019 and requested for it to be effective as of that semester and was approved but unsure if that actually counted as retroactive. 
 
 Give this form to Michelle to process and within a few days you should receive an email from the Graduate College telling you they have processed the request and added you to the Astronomy and Astrophysics MS effective [whatever semester you specified]. 
 
@@ -90,15 +90,15 @@ Our old friend the Plan of Study! Yes, you need to fill one out for the Master's
 
 ## Master's/Specialist Committee Appointment Form
 
-TBD (Erin hasn't gotten here yet, so this is waiting til then unless someone who has already done it wants to fill it in)
+Pretty much exactly the same as your Oral Prelim Committee Appointment Form. Fill in your desired graduation term for the Master's, add your committee members with the same designations (Chair, Member, Special Member), and send it off for approval.
 
-## Other steps
+Congratulations, your part in this process is pretty much over with. The Master's/Specialist Exam Result form is the responsibility of the Departmental Grad Coordinator. Once that is submitted, you should soon get a "Congratulations: Degree Has Been Awarded" email or similar from the College, informing you of the formal date of conferral of your degree, when and where to get transcripts, and that your diploma will be mailed in ~1 month (longer for international addresses: check your desired mailing address is correct in UAccess.)
 
-TBD (see above.)
+And then wait patiently for your diploma to be mailed. You'll get an email when it has been, which will also invite you to purchase a certified digital copy for $20.00 and various fancy picture frames for the physical copy. Purchasing those are your prerogative. In any case, congratulations! You survived your prelims, paperwork included, and got a shiny Master's degree out of it. :)
 
 # Your Dissertation Defense
 
-TBD (I defer to the expertise of older graduate students here)
+TBD (I defer to the expertise of older graduate students here).
 
 
 
