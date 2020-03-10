@@ -260,6 +260,11 @@ Work travel *is* work, but if you enjoy traveling it can be considered a fringe 
   - [GitHub Student](https://education.github.com/students) - Credits for Heroku, Travis-CI private builds, and other services. (GitHub now has free private repos for everyone, so you don't need to confirm student status to get that.)
   - [Kanopy for University of Arizona](https://arizona.kanopy.com/welcome/frontpage) - Free streaming of a rotating collection of films (via the UA Library)
 
+If you have a Pima County Library Card (available once you have ID showing your new addresss):
+
+  - [Culture Pass](https://www.library.pima.gov/culturepasses/) — Two free tickets a week, twice in 30 days for several local attractions (including the Desert Museum, in the off season!). Subject to availability at a given library branch.
+  - [eBooks / comics](https://www.library.pima.gov/resources-types/read/) — Borrow eBooks or graphic novels through an app
+
 ## Discounts
 Many local businesses offer student discounts with a CatCard ID, though it may not be advertised or clearly posted. It never hurts to ask.
 
