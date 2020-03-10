@@ -315,7 +315,7 @@ For midday coffee runs, ordered by distance from Steward:
   - 5th Floor Coffee Club -- Drip coffee by monthly subscription. See Cindy Kontowicz in the office by the elevator on the 5th floor, or pay as you go.
   - Scoop Ice Creamery (in the Student Union Memorial Center) -- cheap cold brew if you bring your own cup, and better espresso drinks than Starbucks
   - Starbucks (next to the the UA Library main entrance) -- It's Starbucks.
-  - [Catalyst Cafe](https://goo.gl/maps/1yf5NXT9BT7BwZxc9) -- **Inside** the BIO5 building. Follow the streetcar tracks under Speedway, then hang a left into the next building.
+  - [Catalyst Cafe](https://goo.gl/maps/1yf5NXT9BT7BwZxc9) -- **Inside** the BIO5 building. North of Speedway on Cherry Ave at Helen St. They do bagels and hot sandwiches too.
   - Caffe Luce -- Cafe and roasting company on Euclid by the Main Gate. Good place to hide out and read a paper (or write one).
   - Scented Leaf Tea House -- The other popular hangout by the Main Gate, around the corner from Caffe Luce. As the name suggests, they specialize in tea.
   - [Slot Canyon Cafe](https://goo.gl/maps/doVDee49iqeLaSWx6) -- **Inside** the ENR2 building. (And since it's a University building, you can chill there and nobody can insist you buy a drink to stay. Which is good, because the espresso drinks are meh.)
