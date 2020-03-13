@@ -89,86 +89,107 @@ You should now be able to ssh to the remote machine without entering a password.
 
 ## Useful tricks
 
-1. Shorthand names for remote hosts
+### Shorthand names for remote hosts
 
-    If you get tired of typing `ssh username@hostname.something.something.domain` all the time, you can use `~/.ssh/config` to save time. Say your Steward-provided desktop is named `stewarddesktop.as.arizona.edu` and your username is `mynetid` but you'd rather just type `ssh stewdesk`. Here's a config example for that:
-    
+If you get tired of typing `ssh username@hostname.something.something.domain` all the time, you can use `~/.ssh/config` to save time. Say your Steward-provided desktop is named `stewarddesktop.as.arizona.edu` and your username is `mynetid` but you'd rather just type `ssh stewdesk`. Here's a config example for that:
+
+```
+Host stewdesk stewarddesktop.as.arizona.edu
+    HostName stewarddesktop.as.arizona.edu
+    User mynetid
+```
+
+Now `ssh stewdesk` will look up the hostname and username from your config, saving you untold seconds of time. (This only works on-campus or on VPN, but see the next trick...)
+
+### Reach your Steward desktop via Lavinia (and forget about the VPN)
+
+Graduate students can request accounts on `lavinia.as.arizona.edu` by emailing Carlos Burguillo <cburguillo@email.arizona.edu>. Once you have an account there, you can proxy connections to your Steward desktop or other on-campus resources via Lavinia (which is accessible publicly). Install your SSH key on `lavinia` following the instructions above, then tell SSH to proxy connections to your Steward desktop. This is easiest to configure by editing `~/.ssh/config`:
+
+```
+Host lavinia lavinia.as.arizona.edu
+    HostName lavinia.as.arizona.edu
+    User usernameforlavinia
+Host stewdesk stewarddesktop.as.arizona.edu
+    HostName stewarddesktop.as.arizona.edu
+    User mynetid
+    ProxyJump lavinia
+```
+
+Replace `stewarddesktop` with the name of your Steward desktop computer.
+
+Note this works equally well for other hosts that are available from outside. It's possible your advisor already has a publicly-accessible machine you can SSH to (and hence proxy connections through).
+### Leave stuff running after you disconnect with `tmux`
+
+The `tmux` command creates a sort of a "window-within-a-window". Log in to your remote host, run `tmux`, and you'll get a normal command prompt. This new prompt, however, is **inside** the `tmux` session, meaning you can "detach" from it and "reattach" later. An example, for some notional host named `remote`:
+
+
+* Connect to `remote` and run `tmux`
     ```
-    Host stewdesk stewarddesktop.as.arizona.edu
-        HostName stewarddesktop.as.arizona.edu
-        User mynetid
+    local$ ssh remote
+    remote$ tmux
+    ```
+* The screen will clear, and you'll have another prompt. Say you want to run a command that runs forever, like `top` for monitoring.
+    ```
+    remote$ top
+    [screen is cleared, replaced by CPU usage monitor]
+    ```
+* Now, you need to stop working for a while, but you don't want to quit `top`. Use `Ctrl+b` followed by `d` to `d`etach. The screen clears, replaced by your last commands outside tmux (including starting tmux).
+    ```
+    remote$ tmux
+    [detached (from session 0)]
+    remote$
+    ```
+* You can now log out of SSH, go do something else, and come back a while later. To get your session back, run:
+
+    ```
+    local$ ssh remote
+    remote$ tmux attach -d
     ```
     
-    Now `ssh stewdesk` will look up the hostname and username from your config, saving you untold seconds of time. (This only works on-campus or on VPN, but see the next trick...)
+    and your display will be replaced by the CPU monitor you left running. (Note the `-d` option ensures the session is detached from other terminals, which is useful if you get disconnected unexpectedly and don't have the chance to `Ctrl+b` and `d`.)
 
-1. Reach your Steward desktop via Lavinia (and forget about the VPN)
+This doesn't just restart `top`, it really was there running this whole time!
 
-    Graduate students can request accounts on `lavinia.as.arizona.edu` by emailing Carlos Burguillo <cburguillo@email.arizona.edu>. Once you have an account there, you can proxy connections to your Steward desktop or other on-campus resources via Lavinia (which is accessible publicly). Install your SSH key on `lavinia` following the instructions above, then tell SSH to proxy connections to your Steward desktop. This is easiest to configure by editing `~/.ssh/config`:
-    
-    ```
-    Host lavinia lavinia.as.arizona.edu
-        HostName lavinia.as.arizona.edu
-        User usernameforlavinia
-    Host stewdesk stewarddesktop.as.arizona.edu
-        HostName stewarddesktop.as.arizona.edu
-        User mynetid
-        ProxyJump lavinia
-    ```
-    
-    Replace `stewarddesktop` with the name of your Steward desktop computer.
-    
-    Note this works equally well for other hosts that are available from outside. It's possible your advisor already has a publicly-accessible machine you can SSH to (and hence proxy connections through).
-1. Leave stuff running after you disconnect with `tmux`
+### Forward GUI programs
 
-    The `tmux` command creates a sort of a "window-within-a-window". Log in to your remote host, run `tmux`, and you'll get a normal command prompt. This new prompt, however, is **inside** the `tmux` session, meaning you can "detach" from it and "reattach" later. An example, for some notional host named `remote`:
-    
-    
-    * Connect to `remote` and run `tmux`
-        ```
-        local$ ssh remote
-        remote$ tmux
-        ```
-    * The screen will clear, and you'll have another prompt. Say you want to run a command that runs forever, like `top` for monitoring.
-        ```
-        remote$ top
-        [screen is cleared, replaced by CPU usage monitor]
-        ```
-    * Now, you need to stop working for a while, but you don't want to quit `top`. Use `Ctrl+b` followed by `d` to `d`etach. The screen clears, replaced by your last commands outside tmux (including starting tmux).
-        ```
-        remote$ tmux
-        [detached (from session 0)]
-        remote$
-        ```
-    * You can now log out of SSH, go do something else, and come back a while later. To get your session back, run:
-    
-        ```
-        local$ ssh remote
-        remote$ tmux attach -d
-        ```
-        
-        and your display will be replaced by the CPU monitor you left running. (Note the `-d` option ensures the session is detached from other terminals, which is useful if you get disconnected unexpectedly and don't have the chance to `Ctrl+b` and `d`.)
+You can get a terminal on your remote machine easily, but what if you wanted to check something in `ds9` or another graphical program? Fortunately, you can run graphical programs over SSH. If you use macOS, you'll need [XQuartz](https://www.xquartz.org/) (which you might already have, being an astronomer). Start your session with `ssh -XY stewdesk` and then start any program you like.
 
-    This doesn't just restart `top`, it really was there running this whole time!
+You can make those options default for `stewdesk` by changing the config to include:
 
-1. Forward GUI programs
+```
+Host stewdesk stewarddesktop.as.arizona.edu
+    HostName stewarddesktop.as.arizona.edu
+    User mynetid
+    ForwardX11 yes
+    ForwardX11Trusted yes
+```
 
-    You can get a terminal on your remote machine easily, but what if you wanted to check something in `ds9` or another graphical program? Fortunately, you can run graphical programs over SSH. If you use macOS, you'll need [XQuartz](https://www.xquartz.org/) (which you might already have, being an astronomer). Start your session with `ssh -XY stewdesk` and then start any program you like.
-    
-    You can make those options default for `stewdesk` by changing the config to include:
-    
-    ```
-    Host stewdesk stewarddesktop.as.arizona.edu
-        HostName stewarddesktop.as.arizona.edu
-        User mynetid
-        ForwardX11 yes
-        ForwardX11Trusted yes
-    ```
+Next time you reconnect to `stewdesk`, you can run `ds9` and it should pop up on your local machine.
 
-    Next time you reconnect to `stewdesk`, you can run `ds9` and it should pop up on your local machine.
+### Forward Jupyter notebooks / JupyterLab
 
-1. Forward Jupyter notebooks / lab
+Since the Jupyter notebook / JupyterLab interfaces are web applications, you can use your browser to access them remotely.
 
-    This is a little hairy, since Jupyter is a whole topic unto itself. You will need: port forwarding, a notebook config, and a tmux session. **TODO**
+When you run `jupyter notebook` in a terminal normally, you see something like this:
+
+```
+[I 15:44:28.157 NotebookApp] The Jupyter Notebook is running at:
+[I 15:44:28.157 NotebookApp] http://localhost:8888/?token=8e0df0ad5bfd4ca1057d1295e427508b5c5a2f4126397904
+[I 15:44:28.157 NotebookApp]  or http://127.0.0.1:8888/?token=8e0df0ad5bfd4ca1057d1295e427508b5c5a2f4126397904
+```
+
+That URL points to `localhost` at port number 8888. When you're running the notebook on a **remote** computer, `localhost` will not map to the computer where the notebook is running. To address this, we use **SSH port forwarding**. We will tell the notebook to run on port 9000, and then map port 9000 on our **local** machine to forward traffic to port 9000 on the remote machine.
+
+1. Connect to the remote machine using the command `ssh -L 9000:localhost:9000 stewdesk`. The `-L` option sets up the port forwarding.
+2. [Start or attach to a tmux session](#leave-stuff-running-after-you-disconnect-with-tmux)
+3. Start the Jupyter notebook with `jupyter notebook --no-browser --port=9000`
+4. Copy the `http://localhost:9000/?token=...` link from your terminal and paste it in your browser
+
+This will leave the notebook server running, even if your local machine gets disconnected. You can detach manually as with any `tmux` session: `Ctrl+b` followed by `d`.
+
+To reconnect, use `ssh -L 9000:localhost:9000 stewdesk` again and open `http://localhost:9000` in your browser. (You don't need the full URL with the token unless you've changed computers. If you have, attach with `tmux attach` and copy the link again.)
+
+Note that you'll get a warning if you start more than one instance of `ssh` with the same port forwarded. If you want to use this trick on two different remote computers, you will need to choose different port numbers (e.g. 9000 and 9001).
 
 # HPC
 
