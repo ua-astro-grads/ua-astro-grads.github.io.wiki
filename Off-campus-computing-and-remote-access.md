@@ -103,7 +103,7 @@ You should now be able to ssh to the remote machine without entering a password.
 
 1. Reach your Steward desktop via Lavinia (and forget about the VPN)
 
-    Graduate students can request accounts on `lavinia.as.arizona.edu` via **TODO**. Once you have an account there, you can proxy connections to your Steward desktop or other on-campus resources. Install your SSH key on `lavinia` following the instructions above, then tell SSH to proxy connections to your Steward desktop. This is easiest to configure by editing `~/.ssh/config`:
+    Graduate students can request accounts on `lavinia.as.arizona.edu` by emailing Carlos Burguillo <cburguillo@email.arizona.edu>. Once you have an account there, you can proxy connections to your Steward desktop or other on-campus resources via Lavinia (which is accessible publicly). Install your SSH key on `lavinia` following the instructions above, then tell SSH to proxy connections to your Steward desktop. This is easiest to configure by editing `~/.ssh/config`:
     
     ```
     Host lavinia lavinia.as.arizona.edu
@@ -117,7 +117,7 @@ You should now be able to ssh to the remote machine without entering a password.
     
     Replace `stewarddesktop` with the name of your Steward desktop computer.
     
-    Note this works equally well for other hosts that are available from outside. It's possible your advisor already has a publically-accessible machine you can SSH to (and hence proxy connections through).
+    Note this works equally well for other hosts that are available from outside. It's possible your advisor already has a publicly-accessible machine you can SSH to (and hence proxy connections through).
 1. Leave stuff running after you disconnect with `tmux`
 
     The `tmux` command creates a sort of a "window-within-a-window". Log in to your remote host, run `tmux`, and you'll get a normal command prompt. This new prompt, however, is **inside** the `tmux` session, meaning you can "detach" from it and "reattach" later. An example, for some notional host named `remote`:
