@@ -43,7 +43,7 @@ SSH uses a secure, encrypted connection to transfer commands you type to the rem
 
 ## Key-based authentication
 
-One of the most useful things you can set up is **key-based authentication**.
+One of the most useful things you can set up is **key-based authentication**. Key-based authentication removes the need to remember a password, while also being more secure.
 
 ### Generating a key
 
