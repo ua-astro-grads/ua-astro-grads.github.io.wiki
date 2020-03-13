@@ -25,9 +25,9 @@ To use, add a new bookmark. Name it "Proxy This Page" (or whatever you like). Fo
 
 # VPN
 
-A VPN is a "virtual private network," which is a way to fool your local computer into thinking it's on a remote network. UArizona uses the Cisco AnyConnect VPN system, which requires installing a separate client. See https://it.arizona.edu/service/ua-virtual-private-network-vpn for details. You will need to use [NetID+](https://it.arizona.edu/service/netid-plus) (aka Duo), which means you'll also need access to your phone to confirm your login.
+A VPN is a "virtual private network," which is a way to fool your local computer into thinking it's on a remote network. (For our purposes, the remote network is the UArizona campus network.) UArizona uses the Cisco AnyConnect VPN system, which requires installing a separate client. See https://it.arizona.edu/service/ua-virtual-private-network-vpn for details. You will need to use [NetID+](https://it.arizona.edu/service/netid-plus) (aka Duo), which means you'll also need access to your phone to confirm your login.
 
-Once you connect your local computer to the VPN. It should stay connected for days at a time (reconnecting automatically), but you will have to re-authenticate periodically. Now you can connect to your Steward desktop over [SSH](#SSH) as if you were on-campus, view any paywalled journals you want, etc.
+Once you connect your local computer to the VPN, it should stay connected to the VPN for a few days (although you will still have to re-authenticate periodically). Now you can connect to your Steward desktop over [SSH](#SSH) as if you were on-campus, view any paywalled journals you want, etc.
 
 # SSH
 
