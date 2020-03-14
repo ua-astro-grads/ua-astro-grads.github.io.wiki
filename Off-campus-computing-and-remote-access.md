@@ -1,8 +1,9 @@
 Astronomers living the academic nomad lifestyle (or the global pandemic quarantine lifestyle) may need to access on-campus resources (like their work computers) remotely. What follows is a survey of all the useful tools and resources for remote access to on-campus resources. You may wish to consult the [potentially useful vocabulary](#appendix-potentially-useful-vocabulary). Ask in the Slack `#code` channel if something doesn't make sense!
 
-*Original version: Joseph Long, March 2020*
+_Authorship & history:_
 
-*Updated: Harry Krantz, March 2020*
+* **March 12, 2020** Joseph Long — First draft
+* **March 13, 2020** Harry Krantz — Added remote desktop instructions, power management, table of contents
 
 # Table of Contents
 
