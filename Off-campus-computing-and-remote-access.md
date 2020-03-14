@@ -221,7 +221,7 @@ Note that Remote Desktop Protocol (RDP) is a specific technology created by Micr
 
 ## Chrome Remote Desktop
 
-Chrome Remote Desktop is a great web app available on Chrome and allows you to access computers via your Google account. A hosting app must be installed on the computer you wish to remotely connect to. Once setup you can access from any computer running Chrome with just your Google account. Additionally you can temporarily share your desktop with someone else via a 6 digit code.
+Chrome Remote Desktop is a great web app available on Chrome and allows you to access computers via your Google account. A hosting app must be installed on the computer you wish to remotely connect to. Once setup you can access from any computer running Chrome with just your Google account. Additionally you can temporarily share your desktop with someone else via a 12 digit code.
 
 [Here are Google's instructions for setting up Chrome Remote Desktop.](https://support.google.com/chrome/answer/1649523?co=GENIE.Platform%3DDesktop&hl=en)
 
