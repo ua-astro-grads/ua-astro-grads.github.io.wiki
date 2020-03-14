@@ -2,9 +2,30 @@ Astronomers living the academic nomad lifestyle (or the global pandemic quaranti
 
 *Original version: Joseph Long, March 2020*
 
-*Updated: --*
+*Updated: Harry Krantz, March 2020*
 
-# Library
+# Table of Contents
+
+ - [Library Access](#library-access)
+ - [VPN](#vpn)
+ - [SSH](#ssh)
+   - [Basics](#a-review-of-the-basics)
+   - [Key Authentication](#key-based-authentication)
+   - [Useful Tricks](#useful-tricks)
+- [Remote Desktop](#remote-desktop)
+   - [Chrome Remote Desktop](#chrome-remote-desktop)
+   - [VNC](#vnc)
+   - [Security](#notes-on-security)
+- [Keeping Your Computer On](#keeping-your-computer-on)
+- [HPC](#hpc)
+- [Appendix](#appendix)
+   - [Vocabulary](#potentially-useful-vocabulary)
+
+
+
+
+
+# Library Access
 
 The UArizona Library offers a service called [EZProxy](https://new.library.arizona.edu/proxy-url). If you are trying to access a paywalled resource, such as a paper that isn't available on arXiv (it happens!), EZProxy will prompt for your UArizona NetID and redirect you to a proxied version of the page as it would appear from on-campus.
 
@@ -191,6 +212,67 @@ To reconnect, use `ssh -L 9000:localhost:9000 stewdesk` again and open `http://l
 
 Note that you'll get a warning if you start more than one instance of `ssh` with the same port forwarded. If you want to use this trick on two different remote computers, you will need to choose different port numbers (e.g. 9000 and 9001).
 
+# Remote Desktop
+
+If you are not as computer savvy or would just prefer a full Remote Desktop experience this section is for you. There are many methods of accessing a computer remotely and the following are not the only ways, merely my preferred methods. 
+
+Note that Remote Desktop Protocol (RDP) is a specific technology created by Microsoft and does not refer to remote desktop in general. RDP is not covered here because I am not knowledgeable of it. 
+
+## Chrome Remote Desktop
+
+Chrome Remote Desktop is a great web app available on Chrome and allows you to access computers via your Google account. A hosting app must be installed on the computer you wish to remotely connect to. Once setup you can access from any computer running Chrome with just your Google account. Additionally you can temporarily share your desktop with someone else via a 6 digit code.
+
+[Here are Google's instructions for setting up Chrome Remote Desktop.](https://support.google.com/chrome/answer/1649523?co=GENIE.Platform%3DDesktop&hl=en)
+
+It works on Windows and Mac. It does _NOT*_ work on Ubuntu. 
+
+_*I once had it working on Ubuntu but it has since stopped working after some update. Search results will also lead one to believe that it should work with Ubuntu but my attempts were unsuccessful. If you are successful in getting it to work please add it here._
+
+
+## VNC
+Virtual Network Computing (VNC) is the old-school method of remote desktop connection and is built-in to many Unix-based operating systems including Ubuntu. There are many paid VNC services which offer deluxe features but this is not required for basic use.
+
+To setup VNC on your Ubuntu* machine:
+1. Search for "Desktop Sharing" and open the menu
+2. Check the boxes for allowing others to view and control your desktop
+3. Check the box to require a password and enter a password of your choice
+4. Get your machine's IP address and write it down somewhere. You can find this under `Settings->Network->Wired->IPv4` or use the appropriate terminal command.
+
+_*Instructions for 16.04, will differ slightly for other versions_
+
+To connect to your machine you will need a VNC viewer on another computer. If you're using Ubuntu or Mac there is a built-in option. For Windows you'll need to download a third-party app. For Ubuntu the built-in app is called "Remmina". On Mac the app is hidden for some reason.
+
+To connect to your machine from off campus you will need to connect to the VPN first.
+
+To remotely connect to your machine from a Mac:
+1. Open a browser and type in the address as `vnc://ip-address`
+2. It will prompt you to open "Screen Sharing"; alternatively you can open Screen Sharing directly via Spotlight search
+3. Enter the password you set earlier
+4. You should now see your Ubuntu desktop and be able to control it
+5. _(Optional)_ You can save the connection address as a bookmark in your browser or use the "Save As..." function inside "Screen Sharing" to save a shortcut to the desktop or elsewhere
+
+## Notes on Security
+
+The security of a remote desktop connection depends on the software used. Assume the connection is unencrypted unless the software specifies otherwise. This means it's possible someone could snoop or hijack the connection, though as long as you're going through the University VPN you should be safe.
+
+Additionally while you are connected to your machine with remote desktop, the physical computer is vulnerable i.e. someone could sit at your desk and use your computer since it is unlocked while you are using it. At the very least I recommend turning off your monitor so people don't see when you're connected and what you're doing. Also make sure to set your user account to auto-lock after some period of time so it doesn't remain unlocked after you close the remote connection (or just lock it manually before you disconnect).
+
+Use your own judgement regarding what security protocols you need for your work.
+
+# Keeping Your Computer On
+
+It should go without saying but if your computer is off you will not be able to connect to it. Power outages at Steward are uncommon but they do occur. You should enable the boot after power failure setting in your motherboard BIOS so your computer will automatically turn on after a power outage.
+
+Instructions for ASRock motherboards:
+1. Restart the computer and enter the BIOS by hitting the F2 key
+2. Enter the "Advanced Menu"
+3. You can find the relevant setting under `Advanced->Chipset Configuration->Restore on AC/Power Loss->Enable`
+4. Exit and save changes
+
+These steps should be similar for most motherboards but search on Google or check the manual if you cannot find the setting.
+
+In addition to the above, a better solution is to get an Uninterruptible Power Supply (UPS). This a battery backup which will power your machine for a short amount of time in the event of a power outage (or a long time if you've got the cash). If properly setup the UPS will also safely shutdown your computer before the battery runs out.
+
 # HPC
 
 Good news if you have an [HPC account](https://it.arizona.edu/service/high-performance-computing)! The University of Arizona HPC system is accessible from "outside" with some caveats. First, you will be subject to tedious NetID+/Duo prompts when you log in over SSH. Second, you want to connect to one of the HPC systems (`ocelote` or `elgato`), but you will only be able to connect to `hpc.arizona.edu` (the "bastion" host, for logging in to the clusters) and `filexfer.hpc.arizona.edu` (which, as the name suggests, is only set up for file transfers to/from HPC storage).
@@ -219,7 +301,9 @@ Host elgato login.elgato.hpc.arizona.edu
 
 Now you can go directly to `ocelote` with `ssh ocelote` or `elgato` with `ssh elgato` from your local computer. The configuration above will proxy all traffic through the bastion host as normal, saving you time and keystrokes.
 
-# Appendix: Potentially useful vocabulary
+# Appendix 
+
+## Potentially useful vocabulary
 
  * **host** - a computer
  * **hostname**, **domain name**, **fully-qualified domain name** - the names a computer is known by on a network (e.g. `lavinia`, `lavinia.as.arizona.edu`). "Fully-qualified" means going all the way out to `.arizona.edu` so it's unambiguous which computer you mean. (Generally a good thing when accessing stuff remotely.) Your Steward-provided desktop's name + `.as.arizona.edu` = its fully qualified domain name.
