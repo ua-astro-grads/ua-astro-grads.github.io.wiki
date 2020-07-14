@@ -1,1 +1,11 @@
-- [Steward Survival Guide](Steward-Survival-Guide)
+# [Steward Survival Guide](Steward-Survival-Guide)
+
+How to survive and thrive in sunny Tucson, Arizona. Moving, commuting, payroll, shop recommendations.
+
+# [So You Want to Get Your Master's, and Other Fun Paperwork](So-You-Want-to-Get-Your-Master's,-and-Other-Fun-Paperwork)
+
+A by-no-means-complete guide to the rigamarole of getting that dang M.S. you were promised en route to Ph.D.
+
+# [Off campus computing and remote access](Off-campus-computing-and-remote-access)
+
+How to get work done on remote computers because you're on vacation, or there's an unprecedented global pandemic.
