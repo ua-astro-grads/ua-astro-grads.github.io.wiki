@@ -98,9 +98,45 @@ And then wait patiently for your diploma to be mailed. You'll get an email when 
 
 # Your Dissertation Defense
 
-TBD (I defer to the expertise of older graduate students here).
+Congratulations for making it to the dissertation defense stage! It's time to start writing your dissertation, which will generally be a series of chapters that are taken from your first-author papers (either published or in prep), with an introduction that gives the broad context to your work (generally aimed at a non-technical audience) and a conclusion that describes the future of your field. Past graduate students have adapted the University's dissertation formatting requirements into a nice LaTeX template, so ask around. You should also make sure to read the University guidelines:
 
+* [Dissertation formatting guides - links to a file in Box with all of the rules](https://grad.arizona.edu/gsas/dissertations-theses/dissertation-and-thesis-formatting-guides)
+* [Sample pages](https://grad.arizona.edu/gsas/dissertations-theses/sample-pages)
+* [Checklist for dissertations](https://arizona.app.box.com/v/grad-dissthesis-checklist)
+* You can also look up past students' dissertations through the [Campus Repository](https://repository.arizona.edu/handle/10150/129649)
 
+Putting together the dissertation will probably take around a month, perhaps a bit more. The guidelines I (Christine O'Donnell) got was that the introduction should be around 12-20 pages in the dissertation format (which does have generous margins) and the conclusion should be 6-10 pages, but those numbers are only guidelines. For what it's worth, I think my introductions ran a bit short, but my committee approved it and thought it did a good job covering the necessary background concepts.
 
+## Defense Committee
+
+Around this time, you'll need to create your defense committee. This may be the same group of people as are in the committee that you'll have to make after passing the oral prelim, but it can be different (e.g., if one of your committee members is traveling and unavailable for when you'd like to defend, or if you'd like to include a collaborator from another institution as a Special Member). You'll need to submit a form on Grad Path for "Doctoral Dissertation Committee Appointment", which lets the Grad College know who will be on your committee.
  
+Some miscellaneous notes:
+* The Graduate College requires the committee to have a minimum of 4 members, but Steward rules (per the Grad Student Manual) require us to have at least 5 members just in case something goes wrong.
+* Special Members will need to be approved by the Grad College. You'll need to send Michelle their CV for her to process that paperwork, and then you can select them for your committee.
+* In Grad Path, your advisor will serve as the Chair of your committee, although per Steward guidelines, you'll need another member to administer the defense (this particular role is not specified in the Grad Path form).
 
+## And now the Ph.D. Defense!
+
+At least **10 business days** prior to your defense, you'll need to submit the form on Grad Path for "Announcement of Final Oral Defense", which will ask for your defense date, location, dissertation title, and committee members (I can't recall if the committee members are automatically added in from the previous Grad Path form, or if I had to do it again). Typically, most grad students will email an invite to the public portion of the defense about a week beforehand to the all-steward listserv. The [University's degree deadlines page](https://grad.arizona.edu/gsas/degree-requirements/important-degree-dates-and-deadlines) has suggested dates for when to complete a defense by in order to graduate within a given semester.
+
+While the defense is going to be stressful, the general advice I and my fellow grad students got is that you shouldn't actually be worried about passing your defense - if your committee is worried about you, they will kindly suggest you push back your defense date. You may want to ask around about the types of questions your members may ask - for example, my advisor (Peter Behroozi) framed the questions during the defense as being meant to help guide me in my research, rather than being meant to stump me, but note that not every faculty member shares that attitude. 
+
+The defense itself is composed of a 30-minute public talk (which will be on the University calendar), followed by a closed session between you and your committee members. Per Grad College rules, the entire defense is a maximum of 3 hours. Afterwards, your advisor will email all-steward to let everyone know the good news, and there'll be some sort of celebration. Your advisor will also be in charge of submitting the form to the Grad College announcing the results of the defense.
+
+Other Grad College guidelines about the defense are available [here](https://arizona.app.box.com/v/grad-gsas-finaldefnsinstr).
+
+## After the Defense...
+
+First off, take a break - seriously, you've earned it.
+
+While you're on break, you'll get emails from Michelle and from the Grad College about next steps, but I highly recommend snoozing those emails until after your break.
+
+When you're finally ready to get back to work, you'll have some documents about the [checklist for completing degree requirements](https://arizona.app.box.com/v/grad-gsas-etdsubapprove), and some additional information about archiving your dissertation is available [here](https://grad.arizona.edu/gsas/dissertaions-theses/submitting-your-dissertation). If your committee passed you with revisions, you'll have to check back with your committee members to get their requested revisions. They should have also discussed how the revisions will get approved (e.g., do they have to see them, or can your advisor decide it's all good). Your committee will also sign an approval page, which will be inserted into the final dissertation.
+
+Once you've completed your dissertation and any revisions, follow the University guidelines for how to submit the dissertation and related paperwork. At the time of this writing, I (Christine O'Donnell) haven't gotten that far, so I don't have additional advice yet. I'm aware that sometimes after submitting a dissertation, you will get feedback from the Grad College requesting changes if your dissertation doesn't follow their formatting guidelines. However, some important notes:
+* Your graduation date is based solely on when you submit your dissertation, and not when you submit related paperwork. It's important to note the [University's degree deadlines](https://grad.arizona.edu/gsas/degree-requirements/important-degree-dates-and-deadlines). In most years, the deadline will be within the actual term, but if something like a global pandemic disrupts the University, these deadlines may be extended. For example, the Spring graduation deadline is usually in May, but due to COVID-19, the Spring 2020 graduation deadline was July 15, 2020, meaning that if you submit the dissertation on/before July 15, you're automatically updated to having a Spring graduation date, even if you submit the other paperwork after July 15. Note that this change happens automatically - you cannot choose your graduation term.
+* If you submit your dissertation during a term (e.g., you submit in March, and the Spring term ends in May), you will still be a student (and thus employee) through the end of the term, and therefore should still receive pay. If someone (e.g., the Business Office) tries to tell you otherwise, contact Buell and Christina Siqueiros.
+* However, once the term in which you graduated ends, you will no longer be considered a student by the Graduate College, and that means you lose employee status at Steward. That is, once the term ends, you will not receive any further pay or benefits from Steward. You'll need to be hired in another position (e.g., as a post-doc) if you want to continue receiving pay/benefits from Steward.
+* Also, note that because graduate RAs are not considered typical University employees, you may not be eligible to collect unemployment, etc. if there's a gap between your position here at Steward and your next job. For example, I've been specifically told that I am not eligible for COBRA for health insurance, though the ACA does provide the ability to buy insurance in [special circumstances like the loss of a job](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/).
+* If your next employer requires a letter certifying that you've completed all degree requirements, technically that letter should come from the Graduate College, but they will not issue it until you've submitted your dissertation. Depending on the employer, you may be able to get a letter from Buell (our Department Head) instead.
