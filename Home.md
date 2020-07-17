@@ -2,7 +2,7 @@
 
 How to survive and thrive in sunny Tucson, Arizona. Moving, commuting, payroll, shop recommendations.
 
-# [So You Want to Get Your Master's, Ph.D., and Other Fun Paperwork](So-You-Want-to-Get-Your-Master's,,-Ph.D.,-and-Other-Fun-Paperwork)
+# [So You Want to Get Your Master's, Ph.D., and Other Fun Paperwork](So-You-Want-to-Get-Your-Master's,-Ph.D.,-and-Other-Fun-Paperwork)
 
 A by-no-means-complete guide to the rigamarole of getting that dang M.S. you were promised en route to Ph.D.
 
