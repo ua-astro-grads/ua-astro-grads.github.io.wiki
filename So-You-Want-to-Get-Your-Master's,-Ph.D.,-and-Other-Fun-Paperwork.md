@@ -142,6 +142,7 @@ Some additional important notes:
 * However, once the term in which you graduated ends, you will no longer be considered a student by the Graduate College, and that means you lose employee status at Steward. That is, once the term ends, you will not receive any further pay or benefits from Steward. You'll need to be hired in another position (e.g., as a post-doc) if you want to continue receiving pay/benefits from Steward.
 * Also, note that because graduate RAs are not considered typical University employees, you may not be eligible to collect unemployment, etc. if there's a gap between your position here at Steward and your next job. For example, I've been specifically told that I am not eligible for COBRA for health insurance, though the ACA does provide the ability to buy insurance in [special circumstances like the loss of a job](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/).
 * If your next employer requires a letter certifying that you've completed all degree requirements, technically that letter should come from the Graduate College, but they will not issue it until you've submitted your dissertation. Depending on the employer, you may be able to get a letter from Buell (our Department Head) instead.
+* Also, note that you lose employee status when you start a new job. For example, in Summer 2020, summer comp goes until August 15, but if I start my post-doc on August 10, I can't claim any hours on/after August 10 from Steward.
 
 ## Continued Access to UA Resources After Graduating
 
