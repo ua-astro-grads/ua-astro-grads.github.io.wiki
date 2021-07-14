@@ -32,11 +32,15 @@ Once the keys and config are in place, `ssh puma` will go to the Puma submit nod
 
 Now that all the clusters are more or less in sync, OS version wise, containers are the best way to reproduce an environment you construct locally. Using Docker (or Docker for Mac), you can specify a list of steps (a `Dockerfile`) to construct a container, build that, and push it to DockerHub. Docker doesn't run on UA HPC, but this is the easiest way to get the image converted to Singularity (which does).
 
+### Example: PyTorch container
+
+To get [NVIDIA's PyTorch container](https://ngc.nvidia.com/catalog/containers/nvidia:pytorch), use `singularity pull docker://nvcr.io/nvidia/pytorch:21.06-py3`. Use `singularity shell --nv pytorch_latest.simg` to start a shell with the contents of that container available. The `--nv` makes the GPUs in your job available within the container.
+
 ### Shortcut to convert a container unattended (i.e. without waiting for an interactive session)
 
 I put this in my `.profile` and get a `d2s` command I can use to enqueue a batch job to convert the Docker image to Singularity. Note you need a `~/devel/simgs` folder pre-made, and it should ideally be linked somewhere you have a lot of storage.
 
-Example: `d2s xwcl/milk-carton` converts [xwcl/milk-carton](https://hub.docker.com/r/xwcl/milk-carton)
+Example: `d2s xwcl/milk-carton` converts [xwcl/milk-carton](https://hub.docker.com/r/xwcl/milk-carton) into a SIF file at `~/devel/simgs/milk-carton_latest.sif`.
 
 ```bash
 function d2s() {
