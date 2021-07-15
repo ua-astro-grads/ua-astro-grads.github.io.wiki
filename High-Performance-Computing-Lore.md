@@ -28,6 +28,10 @@ Host ocelote login2.ocelote.hpc.arizona.edu
 
 Once the keys and config are in place, `ssh puma` will go to the Puma submit node in one step.
 
+### Proxy quickly to a running job
+
+This basically works like [the other doc](https://github.com/ua-astro-grads/ua-astro-grads.github.io/wiki/Off-campus-computing-and-remote-access#forward-jupyter-notebooks--jupyterlab) says, but one extra detail: The `-L` option to SSH lets you set local port, destination port, *and* hostname. So, if you're running a Jupyter Lab instance in an HPC job, you can get the hostname of the node running the job (e.g. by `squeue -u $USER`) and start an ssh tunnel with `ssh -L 8888:r1u2n1:8888 puma` (where `r1u2n1` is the hostname of the node where your process is running).
+
 ## Singularity containers
 
 Now that all the clusters are more or less in sync, OS version wise, containers are the best way to reproduce an environment you construct locally. Using Docker (or Docker for Mac), you can specify a list of steps (a `Dockerfile`) to construct a container, build that, and push it to DockerHub. Docker doesn't run on UA HPC, but this is the easiest way to get the image converted to Singularity (which does).
