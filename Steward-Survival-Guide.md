@@ -24,6 +24,7 @@
     - [Bikes](#bikes)
     - [Furniture](#furniture)
     - [Food & Drink](#food--drink)
+    - [Recycling](#Recycle)
     - [Other](#other)
 
 
@@ -321,6 +322,10 @@ For midday coffee runs, ordered by distance from Steward:
   - Caffe Luce -- Cafe and roasting company on Euclid by the Main Gate. Good place to hide out and read a paper (or write one).
   - Scented Leaf Tea House -- The other popular hangout by the Main Gate, around the corner from Caffe Luce. As the name suggests, they specialize in tea.
   - [Slot Canyon Cafe](https://goo.gl/maps/doVDee49iqeLaSWx6) -- **Inside** the ENR2 building. (And since it's a University building, you can chill there and nobody can insist you buy a drink to stay. Which is good, because the espresso drinks are meh.)
+
+## Recycling
+  - Electronics: Many electronics can be recycled at: [Suburbanminers](https://suburbanminers.com/) Don't throw them in the trash! 
+
 
 ## Other
 - [SWS Computers](https://goo.gl/maps/YZZbw66m3mu) - probably the only real computer parts store in Tucson
