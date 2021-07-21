@@ -99,22 +99,21 @@ The semesterly student fees include a $25 athletics fee. This fee can be waived 
 
 ## Graduate RA/TA stipends
 
-Stipends go through university payroll, processed on alternating weeks. As of 2018-19, the stipend is $30,696. You'd think this would mean a paycheck of about $1100 (90% of $30,696 / 26 weeks), but you'd be wrong!
+Stipends go through university payroll, processed on alternating weeks. As of 2020-21, the stipend is $36,800. You'd think this would mean a paycheck of about $1270 (90% of $30,696 / 26 weeks), but you'd be wrong!
 
-The powers that be have decided that we are only half-time employees during the school year (Fall and Spring semesters, when we're ostensibly taking classes), and full-time employees during the summer.
+The powers that be have decided that we are only half-time employees during the school year (Fall and Spring semesters, when we're ostensibly taking classes), and full-time employees during the summer. If you are on fellowship funding (e.g. NSF GRFP) for a given semester, you **may not hold a teaching assistantship for that semester**. The graduate college doesn't have a problem with it, but the astronomy department does. (This is a Steward Observatory policy, written nowhere obvious, and discovered empirically by Rachael Amaro in Fall 2021. Check with the appropriate authorities to see if it still applies when you read this!)
 
-It turns out that it's *surprisingly difficult* to predict the exact take-home pay amount. Health plans change a little bit from year to year, IRS rules change every tax year, and student fees depend on the year you entered the program. As of this writing, for a student entering in 2017-18, the actual take-home pay amounts on the checks / deposits you get are:
+It turns out that it's *surprisingly difficult* to predict the exact take-home pay amount. Health plans change a little bit from year to year, IRS rules change every tax year, and student fees depend on the year you entered the program. As of this writing (summer 2021), for a student that entered in 2017-18, the actual take-home pay amounts on the checks / deposits you get are:
 
-  - Academic year pay: $809.16 every two weeks
-  - Summer pay: $1542.46* every two weeks from late May to early August
+  - Academic year pay: $810.64 every two weeks
+  - Summer pay†: $1583.02 every two weeks from late May to early August
 
-*Some periods will have fewer billable hours because of university holidays. You should be reporting the maximum number of hours, bearing in mind that the rules are a little tricky for weekday holidays the University observes during the summer. (Hint: It's not strictly 8 hours fewer for that pay period!)
+> † Some periods will have fewer billable hours because of university holidays. You should be reporting the maximum number of hours, bearing in mind that the rules are a little tricky for weekday holidays the University observes during the summer. (Hint: It's not strictly 8 hours fewer for that pay period!)
 
-Summer pay requires a form to be submitted to `so-gradsupport@as.`.... You should get an email before the end of classes (April-ish) with a form to fill out in collaboration with your advisor. 
+Summer pay requires a form to be submitted to `so-gradsupport@list.arizona.edu`. You should get an email about "summer compensation" before the end of classes (April-ish) with a form to fill out in collaboration with your advisor. 
 
 Messages about approving your timesheet can be safely ignored, as SOBO pre-fills them for you. You should still make sure your paycheck arrives on schedule, though, as mistakes can happen!
 
-If you are on fellowship funding (e.g. NSF GRFP) for a given semester, you **may not hold a teaching assistantship for that semester**. The graduate college doesn't have a problem with it, but the astronomy department does. (This is a Steward Observatory policy, written nowhere obvious, and discovered empirically by Rachael Amaro in Fall 2021. Check with the appropriate authorities to see if it still applies when you read this!)
 
 ## Taxes
 
