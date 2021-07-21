@@ -114,7 +114,7 @@ Summer pay requires a form to be submitted to `so-gradsupport@as.`.... You shoul
 
 Messages about approving your timesheet can be safely ignored, as SOBO pre-fills them for you. You should still make sure your paycheck arrives on schedule, though, as mistakes can happen!
 
-*If you find yourself signed up to be a TA during a semester that you also expect to receive funding from a Fellowship* (e.g. NSF GRFP), contact Dorian Voorhees at the Graduate College. Her email is `voorhees@arizona.edu`. She will give you a "Concurrent Assistantships Form" to be filled out by you and your faculty advisor. Under the `Brief Explanation of why the request should be approved:` portion, something along the lines of "Being a TA is a requirement for my program" should be a good place to start. However, there are some other portions of this form that are difficult to fill out without the help of the business office. I (-Rachael) recommend filling out as much as you can, and then sending the PDF over to the business office (e.g. Miranda Cox or Christina Sigueros) for help with the rest. Happy TA-ing!
+If you are on fellowship funding (e.g. NSF GRFP) for a given semester, you **may not hold a teaching assistantship for that semester**. The graduate college doesn't have a problem with it, but the astronomy department does. (This is a Steward Observatory policy, written nowhere obvious, and discovered empirically by Rachael Amaro in Fall 2021. Check with the appropriate authorities to see if it still applies when you read this!)
 
 ## Taxes
 
