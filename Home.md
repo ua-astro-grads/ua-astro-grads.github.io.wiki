@@ -9,3 +9,7 @@ A by-no-means-complete guide to the rigamarole of getting that dang M.S. you wer
 # [Off campus computing and remote access](Off-campus-computing-and-remote-access)
 
 How to get work done on remote computers because you're on vacation, or there's an unprecedented global pandemic.
+
+# [High Performance Computing Lore](High-Performance-Computing-Lore)
+
+Specific tricks not found in the http://hpc.arizona.edu/ documentation.
