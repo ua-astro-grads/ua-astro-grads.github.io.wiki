@@ -20,6 +20,7 @@
     - [Travel](#travel)
     - [Free stuff](#free-stuff)
     - [Discounts](#discounts)
+    - [CAPS](#caps)
   - [Where to buy stuff in Tucson](#where-to-buy-stuff-in-tucson)
     - [Bikes](#bikes)
     - [Furniture](#furniture)
@@ -275,6 +276,9 @@ Many local businesses offer student discounts with a CatCard ID, though it may n
   - [Apple](https://www.apple.com/us-hed/shop) - various discounts on new computers and iPads
   - [New York Times](https://www.nytimes.com/subscriptions/edu/lp8LQFK.html) - $1/wk (or $30/yr)
   - [Nike](https://www.nike.com/us/en_us/c/help/student-discount) - 10% off for students
+
+## CAPS
+CAPS stands for Counseling and Psych Services. Graduate School is full of ups and downs, and while opening up to your support group about how you are feeling is important, it is also important to know that CAPS is here to help as well. They are not only for those who are dealing with emotional or mental distress, but also for those who want to become better at self-care, self-love, and/or self-motivation. Our student insurance covers most of the costs for these sessions, other than a $20 copay for each visit. From veteran graduate students who have utilized these services, CAPS is very helpful and very useful resource for helping us (and each other) get the most out of graduate school! You can read more about them here: [CAPS Info](https://health.arizona.edu/about-caps).
 
 # Where to buy stuff in Tucson
 
