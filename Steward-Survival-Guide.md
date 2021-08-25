@@ -100,7 +100,7 @@ The semesterly student fees include a $25 athletics fee. This fee can be waived 
 
 ## Graduate RA/TA stipends
 
-Stipends go through university payroll, processed on alternating weeks. As of 2020-21, the stipend is $31,234. You'd think this would mean a paycheck of about $1081 (90% of $31.234 / 26 weeks), but you'd be wrong!
+Stipends go through university payroll, processed on alternating weeks. As of 2020-21, the stipend is $31,234. You'd think this would mean a paycheck of about $1081 (90% of $31,234 / 26 weeks), but you'd be wrong!
 
 The powers that be have decided that we are only half-time employees during the school year (Fall and Spring semesters, when we're ostensibly taking classes), and full-time employees during the summer. If you are on fellowship funding (e.g. NSF GRFP) for a given semester, you **may not hold a teaching assistantship for that semester**. The graduate college doesn't have a problem with it, but the astronomy department does. (This is a Steward Observatory policy, written nowhere obvious, and discovered empirically by Rachael Amaro in Fall 2021. Check with the appropriate authorities to see if it still applies when you read this!)
 
