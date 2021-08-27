@@ -125,7 +125,7 @@ Now `ssh stewdesk` will look up the hostname and username from your config, savi
 
 ### Reach your Steward desktop via Lavinia (and forget about the VPN)
 
-Graduate students can request accounts on `lavinia.as.arizona.edu` by emailing Carlos Burguillo <cburguillo@email.arizona.edu>. Once you have an account there, you can proxy connections to your Steward desktop or other on-campus resources via Lavinia (which is accessible publicly). Install your SSH key on `lavinia` following the instructions above, then tell SSH to proxy connections to your Steward desktop. This is easiest to configure by editing `~/.ssh/config`:
+Graduate students can request accounts on `lavinia.as.arizona.edu` by emailing the helpdesk <so-helpdesk@list.arizona.edu>. Once you have an account there, you can proxy connections to your Steward desktop or other on-campus resources via Lavinia (which is accessible publicly). Install your SSH key on `lavinia` following the instructions above, then tell SSH to proxy connections to your Steward desktop. This is easiest to configure by editing `~/.ssh/config`:
 
 ```
 Host lavinia lavinia.as.arizona.edu
