@@ -234,13 +234,9 @@ Locations and exact times vary, so keep an eye out for emails from the departmen
 
 The `#social` channel on Slack is your resource for ad-hoc organizing. None of these are department events, so feel free to invite your non-astronomer friends.
 
-  - **[FLASC](https://flasc.space)** - Friday Libations & Snacks Crew, Fun-Loving Afternoon Social Club, or something like that. Happy hour on Fridays at bars and restaurants around town. (Generally places with food, so you don't have to drink to attend!) Locations are announced via mailing list. (Sign up on the website.)
-  - **El Tour de Biere** - Annual bicycle-powered brewery tour, held in the fall semester. Announced via [mailing list](https://space.us19.list-manage.com/subscribe?u=8fbdd04bcde2f4099c30ae2b5&id=379b57fd99).
-  - **Weekend cycling** - Social riding on The Loop. Planning occurs in Slack on the `#cycling` channel.
-
 ## Computer stuff
 
-For computer issues, Trey Gacon (`fsg3@email.`...) is one of the knowledgable parties. If he doesn't know the answer, he'll be able to direct you to someone who does. The faculty member most involved with computing is Phil Pinto (`ppinto@as.`...), the "Computing Czar". If your issue cannot be resolved within the department, the **ONLY** way to contact University IT is via the [24/7 Hotline](https://it.arizona.edu/service/247-it-support) (seriously, even Trey and Phil have to use this). 
+For Steward IT support, there's a web portal at https://support.as.arizona.edu/ (or an email interface: [support@as-arizona.atlassian.net](mailto:support@as-arizona.atlassian.net)). If your issue cannot be resolved within the department, the **ONLY** way to contact University IT is via the [24/7 Hotline](https://it.arizona.edu/service/247-it-support) (seriously, even Trey and Phil have to use this). 
 
 For University HPC issues, `hpc-consult@list.`... directs your question to the HPC consultant team at UA.
 
@@ -250,7 +246,7 @@ There are some notable non-monetary benefits to keep in mind while eyeing your f
 
 ## Research funds
 
-New students are awarded $2500 to spend on their research. This can be a new laptop (though your advisor may also have funds for this, and it's worth asking them), or conference travel, books, or other *research related* expenses.
+New students are awarded $2500 to spend on their research. This can be a new laptop (though your advisor may also have funds for this, and it's worth asking them before you spend your own), or conference travel, books, or other *research related* expenses.
 
 ## Travel
 
@@ -316,7 +312,7 @@ A wise older graduate student told me Tucson is big enough to have "one of every
 
 For midday coffee runs, ordered by distance from Steward:
 
-  - Maggie the Coffee Machine -- In the Interaction Area. Espresso on a bill-you-later basis, courtesy your Astronomy Grad Council.
+  - Cosmo the Coffee Machine -- In the Interaction Area. Espresso on a bill-you-later basis, courtesy your Astronomy Grad Council.
   - 5th Floor Coffee Club -- Drip coffee by monthly subscription. See Cindy Kontowicz in the office by the elevator on the 5th floor, or pay as you go.
   - Scoop Ice Creamery (in the Student Union Memorial Center) -- cheap cold brew if you bring your own cup, and better espresso drinks than Starbucks
   - Starbucks (next to the the UA Library main entrance) -- It's Starbucks.
