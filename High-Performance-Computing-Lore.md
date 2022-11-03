@@ -4,6 +4,8 @@ Shortcuts, tips, tricks, etc. for using University of Arizona high performance c
 
 Conda is the best way to install darn near everything (not just Python) when you don't have root access to a system (like HPC). To use `conda`, install miniconda (or Anaconda) with its command-line installer. Note that you should **change** the default install path, because our home directory quota is a pathetic 50 GB. Probably your PI has some share with more space.
 
+There are a bunch of different flavors of `conda` but [mambaforge](https://mamba.readthedocs.io/en/latest/installation.html) is a miniconda-like package incorporates a much faster `mamba install` command that is a replacement for `conda install`. Recommended.
+
 ## Improve your SSH experience
 
 Most OSes with `ssh` now support `ssh-copy-id yourusername@hpc.arizona.edu` to install your public key for passwordless (and Duo-less) authentication to the HPC bastion host.
@@ -30,7 +32,7 @@ Once the keys and config are in place, `ssh puma` will go to the Puma submit nod
 
 ### Proxy quickly to a running job
 
-This basically works like [the other doc](https://github.com/ua-astro-grads/ua-astro-grads.github.io/wiki/Off-campus-computing-and-remote-access#forward-jupyter-notebooks--jupyterlab) says, but one extra detail: The `-L` option to SSH lets you set local port, destination port, *and* hostname. So, if you're running a Jupyter Lab instance in an HPC job, you can get the hostname of the node running the job (e.g. by `squeue -u $USER`) and start an ssh tunnel with `ssh -L 8888:r1u2n1:8888 puma` (where `r1u2n1` is the hostname of the node where your process is running).
+This basically works like [the other doc](https://github.com/ua-astro-grads/ua-astro-grads.github.io/wiki/Off-campus-computing-and-remote-access#forward-jupyter-notebooks--jupyterlab) says, but one extra detail: you need to proxy through the HPC login node with `-J puma` to get to where your job is running. So, if you're running a Jupyter Lab instance in an HPC job, you can get the hostname of the node running the job (e.g. by `squeue -u $USER`) and start an ssh tunnel with `ssh -L 9000:localhost:9000 -J puma r1u2n1` (where `r1u2n1` is the hostname of the node where your process is running).
 
 ## Singularity containers
 
