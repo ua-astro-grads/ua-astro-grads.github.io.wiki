@@ -26,16 +26,29 @@ This is ideally something you fill out early on with your adviser, but as long a
 
 * **Coursework for Minor**: **We are required to have a minor.** This is usually just astronomy/astrophysics too, and what you can do is just select 9 credits (the minimum) of classes/research to put under the minor instead of the major. (e.g, from Erin: I threw 5 credits of ASTR 900, an outreach elective I took (1 credit) and Radio Astronomy (3 credits) into it.)
 
-* **Coursework for Major**: The rest of your coursework and research you can just add under Coursework for Major. There is a button to retrieve your current and past enrollments so you don't have to go searching for everything one by one. You will then have to add some future credits, most notably 18 credits of ASTR 920, Dissertation, and possibly a few more credits of ASTR 900, Research, if you haven't met the minimum credit distribution as described in the [Graduate Manual](https://www.as.arizona.edu/sites/default/files/2019-2020_Graduate_Manual_1.pdf).
+* **Coursework for Major**: The rest of your coursework and research you can just add under Coursework for Major. There is a button to retrieve your current and past enrollments so you don't have to go searching for everything one by one. You will then have to add some future credits, most notably 18 credits of ASTR 920, Dissertation, and possibly a few more credits of ASTR 900, Research, if you haven't met the minimum credit distribution as described in the [Graduate Manual](https://www.as.arizona.edu/sites/default/files/2022-2023_Graduate_Manual.pdf).
 
-  "By the end of the fifth semester, students should have taken 16 units of graded core courses, 8-9 units of graded
-  elective/seminars, and 20-21 units of Independent Research (Astronomy 900) and/or other elective/seminars for a total of
-  45 units. By the end of their graduate career, students should have taken an additional 18 units of dissertation credits
-  (Astronomy 920) for a total of 63 units."
+   "By the end of the sixth semester, students typically will have taken 18 units of graded core courses, 8-9 units of
+   graded elective/seminars, and 19-20 units of Independent Research (Astronomy 900) and/or other elective/seminars for a
+   total of 45 units. Electives may also be taken in later semesters, if relevant courses are offered later in a student’s
+   career. By the end of their graduate career, students should have taken an additional 18 units of dissertation credits
+   (Astronomy 920) for a total of 63 units. Students on fellowships who have completed their coursework may be eligible to
+   enroll for fewer credits and maintain fulltime student status. They should consult with the business office and Director
+   of Graduate Studies."
 
-  (e.g., from Erin: I only had 19 credits of 900 by the end of Spring 2nd year, so I signed up for another 6 in Fall 3rd 
-  year and then will start dissertation credits in the Spring. It's also an option apparently to split this up - I could 
-  have done 2 credits 900 and then 4 credits 920.)
+   (note from Lily: I split the 18 credits of ASTR 920, Dissertation, into three sets of six units each, which was accepted by
+   the Graduate College.)
+
+   _The following two paragraphs retained for records from the pre-2020 curriculum, see [2019-2020 Graduate Manual](https://www.as.arizona.edu/sites/default/files/2019-2020_Graduate_Manual_1.pdf):_
+
+   "By the end of the fifth semester, students should have taken 16 units of graded core courses, 8-9 units of graded
+   elective/seminars, and 20-21 units of Independent Research (Astronomy 900) and/or other elective/seminars for a total of
+   45 units. By the end of their graduate career, students should have taken an additional 18 units of dissertation credits
+   (Astronomy 920) for a total of 63 units."
+
+   (e.g., from Erin: I only had 19 credits of 900 by the end of Spring 2nd year, so I signed up for another 6 in Fall 3rd 
+   year and then will start dissertation credits in the Spring. It's also an option apparently to split this up - I could 
+   have done 2 credits 900 and then 4 credits 920.)
 
 * Do not add other courses you may want to take in the future. They won't let you formally advance to candidacy unless all actual COURSEWORK listed on your plan is complete. This isn't to say you can't take more classes in the future for fun or for a certificate or something, but don't list them here.
 
@@ -58,6 +71,9 @@ Now it's time to formally declare your committee members. This form is fairly st
 
 * Don't worry about the Representative for Minor checkbox unless your minor is something other than Astronomy which requires a specific committee member (e.g., the Optics minor).
 
+  (note from Lily: it would not let me submit the form unless I checked the Representative for Minor box next to someone's name, but I just
+  chose my adviser and it was accepted.)
+
 And then you will send this off for the same chain of approvals.
 
 ## Announcement of Doctoral Comprehensive Exam
@@ -78,7 +94,7 @@ UP FRONT: This process will cost you $70.00, in two $35.00 "Graduate Candidacy F
 
 ## Request for Change of Program Form
 
-First, you need to have the Astronomy M.S. added to your active programs of study. To do this you need to fill out the [Request for Change of Program Form](https://arizona.app.box.com/v/grad-gsas-changeprogram). The applicable box to check on this form after filling out your general information is "Adding Second Program." Currently unclear on whether effective date can be retroactive or not - I (Erin) filled mine out at the very end of Fall 2019 and requested for it to be effective as of that semester and was approved but unsure if that actually counted as retroactive. 
+First, you need to have the Astronomy M.S. added to your active programs of study. To do this you need to fill out the [Request for Change of Program Form](https://arizona.app.box.com/v/grad-gsas-changeprogram). The applicable box to check on this form after filling out your general information is "Adding Second Program." The effective date cannot be retroactive, as per Kristi Davenport from the Graduate College in January 2023 (e.g. from Lily: I filled it out in January 2023 and had to put Spring 2023 as the effective date).
 
 Give this form to Michelle to process and within a few days you should receive an email from the Graduate College telling you they have processed the request and added you to the Astronomy and Astrophysics MS effective [whatever semester you specified]. 
 
