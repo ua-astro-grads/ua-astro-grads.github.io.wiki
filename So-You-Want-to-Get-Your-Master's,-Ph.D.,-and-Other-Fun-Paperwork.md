@@ -26,7 +26,7 @@ This is ideally something you fill out early on with your adviser, but as long a
 
 * **Coursework for Minor**: **We are required to have a minor.** This is usually just astronomy/astrophysics too, and what you can do is just select 9 credits (the minimum) of classes/research to put under the minor instead of the major. (e.g, from Erin: I threw 5 credits of ASTR 900, an outreach elective I took (1 credit) and Radio Astronomy (3 credits) into it.)
 
-* **Coursework for Major**: The rest of your coursework and research you can just add under Coursework for Major. There is a button to retrieve your current and past enrollments so you don't have to go searching for everything one by one. You will then have to add some future credits, most notably 18 credits of ASTR 920, Dissertation, and possibly a few more credits of ASTR 900, Research, if you haven't met the minimum credit distribution as described in the [Graduate Manual](https://www.as.arizona.edu/sites/default/files/2022-2023_Graduate_Manual.pdf).
+* **Coursework for Major**: The rest of your coursework and research you can just add under Coursework for Major. There is a button to retrieve your current and past enrollments so you don't have to go searching for everything one by one. You will then have to add some future credits, most notably 18 credits of ASTR 920, Dissertation, and if you haven't met the minimum credit distribution as described in the [Graduate Manual](https://www.as.arizona.edu/sites/default/files/2022-2023_Graduate_Manual.pdf), possibly a few more credits of ASTR 900, Research, and/or electives.
 
    "By the end of the sixth semester, students typically will have taken 18 units of graded core courses, 8-9 units of
    graded elective/seminars, and 19-20 units of Independent Research (Astronomy 900) and/or other elective/seminars for a
@@ -36,8 +36,16 @@ This is ideally something you fill out early on with your adviser, but as long a
    enroll for fewer credits and maintain fulltime student status. They should consult with the business office and Director
    of Graduate Studies."
 
-   (note from Lily: I split the 18 credits of ASTR 920, Dissertation, into three sets of six units each, which was accepted by the
-   Graduate College. But don't stress too much if you enter them wrong, Michelle will let you know to correct it.)
+   Some notes from Lily:
+     * I split the 18 credits of ASTR 920, Dissertation, into three sets of six units each, which was accepted by the
+       Graduate College. But don't stress too much if you enter them wrong, Michelle will likely let you know to correct it.
+     * With the redesigned, 2020-and-beyond curriculum, it is possible that you will not finish the required 8-9 credits of
+       electives before taking the oral prelim (I did not, so I included one future elective in my Plan of Study that I was planning
+       to take to finish up my required elective credits). However, if your electives change between when you fill out the Plan
+       of Study and when you actually take the class(es), you will need to revise the Plan of Study and it will need to be
+       re-approved. To minimize extra paperwork, I recommend waiting to revise the Plan of Study until you're actually signed up for
+       the relevant class and absolutely sure you'll take it. Send Michelle an email letting her know you're revising the Plan of Study
+       in this case.
 
    _The following two paragraphs retained for records from the pre-2020 curriculum, see the [2019-2020 Graduate Manual](https://www.as.arizona.edu/sites/default/files/2019-2020_Graduate_Manual_1.pdf):_
 
@@ -52,8 +60,11 @@ This is ideally something you fill out early on with your adviser, but as long a
 
 * Do not add other courses you may want to take in the future. They won't let you formally advance to candidacy unless all actual COURSEWORK listed on your plan is complete. This isn't to say you can't take more classes in the future for fun or for a certificate or something, but don't list them here.
 
-  Once you hit submit, the plan will have to be approved by, in order, Michelle, your adviser, the current Astronomy 
-  Graduate Director, and the Graduate College itself. Keep an eye on your emails during this time.
+   (note from Lily: This applies to classes that are _not_ required by the minimum credit requirements. If you have unfulfilled, _required_
+   elective credits, add them -- see above.)
+
+Once you hit submit, the plan will have to be approved by, in order, Michelle, your adviser, the current Astronomy 
+Graduate Director, and the Graduate College itself. Keep an eye on your emails during this time.
 
 ## Comp Exam Committee Appointment Form
 
