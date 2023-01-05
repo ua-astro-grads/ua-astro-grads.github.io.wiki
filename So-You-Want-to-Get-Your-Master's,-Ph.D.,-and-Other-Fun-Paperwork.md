@@ -36,10 +36,10 @@ This is ideally something you fill out early on with your adviser, but as long a
    enroll for fewer credits and maintain fulltime student status. They should consult with the business office and Director
    of Graduate Studies."
 
-   (note from Lily: I split the 18 credits of ASTR 920, Dissertation, into three sets of six units each, which was accepted by
-   the Graduate College.)
+   (note from Lily: I split the 18 credits of ASTR 920, Dissertation, into three sets of six units each, which was accepted by the
+   Graduate College. But don't stress too much if you enter them wrong, Michelle will let you know to correct it.)
 
-   _The following two paragraphs retained for records from the pre-2020 curriculum, see [2019-2020 Graduate Manual](https://www.as.arizona.edu/sites/default/files/2019-2020_Graduate_Manual_1.pdf):_
+   _The following two paragraphs retained for records from the pre-2020 curriculum, see the [2019-2020 Graduate Manual](https://www.as.arizona.edu/sites/default/files/2019-2020_Graduate_Manual_1.pdf):_
 
    "By the end of the fifth semester, students should have taken 16 units of graded core courses, 8-9 units of graded
    elective/seminars, and 20-21 units of Independent Research (Astronomy 900) and/or other elective/seminars for a total of
@@ -94,7 +94,7 @@ UP FRONT: This process will cost you $70.00, in two $35.00 "Graduate Candidacy F
 
 ## Request for Change of Program Form
 
-First, you need to have the Astronomy M.S. added to your active programs of study. To do this you need to fill out the [Request for Change of Program Form](https://arizona.app.box.com/v/grad-gsas-changeprogram). The applicable box to check on this form after filling out your general information is "Adding Second Program." The effective date cannot be retroactive, as per Kristi Davenport from the Graduate College in January 2023 (e.g. from Lily: I filled it out in January 2023 and had to put Spring 2023 as the effective date).
+First, you need to have the Astronomy M.S. added to your active programs of study. To do this you need to fill out the [Request for Change of Program Form](https://arizona.app.box.com/v/grad-gsas-changeprogram). The applicable box to check on this form after filling out your general information is "Adding Second Program." The effective date cannot be retroactive, as per Kristi Davenport from the Graduate College in Spring 2023 (e.g., from Lily: I filled it out in January 2023 and had to put Spring 2023 as the effective date).
 
 Give this form to Michelle to process and within a few days you should receive an email from the Graduate College telling you they have processed the request and added you to the Astronomy and Astrophysics MS effective [whatever semester you specified]. 
 
