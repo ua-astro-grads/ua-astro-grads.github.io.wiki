@@ -6,6 +6,22 @@ Conda is the best way to install darn near everything (not just Python) when you
 
 There are a bunch of different flavors of `conda` but [mambaforge](https://mamba.readthedocs.io/en/latest/installation.html) is a miniconda-like package incorporates a much faster `mamba install` command that is a replacement for `conda install`. Recommended.
 
+### Installing `mambaforge`
+
+1. Connect to Puma. See the next section for shortcuts, or ssh to `hpc.arizona.edu` and then type `puma` to get to Puma.
+2. Download the installer: `curl -L -O "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh"`
+3. Use `uquota` to identify a good place to install, with plenty of free space. Example output:
+```
+$ uquota
+                                            used  soft limit  hard limit
+/groups/jrmales                           252.1G      500.0G      500.0G
+/home                                       8.6G       50.0G       50.0G
+/rental/douglase                             0.0        5.0T        5.0T
+/rental/jrmales                              0.0       50.0T       50.0T
+```
+4. (optional) Make a personal directory to keep things tidy. E.g. `mkdir -p /groups/jrmales/josephlong`
+5. Run the installer. Use `-b` for "batch mode" to indicate you agree with the software license, and `-p` to indicate you want to install in your preferred location. Ex: `bash Mambaforge-$(uname)-$(uname -m).sh -b -p /groups/jrmales/josephlong/mambaforge`
+
 ## Improve your SSH experience
 
 Most OSes with `ssh` now support `ssh-copy-id yourusername@hpc.arizona.edu` to install your public key for passwordless (and Duo-less) authentication to the HPC bastion host.
