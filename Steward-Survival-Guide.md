@@ -274,7 +274,11 @@ Many local businesses offer student discounts with a CatCard ID, though it may n
   - [Nike](https://www.nike.com/us/en_us/c/help/student-discount) - 10% off for students
 
 ## CAPS
-CAPS stands for Counseling and Psych Services. Graduate School is full of ups and downs, and while opening up to your support group about how you are feeling is important, it is also important to know that CAPS is here to help as well. They are not only for those who are dealing with emotional or mental distress, but also for those who want to become better at self-care, self-love, and/or self-motivation. Our student insurance covers most of the costs for these sessions, other than a $20 copay for each visit. From veteran graduate students who have utilized these services, CAPS is very helpful and very useful resource for helping us (and each other) get the most out of graduate school! You can read more about them here: [CAPS Info](https://health.arizona.edu/about-caps).
+CAPS stands for Counseling and Psych Services. Graduate School is full of ups and downs, and while opening up to your support group about how you are feeling is important, it is also important to know that CAPS is here to help as well. They are not only for those who are dealing with emotional or mental distress, but also for those who want to become better at self-care, self-love, and/or self-motivation. Our student insurance covers most of the costs for these sessions, other than a $20 copay for each visit. From veteran graduate students who have utilized these services, CAPS is very helpful and very useful resource for helping us (and each other) get the most out of graduate school! You can read more about them here: [CAPS Info](https://caps.arizona.edu/services).
+
+College of Science graduate students (e.g. Astronomy and Physics Ph.D. students) should be aware that **all CAPS costs are covered**. The email from Dean Garzione (March 29, 2023) says:
+
+> The College of Science will cover graduate student costs for all services billed by CAPS.  The type and scope of CAPS service will be determined by you and your CAPS provider.  When you are seen for your appointment, tell your CAPS representative that you are a College of Science graduate student and they will bill the College for the services that you use.  
 
 # Where to buy stuff in Tucson
 
