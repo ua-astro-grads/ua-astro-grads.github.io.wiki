@@ -30,13 +30,15 @@
 
 # Important contact info
 
-**Note:** Email addresses at UA are sometimes `@as.arizona.edu` (faculty and some staff at Steward), sometimes `@email.arizona.edu` (students and some staff at Steward), and sometimes `@optics.arizona.edu` or `@lpl.arizona.edu` (graduate students, faculty, and staff in Optics or LPL). They don't all go to the same place!
+**Note:** Email addresses at UA are usually `@arizona.edu`, but sometimes `@as.arizona.edu` (but should work with out the `as.`), and sometimes `@optics.arizona.edu` or `@lpl.arizona.edu` (graduate students, faculty, and staff in Optics or LPL). They don't all go to the same place!
 
-  - Michelle Cournoyer (`michelle@email.`...) is the main coordinator for the department. If you don't know who to ask, she can usually direct you.
-  - HR helpdesk (`hrsolutions@email.`...) will direct your email to someone within University HR who can answer questions about their frankly mystifying website.
+  - Michelle Cournoyer (`michelle@`...) is the main coordinator for the department. If you don't know who to ask, she can usually direct you.
+  - HR helpdesk (`hrsolutions@`...) will direct your email to someone within University HR who can answer questions about their frankly mystifying website.
+  - University Payroll (`FNSV-Payroll-Info@`...) for when Steward Observatory Business Office doesn't reply to your emails
   - [Graduate student directory](https://www.as.arizona.edu/people/grad_students) (with pictures!)
   - [Master directory for Steward](https://www.as.arizona.edu/people/masterlist) (with office numbers!)
   - [Mailing lists](https://www.as.arizona.edu/mail-alias-list)
+  - [University-wide directory](https://directory.arizona.edu/phonebook) (for everything else)
 
 # Moving to Tucson
 
@@ -44,7 +46,7 @@ Tucson's main exports are sunsets 🌆, college degrees 👩‍🎓, and the [ca
 
 The Steward Observatory Business Office wants ample time to process your new hire paperwork, and will usually recommend that you arrive by July 31. This is still weeks before classes start, and for new graduates on a budget may cause financial distress.
 
-The Business Office can process your hiring paperwork as long as you can get them your [acceptable documents](https://www.uscis.gov/i-9-central/acceptable-documents) by that date, *even if you haven't moved to Arizona yet*. Michelle Cournoyer (`michelle@email.`...) can assist with instructions for FedExing original documents for verification.
+The Business Office can process your hiring paperwork as long as you can get them your [acceptable documents](https://www.uscis.gov/i-9-central/acceptable-documents) by that date, *even if you haven't moved to Arizona yet*. Michelle Cournoyer (`michelle@`...) can assist with instructions for FedExing original documents for verification.
 
 Choosing a place to live depends in part on how you're planning to get to campus. See the [Commuting](#commuting) section for your options. This [map](https://drive.google.com/open?id=1R07lrA74ZAbNYcqSLUG51wdvpmyIRZ3v&usp=sharing) shows where students have lived over the past years. Feel free to contact someone if you have questions about a neighborhood or particular area.
 
@@ -58,7 +60,7 @@ Tucson is very bike-friendly. (See [where to buy stuff](#where-to-buy-stuff-in-t
 
 Bike racks are everywhere on campus, with a couple at Steward itself. Be sure to use a **U-lock** if you want your bike to be there when you return. (It's also a good idea to remove any lights or bags.)
 
-There is a *free* Steward Observatory "secure bicycle yard" located between the trailer and the business office (see map below). The steps to gain access are as follows:
+~There is a *free* Steward Observatory "secure bicycle yard" located between the trailer and the business office (see map below).~ **The secure bike yard isn't so secure right now, ask around for the current state of it.** The steps to gain access are as follows:
 
   - Complete [this form](https://drive.google.com/file/d/16O6INVb7Yy631S_ttd3-u_8IbGx6XeAc/view?usp=sharing) (UA NetID required to download)
   - Present form to administrative assistant in the Director's Office along with your CatCard
@@ -118,28 +120,26 @@ Messages about approving your timesheet can be safely ignored, as SOBO pre-fills
 
 ## Taxes
 
-**Disclaimer:** Tax laws for graduate students can be ambiguous. The following information is the result of hours of Googling on my part. Confirm everything here with your tax preparer and your own research. In other words, if you get in trouble for following this advice _**it ain’t my fault.**_
+*Initial author of this section: A. Bixel*
 
-Also: this advice should only be considered valid for US citizens/residents.
-
-— A. Bixel
+**Disclaimer:** Tax laws for graduate students can be ambiguous. Confirm everything here with your tax preparer and your own research. In other words, if you get in trouble for following this advice _**it ain’t my fault.**_ Also: this advice should only be considered valid for US citizens/residents.
 
 ### How much money will I make?
 
-The total stipend received in each semester is currently:
+The total stipend received in each semester be is currently (beginning Fall 2023):
 
-  - Spring: $9,200
-  - Summer: $12,296
-  - Fall: $9,200
-  - **Total:** $30,696
+  - Fall: $11,000
+  - Spring: $11,000
+  - Summer: $15,000
+  - **Total:** $37,000
 
-Fellowship recipients (specifically NSF fellows) may receive more.
+Fellowships are different.
 
 ### How much do I owe in taxes?
 
-Your total tax burden (state + federal + FICA) should be approximately **$3,634**. This is split between $2,051 in federal income taxes, $643 in state income taxes, and $940 in payroll taxes (FICA). The FICA tax is only withheld for the money you earn in the summer – during the school year, you are [exempt from FICA taxes](https://www.irs.gov/charities-non-profits/student-exception-to-fica-tax) as you are a full-time student. Fellowship recipients do not owe FICA taxes.
+You can calculate your approximate tax burden online. Fall and spring pay has federal and state income tax taken out, and summer pay has both of those as well as FICA payroll tax. (You are [exempt from FICA taxes](https://www.irs.gov/charities-non-profits/student-exception-to-fica-tax) as long as you are a full-time student, which is only true in fall and spring.) Fellowship recipients do not owe FICA taxes.
 
-Note that these amounts will vary if you have additional sources of income, deductions, or if you don’t file as single. You can also **reduce your tax burden** using the education tax credits mentioned below.
+Note that amounts will vary if you have additional sources of income, deductions, or if you don’t file as single. You can also **reduce your tax burden** using the education tax credits mentioned below.
 
 ### Do I have to pay taxes on my tuition waiver? On my health insurance?
 
@@ -195,23 +195,13 @@ You don’t have to pay your state taxes in advance, but you will have to pay th
 
 ## Living Expenses
 
-Perhaps one of the best things about being a grad student in Tucson is the low cost of living. Below are some estimates of common expenses based on a small survey of grad students in April 2019. Your actual cost of living is highly dependent of your own decisions and how lavish you are, but it's possible to live very cheaply in Tucson. Many students rent a house or apartment for a similar cost of a single room in a shared house in many other places. Living with roommates will minimize your expenses. Over the years a number of students have actually purchased houses or apartments. Just because you're a student doesn't mean you can't be a home owner and in Tucson it is certainly easier (cheaper) than other places.
+Perhaps one of the best things about being a grad student in Tucson is the low cost of living. An informal survey of living costs was conducted by Jeniveve Pearson and Jasmin Washington in 2023, with results [here](https://docs.google.com/document/d/1YPidGgaldHE96XtdHjuKyEq9YxB0QLCSgyUfb32myEg/edit).
 
-
-| Expense | Period | Mean | Range |
-| --- | --- | --- | --- |
-| Rent | Monthly | **$721** | $280 – $1300 |
-| Renters Insurance | Annual | **$258** | $60 – $1000 |
-| Electric & Gas | Monthly | **$67** | $30 – $100 |
-| Water & Trash | Monthly | **$50** | $15 – $120 |
-| Internet & TV | Monthly | **$50** | $26 – $65 |
-| Car Insurance | Biannual | **$730** | $325 – $1512 |
-| Groceries | Monthly | **$217** | $100 – $400 |
-
+Summary: The majority of grad students report housing costs between $601-900 per month, grocery costs of $100-300 per month, and 0 or 1 roommate. Most respondents lived within 2 miles of campus.
 
 # While you're here
 
-To stay in the loop, get an invitation to the grad students Slack from a current student. Mostly Steward Observatory students, with some Physics and Optics students who work with Steward faculty.
+To stay in the loop, get an invitation to the Steward grad students Slack from a current student. Mostly Steward Observatory students, with some students from other departments who work with Steward faculty. (And, of course, alumni!)
 
 ## Department events
 
@@ -219,16 +209,14 @@ Locations and exact times vary, so keep an eye out for emails from the departmen
 
   - **[Steward Observatory / NOAO Colloquium](http://www.as.arizona.edu/scientific-talks)** - (Most) Thursdays. Talks with both visiting and local astronomers co-organized by Steward and NOAO.
   - **Tamale Lunch** - Thursdays whenever there is a Steward/NOAO colloquium, graduate students (and only graduate students) have a lunch chat with the visitor about whatever they want. Free tamales 🌯 and sides 🍚  provided. (Pro tip: remove corn husk wrapping from tamale before attempting to eat.)
-  - **[Science Coffee](http://arizona.voxcharta.org/)** - Monday, Wednesday, and Friday. Group discussion about recent papers on arXiv. Coffee ☕️ is available, but please contribute to the coffee fund if you drink it.
-  - **Department Tea** - Weekdays October through April. Free tea 🍵 and cookies 🍪 . Everyone comes.
+  - **[Science Coffee](http://arizona.voxcharta.org/)** - Monday and Thursday, from 10:15-10:45 am in N305. Group discussion about recent papers on arXiv. Coffee ☕️ is available, but please contribute to the coffee fund if you drink it.
+  - **Department Tea** - Tuesdays and Wednesdays October through April. Free tea 🍵 and cookies 🍪 . Everyone comes.
   - **Journal Club** - Wednesdays. Presentations from grads/postdocs/faculty about whatever the semester's organizer thinks the overarching topic should be. (Bring a lunch if you want.)
   - **[FLASH Talks](http://www.noao.edu/meet_coll/ongoing/Sci/)** - Fridays over at NOAO. Locals and visitors give short talks about their research. (Bring a lunch if you want.)
   - **[Origins Seminar](http://eos-nexus.org/origins-seminar/)** - Mondays. Astrobiology/astrochemistry/star+planet formation talks. (Bring a lunch if you want.)
   - **[Galaxy Group Talk](http://mingus.as.arizona.edu/~bjw/galaxy_group/index.html)** - Mondays when Origins isn't held in Steward. Talks on everything galaxy related. (Bring a lunch if you want.)
   - **[TAP Colloquium](http://tap.arizona.edu/colloquia)**  - Mondays alternating weeks. Theoretical astrophysics colloquium. Free cookies. 🍪 
   - **[LPL Colloquium](http://www.lpl.arizona.edu/calendar/colloquia)** - Tuesdays. Lunar and planetary colloquia--mostly Solar System science, but occasionally there are speakers relevant to astronomers. Free cookies. 🍪 
-  - **[TRIPODS Seminar](https://tripods.math.arizona.edu)** - Mondays down in the [ENR2](https://maps.arizona.edu/bldgloc/?bldg_no=0137.00) building. TRIPODS stands for Transdisciplinary Research in the Principles of Data Science. Topics are occasionally relevant to astronomers. Free pizza. 🍕 
-  - **[Code Coffee](https://ua-astro-grads.github.io)** - Monthly, with dates announced via [mailing list](https://list.arizona.edu/sympa/info/astro-code-coffee). Workshops and tutorials about computing tools and techniques for astronomers. (A bring-your-own-coffee event.)
 
 ## Social events
 
@@ -236,7 +224,7 @@ The `#social` channel on Slack is your resource for ad-hoc organizing. None of t
 
 ## Computer stuff
 
-For Steward IT support, there's a web portal at https://support.as.arizona.edu/ (or an email interface: [support@as-arizona.atlassian.net](mailto:support@as-arizona.atlassian.net)). If your issue cannot be resolved within the department, the **ONLY** way to contact University IT is via the [24/7 Hotline](https://it.arizona.edu/service/247-it-support) (seriously, even Trey and Phil have to use this). 
+For Steward IT support, there's a web portal at https://support.as.arizona.edu/ (or an email interface: [support@as-arizona.atlassian.net](mailto:support@as-arizona.atlassian.net)). If your issue cannot be resolved within the department, the **ONLY** way to contact University IT is via the [24/7 Hotline](https://it.arizona.edu/service/247-it-support). It is almost impossible to get a hold of anyone in UITS, but our own Steward IT people are an interface for us.
 
 For University HPC issues, `hpc-consult@list.`... directs your question to the HPC consultant team at UA.
 
@@ -306,6 +294,7 @@ Perhaps the best place to get a deal on a new bike is the biannual [GABA bike sw
 
   - Trader Joe's (all over, though the Campbell and Ft. Lowell one is the only one with booze) -- Cheap produce and other ingredients (in quantities suitable for the individual student!)
   - Lee Lee International Supermarket -- Surprisingly wide variety of dry and frozen foods from all over the world, as well as (mostly Asian) produce and perishables. Pretty cheap, but pretty far out of town.
+  - [Sandyi Oriental Market](https://goo.gl/maps/Nduqx6DcZn5cPf2D7) -- Asian grocery store (with a Korean focus) not too far from campus
   - Safeway -- *TODO clarify where/when the student discount works.*
 
 ### Restaurants
