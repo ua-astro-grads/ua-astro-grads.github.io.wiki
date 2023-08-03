@@ -106,14 +106,14 @@ Stipends go through university payroll, processed on alternating weeks. As of 20
 
 The powers that be have decided that we are only half-time employees during the school year (Fall and Spring semesters, when we're ostensibly taking classes), and full-time employees during the summer. If you are on fellowship funding (e.g. NSF GRFP) for a given semester, you **may not hold a teaching assistantship for that semester**. The graduate college doesn't have a problem with it, but the astronomy department does. (This is a Steward Observatory policy, written nowhere obvious, and discovered empirically by Rachael Amaro in Fall 2021. Check with the appropriate authorities to see if it still applies when you read this!)
 
-It turns out that it's *surprisingly difficult* to predict the exact take-home pay amount. Health plans change a little bit from year to year, IRS rules change every tax year, and student fees depend on the year you entered the program. As of this writing (summer 2023, for a student that entered in 2017-18 and graduating now, so with no knowledge of the new amounts), the actual take-home pay amounts on the checks / deposits you get are:
+It turns out that it's *surprisingly difficult* to predict the exact take-home pay amount. Health plans change a little bit from year to year, IRS rules change every tax year, and student fees depend on the year you entered the program. As of this writing (summer 2023, for a student that entered in 2017-18 and graduating now, so with only a guess of the new amounts as mentioned in the tax section below), the take-home pay amounts on the checks / deposits you get are:
 
-  - Academic year pay: $810.64 every two weeks
-  - Summer pay†: $1583.02 every two weeks from late May to early August
+  - Academic year pay: $954.46 every two weeks
+  - Summer pay†: $1890.08 every two weeks from mid-late May to early-mid August
 
 > † The current pay periods are offset by one week from the transition to and from summer pay, so instead of six full paychecks of summer pay it is currently set up to be one paycheck that is half-semester half-summer, five paychecks that are full summer, and one paycheck that is half-summer half-semester. Once the school year gets realigned (see below), it will be back on six full paychecks of summer pay. Semester pay always starts the week before classes start in August and ends the week after commencement in May. For the 2023-2024 school year, that means semester pay goes from August 14-May 17 and summer pay goes May 20-August 9.
 
-**Every 5-6 years (depending on the number of leap years since the last event), the university pushes back the start of school a week (because there's 1-2 extra days in the year beyond 52 weeks). When this happens (and you may or may not be told this ahead of time), YOU WILL NOT BE PAID for one week. This occurs during the transition from summer pay to semester pay, and with the 2024-25 UA academic calendar starting on August 26 it appears very likely to happen next year for the week of August 12-16. Summer pay will end August 9, but semester pay will not start until August 19.**
+**Every 5-6 years (depending on the number of leap years since the last event), the university pushes back the start of school a week (because there's 1-2 extra days in the year beyond 52 weeks). When this happens (and you may or may not be told this ahead of time), YOU WILL NOT BE PAID FOR ONE WEEK. This occurs during the transition from summer pay to semester pay, and with the 2024-25 UA academic calendar starting on August 26 it appears very likely to happen next year for the week of August 12-16. Summer pay will end August 9, but semester pay will not start until August 19.**
 
 Summer pay requires a form to be submitted to `so-gradsupport@list.arizona.edu`. You should get an email about "summer compensation" before the end of classes (April-ish) with a form to fill out in collaboration with your advisor. 
 
@@ -128,7 +128,7 @@ Messages about approving your timesheet can be safely ignored, as SOBO pre-fills
 
 ### How much money will I make?
 
-The total stipend received in each semester be is currently (beginning Fall 2023):
+The total stipend received in each semester is currently (beginning Fall 2023):
 
   - Fall: $11,000
   - Spring: $11,000
@@ -142,6 +142,8 @@ Fellowships are different.
 You can calculate your approximate tax burden online. Fall and spring pay has federal and state income tax taken out, and summer pay has both of those as well as FICA payroll tax. (You are [exempt from FICA taxes](https://www.irs.gov/charities-non-profits/student-exception-to-fica-tax) as long as you are a full-time student, which is only true in fall and spring.) Fellowship recipients do not owe FICA taxes.
 
 Note that amounts will vary if you have additional sources of income, deductions, or if you don’t file as single. You can also **reduce your tax burden** using the education tax credits mentioned below.
+
+**The Arizona state income tax was changed in January 2023 to be a flat 2.5%. However, the university automatically adjusted everyone's deduction to _2%_ when that occurred. Therefore, if you did not go in and fill out a new Form A-4 for 2023 (or do not fill one out when you are hired here), you might find that you actually owe state income tax when you file taxes in 2024 for your 2023 income.**
 
 ### Do I have to pay taxes on my tuition waiver? On my health insurance?
 
