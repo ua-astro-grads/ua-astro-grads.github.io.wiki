@@ -102,16 +102,18 @@ The semesterly student fees include a $25 athletics fee. This fee can be waived 
 
 ## Graduate RA/TA stipends
 
-Stipends go through university payroll, processed on alternating weeks. As of 2020-21, the stipend is $31,234. You'd think this would mean a paycheck of about $1081 (90% of $31,234 / 26 weeks), but you'd be wrong!
+Stipends go through university payroll, processed on alternating weeks. As of 2023-24, the stipend is $37,000. You'd think this would mean a paycheck of about $1266 (~90% of $37000 / 26 weeks), but you'd be wrong!
 
 The powers that be have decided that we are only half-time employees during the school year (Fall and Spring semesters, when we're ostensibly taking classes), and full-time employees during the summer. If you are on fellowship funding (e.g. NSF GRFP) for a given semester, you **may not hold a teaching assistantship for that semester**. The graduate college doesn't have a problem with it, but the astronomy department does. (This is a Steward Observatory policy, written nowhere obvious, and discovered empirically by Rachael Amaro in Fall 2021. Check with the appropriate authorities to see if it still applies when you read this!)
 
-It turns out that it's *surprisingly difficult* to predict the exact take-home pay amount. Health plans change a little bit from year to year, IRS rules change every tax year, and student fees depend on the year you entered the program. As of this writing (summer 2021), for a student that entered in 2017-18, the actual take-home pay amounts on the checks / deposits you get are:
+It turns out that it's *surprisingly difficult* to predict the exact take-home pay amount. Health plans change a little bit from year to year, IRS rules change every tax year, and student fees depend on the year you entered the program. As of this writing (summer 2023, for a student that entered in 2017-18 and graduating now, so with no knowledge of the new amounts), the actual take-home pay amounts on the checks / deposits you get are:
 
   - Academic year pay: $810.64 every two weeks
   - Summer pay†: $1583.02 every two weeks from late May to early August
 
-> † Some periods will have fewer billable hours because of university holidays. You should be reporting the maximum number of hours, bearing in mind that the rules are a little tricky for weekday holidays the University observes during the summer. (Hint: It's not strictly 8 hours fewer for that pay period!)
+> † The current pay periods are offset by one week from the transition to and from summer pay, so instead of six full paychecks of summer pay it is currently set up to be one paycheck that is half-semester half-summer, five paychecks that are full summer, and one paycheck that is half-summer half-semester. Once the school year gets realigned (see below), it will be back on six full paychecks of summer pay. Semester pay always starts the week before classes start in August and ends the week after commencement in May. For the 2023-2024 school year, that means semester pay goes from August 14-May 17 and summer pay goes May 20-August 9.
+
+**Every 5-6 years (depending on the number of leap years since the last event), the university pushes back the start of school a week (because there's 1-2 extra days in the year beyond 52 weeks). When this happens (and you may or may not be told this ahead of time), YOU WILL NOT BE PAID for one week. This occurs during the transition from summer pay to semester pay, and with the 2024-25 UA academic calendar starting on August 26 it appears very likely to happen next year for the week of August 12-16. Summer pay will end August 9, but semester pay will not start until August 19.**
 
 Summer pay requires a form to be submitted to `so-gradsupport@list.arizona.edu`. You should get an email about "summer compensation" before the end of classes (April-ish) with a form to fill out in collaboration with your advisor. 
 
