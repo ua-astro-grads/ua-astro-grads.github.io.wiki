@@ -143,7 +143,7 @@ You can calculate your approximate tax burden online. Fall and spring pay has fe
 
 Note that amounts will vary if you have additional sources of income, deductions, or if you don’t file as single. You can also **reduce your tax burden** using the education tax credits mentioned below.
 
-**The Arizona state income tax was changed in January 2023 to be a flat 2.5%. However, the university automatically adjusted everyone's deduction to _2%_ when that occurred. Therefore, if you did not go in and fill out a new Form A-4 for 2023 (or do not fill one out when you are hired here), you might find that you actually owe state income tax when you file taxes in 2024 for your 2023 income. This is dependent on how the different stipend amounts get covered during the year and may or may not be true depending on the new Fall 2023 stipend.**
+The Arizona state income tax was changed in January 2023 to be a flat 2.5%. However, the university automatically adjusted everyone's deduction to _2%_ when that occurred. Therefore, if you did not go in and fill out a new Form A-4 for 2023 (or do not fill one out when you are hired here), you will get less back than in previous years, although our paychecks did go up ~$3-10 each from the lower deduction rate.
 
 ### Do I have to pay taxes on my tuition waiver? On my health insurance?
 
