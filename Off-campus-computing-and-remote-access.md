@@ -63,6 +63,15 @@ SSH is a system to use a remote computer from the command-line on your local com
 
 SSH uses a secure, encrypted connection to transfer commands you type to the remote computer. It can also transfer network traffic, making your laptop at home appear to be on-campus (e.g. for loading journal articles or other restricted resources). It can even forward individual applications, letting you open up ds9 as normal from an SSH session and have a window pop up on your laptop at home.
 
+## SSH into your Steward Desktop
+1. Make sure you have the UA VPN installed and activated (see the section above)
+2. Get your IP address: Open Settings > Network > Wired Settings (Gear Button) > IPv4 Address.
+3. Then you can then connect via command line to your Steward Workstation using
+```
+ssh username@10.130.XXX.YYY
+```
+Where `10.130.XXX.YYY` is your ip address, found in step 2 above and `username` is your steward desktop username (probably the same as your NetID login username).
+
 ## Key-based authentication
 
 One of the most useful things you can set up is **key-based authentication**. Key-based authentication removes the need to remember a password, while also being more secure.
