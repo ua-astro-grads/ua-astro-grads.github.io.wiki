@@ -4,6 +4,9 @@ _Authorship & history:_
 
 * **March 12, 2020** Joseph Long — First draft
 * **March 13, 2020** Harry Krantz — Added remote desktop instructions, power management, table of contents
+* **August 25, 2023** Noah Franz — Updated ssh instructions for connecting to steward work station through ip address (recommended by Steward IT)
+***
+
 
 # Table of Contents
 
