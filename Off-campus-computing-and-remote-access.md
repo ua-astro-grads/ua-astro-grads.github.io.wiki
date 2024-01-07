@@ -74,6 +74,7 @@ SSH uses a secure, encrypted connection to transfer commands you type to the rem
 ssh username@10.130.XXX.YYY
 ```
 Where `10.130.XXX.YYY` is your ip address, found in step 2 above and `username` is your steward desktop username (probably the same as your NetID login username).
+4. If your laptop is Linux or MacOS you can skip this step. Otherwise, if you use a Windows machine with WSL2 you MUST follow the steps, otherwise the ssh command will just hang: https://gist.github.com/machuu/7663aa653828d81efbc2aaad6e3b1431.
 
 ## Key-based authentication
 
