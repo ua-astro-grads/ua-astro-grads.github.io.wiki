@@ -70,7 +70,9 @@ Bike racks are everywhere on campus, with a couple at Steward itself. Be sure to
 
 ## By bus or streetcar
 
-Transit passes are 50% off for students when [bought through UA Transportation](https://parking.arizona.edu/transportation/sungo/).
+Public transit by bus and streetcar has been free (funded by the City of Tucson) since 2020. 
+
+When this was not the case, transit passes were 50% off for students when [bought through UA Transportation](https://parking.arizona.edu/transportation/sungo/).
 
 The streetcar stops at [2nd St. and Cherry Ave.](https://goo.gl/maps/YU3hTA6gKr82), across the street from Steward Observatory. Note that while the streetcar is a convenient way to travel, it is not a terribly _fast_ way to travel. (You can usually make better time on a bike, especially near campus!)
 
@@ -296,7 +298,7 @@ Perhaps the best place to get a deal on a new bike is the biannual [GABA bike sw
 
 ### Groceries
 
-  - Trader Joe's (all over, though the Campbell and Ft. Lowell one is the only one with booze) -- Cheap produce and other ingredients (in quantities suitable for the individual student!)
+  - Trader Joe's (all over) -- Cheap produce and other ingredients (in quantities suitable for the individual student!)
   - Lee Lee International Supermarket -- Surprisingly wide variety of dry and frozen foods from all over the world, as well as (mostly Asian) produce and perishables. Pretty cheap, but pretty far out of town.
   - [Sandyi Oriental Market](https://goo.gl/maps/Nduqx6DcZn5cPf2D7) -- Asian grocery store (with a Korean focus) not too far from campus
   - Safeway -- *TODO clarify where/when the student discount works.*
@@ -309,13 +311,20 @@ A wise older graduate student told me Tucson is big enough to have "one of every
 
 For midday coffee runs, ordered by distance from Steward:
 
-  - Cosmo the Coffee Machine -- In the Interaction Area. Espresso on a bill-you-later basis, courtesy your Astronomy Grad Council.
+  - Cosmo the Coffee Machine -- In the Interaction Area. Espresso on a bill-you-later basis, courtesy your Astronomy Grad Council. Bring your own mug, cost is $0.50 per cup.
   - 5th Floor Coffee Club -- Drip coffee by monthly subscription. See Cindy Kontowicz in the office by the elevator on the 5th floor, or pay as you go.
-  - Starbucks (next to the the UA Library main entrance) -- It's Starbucks.
+  - Starbucks (next to the the UA Library main entrance) -- It's Starbucks. Best times to go are at XX:30, when undergrads are in class.
   - [Catalyst Cafe](https://goo.gl/maps/1yf5NXT9BT7BwZxc9) -- **Inside** the BIO5 building. North of Speedway on Cherry Ave at Helen St. They do bagels and hot sandwiches too.
   - Caffe Lucé -- Cafe and roasting company on Euclid by the Main Gate. Good place to hide out and read a paper (or write one).
   - Scented Leaf Tea House -- The other popular hangout by the Main Gate, around the corner from Caffe Luce. As the name suggests, they specialize in tea.
   - [Slot Canyon Cafe](https://goo.gl/maps/doVDee49iqeLaSWx6) -- **Inside** the ENR2 building. (And since it's a University building, you can chill there and nobody can insist you buy a drink to stay. Which is good, because the espresso drinks are meh.)
+
+For off campus work sessions:
+
+  - [Yellow Brick Coffee](https://maps.app.goo.gl/gZ4FqiDAGRNHSEyz9) -- Tucson-based roaster, good people. Take the University/3rd St. bike boulevard east until you run into a fancy-looking apartment building. They're in the first floor.
+  - [Exo Roast Co.](https://maps.app.goo.gl/qDi6aSNP3m3ibiVGA) -- Tucson-based roaster, good people. Cafe is a little small/can be quite busy, so best not to post up for an entire morning here.
+  - [Presta Coffee](https://maps.app.goo.gl/5eM6oDCA9aRWEvQL6) -- Tucson-based roaster. Multiple locations, but this one is closer to campus.
+  - [Cartel Roasting Co.](https://maps.app.goo.gl/jufTEPQRoQdVtyLt9) -- Phoenix-based roaster. This is the downtown location, but there's also a popular one along Campbell Ave.
 
 ## Other
 - [SWS Computers](https://goo.gl/maps/YZZbw66m3mu) - probably the only real computer parts store in Tucson
