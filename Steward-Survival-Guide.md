@@ -56,9 +56,9 @@ Check out [where to buy stuff](#where-to-buy-stuff-in-tucson) after you move her
 
 ## By bicycle
 
-Tucson is very bike-friendly. (See [where to buy stuff](#where-to-buy-stuff-in-tucson) for suggested bike shops.) From east of campus, the 3rd St bicycle boulevard is the easiest route into campus. From the west, University Blvd starts on Main Ave and goes all the way through campus. From the north, Mountain Ave is your best bet. (Bicycle boulevards prioritize bike traffic and minimize car traffic.)
+Tucson is very bike-friendly. (See [where to buy stuff](#where-to-buy-stuff-in-tucson) for suggested bike shops.) From east of campus, the 3rd St bicycle boulevard is the easiest route into campus. From the west, University Blvd starts on Main Ave and goes all the way through campus. From the north, Mountain Ave is your best bet. From the south, many streets are bumpy, but Highland isn't too bad. (Bicycle boulevards prioritize bike traffic and minimize car traffic.)
 
-Bike racks are everywhere on campus, with a couple at Steward itself. Be sure to use a **U-lock** if you want your bike to be there when you return. (It's also a good idea to remove any lights or bags.)
+Bike racks are everywhere on campus, with a couple at Steward itself. Be sure to use a **U-lock** [properly ](https://diessi.ca/blog/how-i-lock-my-bike-in-berlin/) if you want your bike to be there when you return. (It's also a good idea to remove any lights or bags.)
 
 ~There is a *free* Steward Observatory "secure bicycle yard" located between the trailer and the business office (see map below).~ **The secure bike yard isn't so secure right now, ask around for the current state of it.** The steps to gain access are as follows:
 
