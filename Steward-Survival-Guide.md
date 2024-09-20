@@ -88,7 +88,7 @@ Every year, people try to get an estimate of their take-home pay from the Busine
 
 Before you've even started classes, you'll probably receive a tuition bill from the Bursar's office. **You are not responsible for paying your own tuition as a graduate student in Steward Observatory. You also do not have to pay the *student health insurance* fee listed on the tuition bill.**
 
-That said, there are also mandatory student fees (approx. $700 of them). **You do have to pay these, and they are due before the first day of classes.**  See the next section for information on deferring the payment until you actually have the money.
+That said, there are also mandatory student fees every semester (approx. $700 of them). **You do have to pay these, and they are due before the first day of classes.**  See the next section for information on deferring the payment until you actually have the money.
 
 If you are an international student, either on a F-1 or a J-1 visa, you will need pay an extra $100 per semester which is used for international office's fees and maintaining your visa status and will be charged after a month of starting classes. Plus, for international students, there will be a **one-time** enrollment fee which is $395.
 
