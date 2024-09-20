@@ -115,7 +115,7 @@ It turns out that it's *surprisingly difficult* to predict the exact take-home p
 
 > † Sometimes the pay periods are offset by one week from the transition to and from summer pay, so instead of six full paychecks of summer pay it is currently set up to be one paycheck that is half-semester half-summer, five paychecks that are full summer, and one paycheck that is half-summer half-semester. This changes whenever the school year gets realigned (see below), flipping between this and six full paychecks of summer pay. Semester pay always starts the week before classes start in August and ends the week after commencement in May. For the 2024-2025 school year, that means semester pay goes from August 19-May 22 and summer pay goes May 25-August 14.
 
-**Every 5-6 years (depending on the number of leap years since the last event), the university pushes back the start of school a week (because there's 1-2 extra days in the year beyond 52 weeks). When this happens (and you may or may not be told this ahead of time, we were unaware of it in 2019 until LPL students told us), YOU WILL NOT BE PAID FOR ONE WEEK. This occurs during the transition from summer pay to semester pay, and with the 2024-25 UA academic calendar starting on August 26 it appears very likely to happen in 2024 for the week of August 12-16. Summer pay will end August 9, but semester pay will not start until August 19.**
+**Every 5-6 years (depending on the number of leap years since the last event), the university pushes back the start of school a week (because there's 1-2 extra days in the year beyond 52 weeks). When this happens (and you may or may not be told this ahead of time, we were unaware of it in 2019 until LPL students told us), YOU WILL NOT BE PAID FOR ONE WEEK. This occurs during the transition from summer pay to semester pay, and with the 2024-25 UA academic calendar starting on August 26 it happened in 2024 for the week of August 12-16. Summer pay ended August 9, but semester pay did not start until August 19. The next time this is likely to happen is 2030.**
 
 Summer pay requires a form to be submitted to `so-gradsupport@list.arizona.edu`. You should get an email about "summer compensation" before the end of classes (April-ish) with a form to fill out in collaboration with your advisor. 
 
@@ -130,12 +130,12 @@ Messages about approving your timesheet can be safely ignored, as SOBO pre-fills
 
 ### How much money will I make?
 
-The total stipend received in each semester is currently (beginning Fall 2023):
+The total stipend received in each semester is currently (beginning Fall 2024):
 
-  - Fall: $11,000
-  - Spring: $11,000
-  - Summer: $15,000
-  - **Total:** $37,000
+  - Fall: $11,375
+  - Spring: $11,375
+  - Summer: $15,250
+  - **Total:** $38,000
 
 Fellowships are different.
 
@@ -145,7 +145,7 @@ You can calculate your approximate tax burden online. Fall and spring pay has fe
 
 Note that amounts will vary if you have additional sources of income, deductions, or if you don’t file as single. You can also **reduce your tax burden** using the education tax credits mentioned below.
 
-The Arizona state income tax was changed in January 2023 to be a flat 2.5%. However, the university automatically adjusted everyone's deduction to _2%_ when that occurred. Therefore, if you did not go in and fill out a new Form A-4 for 2023 (or do not fill one out when you are hired here), you will get less back than in previous years, although our paychecks did go up ~$3-10 each from the lower deduction rate.
+The Arizona state income tax was changed in January 2023 to be a flat 2.5%. However, the university automatically adjusted everyone's deduction to _2%_ when that occurred. Therefore, if you did not go in and fill out a new Form A-4 for 2023 (or do not fill one out when you are hired here), you will get a different amount back than in previous years, as our paychecks did go up ~$3-10 each from the lower deduction rate.
 
 ### Do I have to pay taxes on my tuition waiver? On my health insurance?
 
