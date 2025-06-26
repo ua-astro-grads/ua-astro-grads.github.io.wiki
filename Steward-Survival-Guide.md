@@ -32,12 +32,15 @@
 
 **Note:** Email addresses at UA are usually `@arizona.edu`, but sometimes `@as.arizona.edu` (but should work with out the `as.`), and sometimes `@optics.arizona.edu` or `@lpl.arizona.edu` (graduate students, faculty, and staff in Optics or LPL). They don't all go to the same place!
 
-  - Michelle Cournoyer (`michelle@`...) is the main coordinator for the department. If you don't know who to ask, she can usually direct you.
+  - Liza Soto (`lizamariasoto@`...) is the main coordinator for the department. If you don't know who to ask, she can usually direct you.
+  - Tiffany Deyoe (`tdeyoe1@`...) is the associate coordinator, and will also help you with most things.
+  - Scheduling Rooms in Steward (`astro-roomscheduling@list.`...). Include date, time, meeting room, meeting purpose, and primary contact. Use [the schedule](https://astro.arizona.edu/internal-resources/conference-room-calendars) to find open times.
   - HR helpdesk (`hrsolutions@`...) will direct your email to someone within University HR who can answer questions about their frankly mystifying website.
   - University Payroll (`FNSV-Payroll-Info@`...) for when Steward Observatory Business Office doesn't reply to your emails
-  - [Graduate student directory](https://www.as.arizona.edu/people/grad_students) (with pictures!)
-  - [Master directory for Steward](https://www.as.arizona.edu/people/masterlist) (with office numbers!)
-  - [Mailing lists](https://www.as.arizona.edu/mail-alias-list)
+  - [Graduate student directory](https://astro.arizona.edu/people/graduate-students) (with pictures!)
+  - [Master directory for Steward](https://astro.arizona.edu/people/everybody) (with office numbers!)
+  - [Steward Internal Resources](https://astro.arizona.edu/internal-resources). Everything from business office, IT, and administrative support.
+  - [Mailing lists](https://astro.arizona.edu/) No new link found! Please find and let us know.
   - [University-wide directory](https://directory.arizona.edu/phonebook) (for everything else)
 
 # Moving to Tucson
@@ -46,7 +49,7 @@ Tucson's main exports are sunsets 🌆, college degrees 👩‍🎓, and the [ca
 
 The Steward Observatory Business Office wants ample time to process your new hire paperwork, and will usually recommend that you arrive by July 31. This is still weeks before classes start, and for new graduates on a budget may cause financial distress.
 
-The Business Office can process your hiring paperwork as long as you can get them your [acceptable documents](https://www.uscis.gov/i-9-central/acceptable-documents) by that date, *even if you haven't moved to Arizona yet*. Michelle Cournoyer (`michelle@`...) can assist with instructions for FedExing original documents for verification.
+The Business Office can process your hiring paperwork as long as you can get them your [acceptable documents](https://www.uscis.gov/i-9-central/acceptable-documents) by that date, *even if you haven't moved to Arizona yet*. Liza Soto (`lizamariasoto@...) or Tiffany Deyoe (`tdeyoe1@`...) can assist with instructions for FedExing original documents for verification.
 
 Choosing a place to live depends in part on how you're planning to get to campus. See the [Commuting](#commuting) section for your options. This [map](https://drive.google.com/open?id=1R07lrA74ZAbNYcqSLUG51wdvpmyIRZ3v&usp=sharing) shows where students have lived over the past years. Feel free to contact someone if you have questions about a neighborhood or particular area.
 
@@ -60,17 +63,17 @@ Tucson is very bike-friendly. (See [where to buy stuff](#where-to-buy-stuff-in-t
 
 Bike racks are everywhere on campus, with a couple at Steward itself. Be sure to use a **U-lock** [properly ](https://diessi.ca/blog/how-i-lock-my-bike-in-berlin/) if you want your bike to be there when you return. (It's also a good idea to remove any lights or bags.)
 
-~There is a *free* Steward Observatory "secure bicycle yard" located between the trailer and the business office (see map below).~ **The secure bike yard isn't so secure right now, ask around for the current state of it.** The steps to gain access are as follows:
+~There is a *free* Steward Observatory "secure bike cage" located between the trailer and the business office (see map below). It is still recommended to lock your bike even in the secure bike cage The steps to gain access are as follows:
 
   - Complete [this form](https://drive.google.com/file/d/16O6INVb7Yy631S_ttd3-u_8IbGx6XeAc/view?usp=sharing) (UA NetID required to download)
   - Present form to administrative assistant in the Director's Office along with your CatCard
   - Get a code and use it to store your bike in the enclosure
 
-![secure bicycle yard location at Steward Observatory](https://i.imgur.com/OErKpe0.png)
+![secure bike cage location at Steward Observatory](https://i.imgur.com/OErKpe0.png)
 
 ## By bus or streetcar
 
-Public transit by bus and streetcar has been free (funded by the City of Tucson) since 2020. 
+Public transit by bus and streetcar has been free (funded by the City of Tucson) since 2020 (2025 update: and continue to be free!). 
 
 When this was not the case, transit passes were 50% off for students when [bought through UA Transportation](https://parking.arizona.edu/transportation/sungo/).
 
@@ -88,11 +91,12 @@ Every year, people try to get an estimate of their take-home pay from the Busine
 
 Before you've even started classes, you'll probably receive a tuition bill from the Bursar's office. **You are not responsible for paying your own tuition as a graduate student in Steward Observatory. You also do not have to pay the *student health insurance* fee listed on the tuition bill.**
 
-That said, there are also mandatory student fees every semester (approx. $700 of them). **You do have to pay these, and they are due before the first day of classes.**  See the next section for information on deferring the payment until you actually have the money.
+That said, there are also mandatory student fees every semester (approx. $700 of them) which cover library, athletic facilities, etc.. **As of 2024, the College of Science pays these fees for us**.
 
-If you are an international student, either on a F-1 or a J-1 visa, you will need pay an extra $100 per semester which is used for international office's fees and maintaining your visa status and will be charged after a month of starting classes. Plus, for international students, there will be a **one-time** enrollment fee which is $395.
+If you are an international student, either on a F-1 or a J-1 visa, you will need pay $100 more per semester which is used for international office's fees and maintaining your visa status and will be charged after a month of starting classes. Plus, for international students, there will be a **one-time** enrollment fee which is $395.
 
 ## Deferring student fees
+(deprecated, as we do not pay student fees anymore)
 
 Especially important for first-years, who may be on a tight budget due to moving expenses, is the [Graduate Assistant/Associate Deferment Plan](https://grad.arizona.edu/forms/financial-resources/graduate-assistantassociate-deferment-plan-enrollment). *Note: you should fill out this form a couple weeks before the fees are due just to make sure the paperwork will be processed. This will give you an extra ~3 months to pay off the fees.*
 
@@ -104,14 +108,14 @@ The semesterly student fees include a $25 athletics fee. This fee can be waived 
 
 ## Graduate RA/TA stipends
 
-Stipends go through university payroll, processed on alternating weeks. As of 2024-25, the stipend is $38,000. You'd think this would mean a paycheck of about $1300 (~90% of $38000 / 26 weeks), but you'd be wrong!
+Stipends go through university payroll, processed on alternating weeks. As of 2025-26, the stipend is $40,000. You'd think this would mean a paycheck of about $1300 (~90% of $38000 / 26 weeks), but you'd be wrong!
 
-The powers that be have decided that we are only half-time employees during the school year (Fall and Spring semesters, when we're ostensibly taking classes), and full-time employees during the summer. If you are on fellowship funding (e.g. NSF GRFP) for a given semester, you **may not hold a teaching assistantship for that semester**. The graduate college doesn't have a problem with it, but the astronomy department does. (This is a Steward Observatory policy, written nowhere obvious, and discovered empirically by Rachael Amaro in Fall 2021. Check with the appropriate authorities to see if it still applies when you read this!)
+The powers that be have decided that we are only half-time employees during the school year (Fall and Spring semesters, when we're ostensibly taking classes), and full-time employees during the summer. If you are on fellowship funding (e.g. NSF GRFP) for a given semester, you **may not hold a teaching assistantship for that semester**. The graduate college doesn't have a problem with it, but the astronomy department does. (This is a Steward Observatory policy, written nowhere obvious, and discovered empirically by Rachael Amaro in Fall 2021. Check with the appropriate authorities to see if it still applies when you read this!) You may still fulfill your teaching requirement while on a fellowship, you just will not be paid by the department for that (Meredith Stone did this in F24).
 
 It turns out that it's *surprisingly difficult* to predict the exact take-home pay amount. Health plans change a little bit from year to year, IRS rules change every tax year, and student fees depend on the year you entered the program. As of fall 2024, the semesterly pay is $22,750 over two 20-week periods and the summer pay is $15,250 over 12 weeks. Thus, the take-home pay amounts on the checks / deposits you get are likely to be around:
 
-  - Academic year pay: $1054.56 every two weeks
-  - Summer pay†: $1921.58 every two weeks from mid-late May to early-mid August
+  - Academic year pay: $1056.65 every two weeks
+  - Summer pay†: $2059.79 every two weeks from mid-late May to early-mid August
 
 > † Sometimes the pay periods are offset by one week from the transition to and from summer pay, so instead of six full paychecks of summer pay it is currently set up to be one paycheck that is half-semester half-summer, five paychecks that are full summer, and one paycheck that is half-summer half-semester. This changes whenever the school year gets realigned (see below), flipping between this and six full paychecks of summer pay. Semester pay always starts the week before classes start in August and ends the week after commencement in May. For the 2024-2025 school year, that means semester pay goes from August 19-May 22 and summer pay goes May 25-August 14.
 
@@ -201,9 +205,9 @@ You don’t have to pay your state taxes in advance, but you will have to pay th
 
 ## Living Expenses
 
-Perhaps one of the best things about being a grad student in Tucson is the low cost of living. An informal survey of living costs was conducted by Jeniveve Pearson and Jasmin Washington in 2023, with results [here](https://docs.google.com/document/d/1YPidGgaldHE96XtdHjuKyEq9YxB0QLCSgyUfb32myEg/edit).
+Perhaps one of the best things about being a grad student in Tucson is the low cost of living. An informal survey of living costs was conducted by Meredith Stone in 2025, with results [here](https://drive.google.com/file/d/1ImgbMVRBhuD5sRveK0YND3s5NLmwPwk4/view?usp=sharing).
 
-Summary: The majority of grad students report housing costs between $601-900 per month, grocery costs of $100-300 per month, and 0 or 1 roommate. Most respondents lived within 2 miles of campus.
+Summary: The majority of grad students report housing costs between $750-1250 per month, grocery costs of $200-400 per month, and 0 or 1 roommate. Most respondents lived within 5 miles of campus.
 
 # While you're here
 
@@ -213,15 +217,14 @@ To stay in the loop, get an invitation to the Steward grad students Slack from a
 
 Locations and exact times vary, so keep an eye out for emails from the department. But as a brief summary, these are some of the regularly held events during the academic year (August-May).
 
-  - **[Steward Observatory / NOAO Colloquium](http://www.as.arizona.edu/scientific-talks)** - (Most) Thursdays. Talks with both visiting and local astronomers co-organized by Steward and NOAO.
-  - **Tamale Lunch** - Thursdays whenever there is a Steward/NOAO colloquium, graduate students (and only graduate students) have a lunch chat with the visitor about whatever they want. Free tamales 🌯 and sides 🍚  provided. (Pro tip: remove corn husk wrapping from tamale before attempting to eat.)
-  - **[Science Coffee](http://arizona.voxcharta.org/)** - Monday and Thursday, from 10:15-10:45 am in N305. Group discussion about recent papers on arXiv. Coffee ☕️ is available, but please contribute to the coffee fund if you drink it.
-  - **Department Tea** - Tuesdays and Wednesdays October through April. Free tea 🍵 and cookies 🍪 . Everyone comes.
-  - **Journal Club** - Wednesdays. Presentations from grads/postdocs/faculty about whatever the semester's organizer thinks the overarching topic should be. (Bring a lunch if you want.)
-  - **[FLASH Talks](http://www.noao.edu/meet_coll/ongoing/Sci/)** - Fridays over at NOAO. Locals and visitors give short talks about their research. (Bring a lunch if you want.)
-  - **[Origins Seminar](http://eos-nexus.org/origins-seminar/)** - Mondays. Astrobiology/astrochemistry/star+planet formation talks. (Bring a lunch if you want.)
+  - **[Steward Observatory / NOIRLab Colloquium](https://astro.arizona.edu/outreach/scientific-talks)** - (Most) Thursdays. Talks with both visiting and local astronomers co-organized by Steward and NOIRLab.
+  - **Tamale Lunch** - Thursdays whenever there is a Steward/NOIRLab colloquium, graduate students (and only graduate students) have a lunch chat with the visitor about whatever they want. Free tamales 🌯 and sides 🍚  provided. (Pro tip: remove corn husk wrapping from tamale before attempting to eat.)
+  - **[Science Coffee](https://www.benty-fields.com/manage_jc?groupid=408)** - Monday and Wednesday, from 10:15-10:45 am in N550. Group discussion about recent papers on arXiv. Coffee ☕️ is available. Time and location varies from semester to semester - see UofA Astronomy slack channel `science-coffee-2025` for most recent updates.
+  - **Department Tea** - Tuesdays 1:15pm-1:45pm September through May. Free tea 🍵 and freshly baked bread 🍞.
+  - **[FLASH Talks](https://noirlab.edu/science/events/flash-talks)** - Fridays over at NOIRLab. Locals and visitors give short talks about their research. (Bring a lunch if you want.)
+  - **[Origins Seminar](https://alienearths.space/origins-seminar/)** - Mondays. Astrobiology/astrochemistry/star+planet formation talks. (Bring a lunch if you want.)
   - **[Galaxy Group Talk](http://mingus.as.arizona.edu/~bjw/galaxy_group/index.html)** - Mondays when Origins isn't held in Steward. Talks on everything galaxy related. (Bring a lunch if you want.)
-  - **[TAP Colloquium](http://tap.arizona.edu/colloquia)**  - Mondays alternating weeks. Theoretical astrophysics colloquium. Free cookies. 🍪 
+  - **[TAP Colloquium](http://tap.arizona.edu/colloquia)**  - Mondays alternating weeks. Theoretical astrophysics colloquium. Free cookies and coffee. 🍪 
   - **[LPL Colloquium](http://www.lpl.arizona.edu/calendar/colloquia)** - Tuesdays. Lunar and planetary colloquia--mostly Solar System science, but occasionally there are speakers relevant to astronomers. Free cookies. 🍪 
 
 ## Social events
@@ -230,7 +233,7 @@ The `#social` channel on Slack is your resource for ad-hoc organizing. None of t
 
 ## Computer stuff
 
-For Steward IT support, there's a web portal at https://support.as.arizona.edu/ (or an email interface: [support@as-arizona.atlassian.net](mailto:support@as-arizona.atlassian.net)). If your issue cannot be resolved within the department, the **ONLY** way to contact University IT is via the [24/7 Hotline](https://it.arizona.edu/service/247-it-support). It is almost impossible to get a hold of anyone in UITS, but our own Steward IT people are an interface for us.
+For Steward IT support, there's a web portal at https://as-arizona.atlassian.net/servicedesk/customer/portal/1. If your issue cannot be resolved within the department, the **ONLY** way to contact University IT is via the [24/7 Hotline](https://it.arizona.edu/service/247-it-support). It is almost impossible to get a hold of anyone in UITS, but our own Steward IT people are an interface for us.
 
 For University HPC issues, `hpc-consult@list.`... directs your question to the HPC consultant team at UA.
 
@@ -240,7 +243,7 @@ There are some notable non-monetary benefits to keep in mind while eyeing your f
 
 ## Research funds
 
-New students are awarded $2500 to spend on their research. This can be a new laptop (though your advisor may also have funds for this, and it's worth asking them before you spend your own), or conference travel, books, or other *research related* expenses.
+New students are awarded $2500 to spend on their research. This can be a new laptop (though your advisor may also have funds for this, and it's worth asking them before you spend your own), or conference travel, books, or other *research related* expenses (keyboards, mouses, iPads, and other things included).
 
 ## Travel
 
@@ -261,7 +264,7 @@ If you have a Pima County Library Card (available once you have ID showing your 
 Many local businesses offer student discounts with a CatCard ID, though it may not be advertised or clearly posted. It never hurts to ask.
 
   - [Amazon Prime](https://www.amazon.com/gp/help/customer/display.html?nodeId=201895520) - 6 month free trial and $59/yr after
-  - [Spotify + Hulu + Showtime](https://www.spotify.com/us/student/) - all three for $5/mo ($60/yr)
+  - [Spotify + Hulu + Showtime](https://www.spotify.com/us/student/) - all three for $5/mo ($60/yr) (maximum of 4 years, so if you used this during undergrad, sorry)
   - [Apple Music](https://support.apple.com/en-us/HT205928) - $5/mo
   - [Apple](https://www.apple.com/us-hed/shop) - various discounts on new computers and iPads
   - [New York Times](https://www.nytimes.com/subscriptions/edu/lp8LQFK.html) - $1/wk (or $30/yr)
@@ -270,7 +273,7 @@ Many local businesses offer student discounts with a CatCard ID, though it may n
 ## CAPS
 CAPS stands for Counseling and Psych Services. Graduate School is full of ups and downs, and while opening up to your support group about how you are feeling is important, it is also important to know that CAPS is here to help as well. They are not only for those who are dealing with emotional or mental distress, but also for those who want to become better at self-care, self-love, and/or self-motivation. Our student insurance covers most of the costs for these sessions, other than a $20 copay for each visit. From veteran graduate students who have utilized these services, CAPS is very helpful and very useful resource for helping us (and each other) get the most out of graduate school! You can read more about them here: [CAPS Info](https://caps.arizona.edu/services).
 
-College of Science graduate students (e.g. Astronomy and Physics Ph.D. students) should be aware that **all CAPS costs are covered**. The email from Dean Garzione (March 29, 2023) says:
+College of Science graduate students (e.g. Astronomy and Physics Ph.D. students) should be aware that **all CAPS costs are covered** (edit 2025: for all of one year, and then the university admin lost $250 million dollars and this stopped (please confirm)). The email from Dean Garzione (March 29, 2023) says:
 
 > The College of Science will cover graduate student costs for all services billed by CAPS.  The type and scope of CAPS service will be determined by you and your CAPS provider.  When you are seen for your appointment, tell your CAPS representative that you are a College of Science graduate student and they will bill the College for the services that you use.  
 
@@ -299,6 +302,7 @@ Perhaps the best place to get a deal on a new bike is the biannual [GABA bike sw
 ### Groceries
 
   - Trader Joe's (all over) -- Cheap produce and other ingredients (in quantities suitable for the individual student!)
+  - General big-box grocery stores like Walmart exist; Albertsons/Safeway have 5% student discount and good rewards program.
   - Lee Lee International Supermarket -- Surprisingly wide variety of dry and frozen foods from all over the world, as well as (mostly Asian) produce and perishables. Pretty cheap, but pretty far out of town.
   - [Sandyi Oriental Market](https://goo.gl/maps/Nduqx6DcZn5cPf2D7) -- Asian grocery store (with a Korean focus) not too far from campus
   - Safeway -- *TODO clarify where/when the student discount works.*
@@ -311,7 +315,7 @@ A wise older graduate student told me Tucson is big enough to have "one of every
 
 For midday coffee runs, ordered by distance from Steward:
 
-  - Cosmo the Coffee Machine -- In the Interaction Area. Espresso on a bill-you-later basis, courtesy your Astronomy Grad Council. Bring your own mug, cost is $0.50 per cup.
+  - Cosmo the Coffee Machine -- In the Interaction Area. Espresso on a bill-you-later basis, courtesy your Astronomy Grad Council. Bring your own mug, cost is $0.60 per cup.
   - 5th Floor Coffee Club -- Drip coffee by monthly subscription. See Cindy Kontowicz in the office by the elevator on the 5th floor, or pay as you go.
   - Starbucks (next to the the UA Library main entrance) -- It's Starbucks. Best times to go are at XX:30, when undergrads are in class.
   - [Catalyst Cafe](https://goo.gl/maps/1yf5NXT9BT7BwZxc9) -- **Inside** the BIO5 building. North of Speedway on Cherry Ave at Helen St. They do bagels and hot sandwiches too.
