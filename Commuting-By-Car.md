@@ -32,9 +32,9 @@ And now, for a summary of your options.
 
 ## Parking Garages
 
-There are a number of parking garages on campus. These require a RFID card to get into the garage, or you can get a daily permit ticket at the gate. Parking garages tend to be the most expensive of the parking permits. 
+There are a number of parking garages on campus. These require a RFID card to get into the garage (slowly switching to automated number plate identification), or you can get a daily permit ticket at the gate. Parking garages tend to be the most expensive of the parking permits. 
 
-Under normal circumstances (read: no sports events), typical rates are $2/hr to max of $8 before 5 pm and $1/hr to max of $4 after 5 pm, except for 2nd street (see below). _**ALL GARAGES EXCEPT 2ND ARE FREE ALL WEEKEND UNDER NORMAL CIRCUMSTANCES.**_
+Under normal circumstances (read: no sports events), typical rates are $2/hr to max of $8 before 5 pm and $1/hr to max of $4 after 5 pm, except for 2nd street (see below). 
 
 You can find all information about rates, locations, etc. [here](https://parking.arizona.edu/parking/garages/garage-rates/). They also have live tracking of what garages are full.
 
@@ -65,7 +65,7 @@ There are a bunch of small parking lots in the vicinity of Steward which are in 
 
 Under normal circumstances the surface parking permits only apply M-F 7 am - 5 pm. **Therefore, if you plan to come to the department after 5 PM to work late or for an observation run, you can park on a surface lot for free (under normal circumstances).**
 
-The most convenient one is **Lot 4164** on 2nd street across from the previously mentioned metered parking (N.B. from Erin: I use this one all the time for LBTI observing runs.) Another good surface lot is **Lot 6097**, which is right next to the Mirror lab and stadium. There’s also a few big lots immediately north of Speedway in front of Highland Garage. If you get a South of 6th permit, then you can park at any of the surface lots with the label "South of 6th", which is a fairly wide stretch (behind the stadium, behind the Rec center, all the way to pretty much Park).
+The most convenient one is **Lot 4164** on 2nd street across from the previously mentioned metered parking (N.B. from Erin: I use this one all the time for LBTI observing runs.) **Lot 4056** (on the southeast corner of Speedway and Cherry) is also very convenient. Another good surface lot is **Lot 6097**, which is right next to the Mirror lab and stadium. There’s also a few big lots immediately north of Speedway in front of Highland Garage. If you get a South of 6th permit, then you can park at any of the surface lots with the label "South of 6th", which is a fairly wide stretch (behind the stadium, behind the Rec center, all the way to pretty much Park).
 
 Like the street parking they’re subject to reservation for game days/can also be subject to event parking rates but will also have signs warning you in advance. Or a person standing there to collect your money when you try to park there.
 
@@ -93,7 +93,7 @@ A permit type of particular interest to you as a graduate student may be the [Pa
 
 # Summer Session Parking
 
-Parking and Transportation Services "try" to make their services easier for the students. If you normally bike during the school year and don’t want to do that during the scorching summer, you have an option to buy a summer session parking pass for a garage. These permits are garage dependent and go on sale at the start of summer for roughly $180 (subject to change). The permit cost does prorate as time goes on, so it is cheaper the later you get it.
+Parking and Transportation Services "try" to make their services easier for the students. If you normally bike during the school year and don’t want to do that during the scorching summer, you have an option to buy a summer session parking pass for a garage. These permits are garage dependent and go on sale at the start of summer for roughly $225 (as of Summer 2025). The permit cost does prorate as time goes on, so it is cheaper the later you get it.
 
 Alternatively, the garage bar rises up at 8 PM during the summer sessions. This may not always be the case, depending on whether there is an event that will close off the garage (particularly on Cherry).
 
