@@ -215,12 +215,16 @@ To stay in the loop, get an invitation to the Steward grad students Slack from a
 
 ## Department events
 
+**2026 Update**: The rumoured Steward Events calendar is no longer mysterious. Note that it may not be completely up to date, and might have inaccurate or missing information. If you would like to add or modify an event on the calendar, contact Neev. But if you just want to have a look at it or add it to your own calendar, here are the links:
+- view only link: https://calendar.google.com/calendar/embed?src=astrocolloquia%40gmail.com&ctz=America%2FPhoenix
+- ics file to add to your calendar: https://calendar.google.com/calendar/ical/astrocolloquia%40gmail.com/public/basic.ics
+
 Locations and exact times vary, so keep an eye out for emails from the department. But as a brief summary, these are some of the regularly held events during the academic year (August-May).
 
   - **[Steward Observatory / NOIRLab Colloquium](https://astro.arizona.edu/outreach/scientific-talks)** - (Most) Thursdays. Talks with both visiting and local astronomers co-organized by Steward and NOIRLab.
   - **Tamale Lunch** - Thursdays whenever there is a Steward/NOIRLab colloquium, graduate students (and only graduate students) have a lunch chat with the visitor about whatever they want. Free tamales 🌯 and sides 🍚  provided. (Pro tip: remove corn husk wrapping from tamale before attempting to eat.)
-  - **[Science Coffee](https://www.benty-fields.com/manage_jc?groupid=408)** - Monday and Wednesday, from 10:15-10:45 am in N550. Group discussion about recent papers on arXiv. Coffee ☕️ is available. Time and location varies from semester to semester - see UofA Astronomy slack channel `science-coffee-2025` for most recent updates.
-  - **Department Tea** - Tuesdays 1:15pm-1:45pm September through May. Free tea 🍵 and freshly baked bread 🍞.
+  - **[Science Coffee](https://www.benty-fields.com/manage_jc?groupid=408)** - Tuesdays 10:30-11:00am in N305. Group discussion about recent papers on arXiv. Coffee ☕️ is available. Time and location varies from semester to semester - see UofA Astronomy slack channel `science-coffee-2025` for most recent updates.
+  - **Department Tea** - Wednesdays 2pm September through May. Free tea 🍵 and freshly baked bread 🍞.
   - **[FLASH Talks](https://noirlab.edu/science/events/flash-talks)** - Fridays over at NOIRLab. Locals and visitors give short talks about their research. (Bring a lunch if you want.)
   - **[Origins Seminar](https://alienearths.space/origins-seminar/)** - Mondays. Astrobiology/astrochemistry/star+planet formation talks. (Bring a lunch if you want.)
   - **[Galaxy Group Talk](http://mingus.as.arizona.edu/~bjw/galaxy_group/index.html)** - Mondays when Origins isn't held in Steward. Talks on everything galaxy related. (Bring a lunch if you want.)
